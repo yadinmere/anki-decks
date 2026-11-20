@@ -41,7 +41,7 @@ for c in cards:
     if name not in decks:
         decks[name] = genanki.Deck(DBASE + len(decks), name)
     tag = re.sub(r"[^A-Za-z0-9]+", "_", c['sub']).strip("_")
-    tags = [PFX, tag] + (["check_syllabus"] if "check syllabus" in c['sub'] else []) + (["mistake"] if c['mistake'] else [])
+    tags = [PFX, tag] + (["check_syllabus"] if "check syllabus" in c['sub'] else []) + (["mistake"] if c['mistake'] else []) + c.get('extra_tags', [])
     decks[name].add_note(genanki.Note(model=model, fields=[c['front'], c['back'], c['why']],
                                       guid=genanki.guid_for(PFX, c['sub'], c.get('guid_front', c['front'])), tags=tags))
 genanki.Package(list(decks.values())).write_to_file(out)

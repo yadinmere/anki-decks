@@ -251,5 +251,16 @@ import calc_new; calc_new.add(hcard)
 # ---- Nov 20: gaps found by reading Landesman's full-semester summary (see calc_land.py) ----
 import calc_land; calc_land.add(hcard)
 
+# ---- Nov 20: not in the course. Neither Landesman's full-semester summary nor Uri Reuven's
+# typed EE summary covers convexity, inflection points or asymptotes (both end at the
+# extremum tests). Cards can't be removed (note IDs), so they get the tag not_in_course
+# and Yadin suspends them in Anki (Browse > tag:not_in_course > Suspend).
+NOT_IN_COURSE = ("Convex (curving up", "Where the convexity changes direction", r"\(f''(x_0) = 0\) ⇒ inflection point?",
+                 "Vertical asymptote", "Horizontal asymptote?", "Oblique asymptote")
+_n = 0
+for _c in cards:
+    if _c['sub'].startswith("09 ") and any(k in _c['front'] or k in _c['back'] for k in NOT_IN_COURSE):
+        _c['extra_tags'] = ["not_in_course"]; _n += 1
+assert _n == 6, _n
 from he_hook import hebrew
 hebrew(cards, "he_calc")
