@@ -48,10 +48,6 @@ def add(H):
       r'מטריצה ריבועית עם \(1\) על האלכסון ו-\(0\) בכל מקום אחר',
       r'לכל \(A\) מהגודל המתאים \(AI = IA = A\), כמו \(1\) בכפל מספרים. כפולה \(cI\) נקראת מטריצה סקלרית.',
       check=lambda: ok(all(np.allclose(A @ np.eye(3), A) and np.allclose(np.eye(3) @ A, A) for A in [rm(3) for _ in range(5)])))
-    H(S04, "Elementary matrix E times A?", r'מטריצה אלמנטרית \(E\) כפול \(A\): מה מקבלים?',
-      r'את \(A\) אחרי אותה פעולת שורה שיצרה את \(E\) מתוך \(I\)',
-      r'לכן כל דירוג הוא כפל משמאל במטריצות אלמנטריות. זו הסיבה שדירוג של \((A \mid I)\) נותן את \(A^{-1}\).',
-      check=lambda: ok(_elem_check()))
     H(S05, "det(adj A) for an n x n matrix?", r'\(\det(\operatorname{adj}A)\) עבור \(A\) מגודל \(n\times n\)?',
       r'\((\det A)^{n-1}\)',
       r'לוקחים \(\det\) של שני האגפים ב-\(A\cdot\operatorname{adj}A = \det(A)\,I\). בחלק מהספרים \(\operatorname{adj}A\) נקראת "המטריצה הצמודה".',
