@@ -37,18 +37,22 @@ model = genanki.Model(1735204471, "Physics (Q / A / Why)",
                       templates=[{"name": "Card 1", "qfmt": QFMT, "afmt": AFMT}], css=CSS)
 
 ROOT = "Physics 1 - Mechanics"
-decks = {}
+from cards import RENAME
+_ids = {}
 for c in cards:   # deck IDs follow the ORIGINAL first-appearance order (moved cards count at their old subdeck)
-    name = f"{ROOT}::{c.get('guid_sub', c['sub'])}"
-    if name not in decks:
-        decks[name] = genanki.Deck(2104300000 + len(decks), name)
+    _ids.setdefault(c['guid_sub'], 2104300000 + len(_ids))
+decks = {}        # the deck keeps its ID; its name is the renamed one (Nov 21 book order)
+for _old, _id in _ids.items():
+    name = f"{ROOT}::{RENAME.get(_old, _old)}"
+    assert name not in decks, name
+    decks[name] = genanki.Deck(_id, name)
 for c in cards:
     name = f"{ROOT}::{c['sub']}"
     assert name in decks, name
     tag = re.sub(r"[^A-Za-z0-9]+", "_", c['sub']).strip("_")
     tags = ["physics1", tag] + (["ahead_of_lectures"] if "ahead of lectures" in c['sub'] else []) + (["moved_20nov"] if c.get('moved') else [])
     decks[name].add_note(genanki.Note(model=model, fields=[c['front'], c['back'], c['why']],
-                                      guid=genanki.guid_for("phys1", c.get('guid_sub', c['sub']), GUID_FRONT.get(c['front'], c['front'])), tags=tags))
+                                      guid=genanki.guid_for("phys1", c['guid_sub'], GUID_FRONT.get(c['front'], c['front'])), tags=tags))
 out = "/home/claude/Physics_1_Mechanics.apkg"
 genanki.Package(list(decks.values())).write_to_file(out)
 for k, v in decks.items(): print(f"{len(v.notes):3d}  {k.split('::')[1]}")

@@ -870,3 +870,32 @@ for _key, _new in MOVED.items():
 # Nov 20 (i): tutorial weeks 4-6 gaps (existing subdecks) + NEW subdecks 22 (K&K ch. 9, non-inertial frames)
 # and 23 (K&K ch. 10, central forces), both in the official syllabus of 203-1-1281. See nov20_tutorials_ch9_10.py.
 import nov20_tutorials_ch9_10; nov20_tutorials_ch9_10.add(card, z, close, AHEAD)
+
+# Nov 21: subdecks renumbered to follow the order of K&K (2nd ed.). Yadin asked for book order.
+# Anki lists subdecks alphabetically, so the number prefix IS the order. Cards keep their subdeck.
+# Note IDs do not change: the GUID is computed from the ORIGINAL subdeck name (guid_sub), and build.py
+# still gives deck IDs in the original first-appearance order. Anki matches decks by NAME on import,
+# so Yadin renames the same subdecks once in Anki (Rename prefills the old name; only the number changes).
+# 00-09 keep their numbers: 01-08 are K&K ch. 1-3, and 09 "Common mistakes" is about ch. 1-3 only.
+RENAME = {   # original subdeck name -> new name
+ "12 Momentum and systems" + AHEAD:                        "10 Momentum and systems" + AHEAD,              # ch. 4
+ "20 Momentum, center of mass, impulse (K&K 4.1-4.6)":     "11 Momentum, center of mass, impulse (K&K 4.1-4.6)",
+ "21 Mass flow, rockets, momentum flux (K&K 4.7-4.10)":    "12 Mass flow, rockets, momentum flux (K&K 4.7-4.10)",
+ "10 Work, energy and power" + AHEAD:                      "13 Work, energy and power" + AHEAD,            # ch. 5
+ "11 Potential energy and conservation" + AHEAD:           "14 Potential energy and conservation" + AHEAD,
+ "13 Collisions" + AHEAD:                                  "15 Collisions" + AHEAD,                        # ch. 6
+ "14 Rotation kinematics" + AHEAD:                         "16 Rotation kinematics" + AHEAD,               # ch. 7
+ "15 Torque and angular momentum" + AHEAD:                 "17 Torque and angular momentum" + AHEAD,
+ "16 Rigid bodies" + AHEAD:                                "18 Rigid bodies" + AHEAD,                      # ch. 7-8
+ "22 Non-inertial frames (K&K ch. 9)":                     "19 Non-inertial frames (K&K ch. 9)",
+ "23 Central forces and orbits (K&K ch. 10)" + AHEAD:      "20 Central forces and orbits (K&K ch. 10)" + AHEAD,
+ "17 Harmonic motion" + AHEAD:                             "21 Harmonic motion" + AHEAD,                   # ch. 11 (damping, Q)
+ "18 Special relativity" + AHEAD:                          "22 Special relativity" + AHEAD,                # ch. 12-14
+ "19 Formula sheet terms (Hebrew)":                        "23 Formula sheet terms (Hebrew)",              # all chapters: last
+}
+_subs = {c['sub'] for c in cards}
+assert set(RENAME) <= _subs, set(RENAME) - _subs
+assert len(set(RENAME.values())) == len(RENAME) and not (set(RENAME.values()) & (_subs - set(RENAME)))
+for c in cards:
+    c.setdefault('guid_sub', c['sub'])      # ID key stays the original subdeck name
+    c['sub'] = RENAME.get(c['sub'], c['sub'])
