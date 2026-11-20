@@ -35,7 +35,7 @@ Workflow for any change:
 2. Change the source in `src/` (never the `.apkg` or the `cards/` text).
 3. Run all checks in section 4. Build the changed deck(s), copy the new `.apkg` from `/home/claude/` into `decks/`, then run `python3 src/tools/export_cards.py`.
 4. Commit with a message that says which cards changed and why, and push. If another chat pushed meanwhile, pull first; Git shows a conflict instead of silently losing work.
-5. Make a GitHub release with the five `.apkg` files attached (name = the date), so Yadin can download them from his phone.
+5. Yadin downloads the new decks from `decks/` on github.com (open the file, then the download button); this works from his phone. (Claude sessions here are not allowed to create GitHub releases, so don't try.)
 6. In the claude.ai project "Anki Cards", replace `claude/ANKI_DECKS_HANDOFF.md` and the changed `claude/cards_<Deck>.md` files with the new versions. The project holds only those text files plus the course PDFs; it is for asking about cards, not for building. (`claude/anki_sources_bundle.txt` is no longer kept up to date; use the repository.)
 
 ## 1. Who and what
