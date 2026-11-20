@@ -708,3 +708,7 @@ def _audit_nov12():
          r"It is the sum \(\frac1M\sum m_i\vec r_i\) with the pieces made infinitely small.", check=chk_cm)
 _audit_nov12()
 import why_add; why_add.apply(cards)   # final clarity audit (Nov 12): Why texts for cards that had none
+
+# Nov 20 (i): gaps found against tutorials 1-5, the extra handouts, the exam formula sheet and the 2026 review
+# problems; appended to the existing subdecks (see nov20_tutorials.py).
+import nov20_tutorials; nov20_tutorials.add(card, H, z, close, numeq)
