@@ -1,6 +1,6 @@
 # Physics 1 (Mechanics), English: all cards (text copy)
 
-457 cards. Read-only copy of `decks/Physics_1_Mechanics.apkg`, made by `src/tools/export_cards.py`. Edit the source in `src/`, never this file. Math is in LaTeX; " / " marks a line break on the card.
+506 cards. Read-only copy of `decks/Physics_1_Mechanics.apkg`, made by `src/tools/export_cards.py`. Edit the source in `src/`, never this file. Math is in LaTeX; " / " marks a line break on the card.
 
 ## 00 How to solve problems (course sheet)
 
@@ -941,892 +941,1092 @@
    **A:** No: only half. The other half becomes heat
    **Why:** Power \(Fv = v^2\frac{dM}{dt}\), but the kinetic energy grows by \(\tfrac12v^2\frac{dM}{dt}\). Each grain is dragged up to speed by friction, an inelastic process.
 
+231. **Q:** Kinetic friction coefficient that changes with position, \(\mu(x)\): work done by friction as a body slides from \(x_1\) to \(x_2 \gt x_1\)?
+   **A:** \(W_f = -\displaystyle\int_{x_1}^{x_2}\mu(x)\,N\,dx\)
+   **Why:** \(-\mu N d\) only works when \(\mu N\) is constant. Otherwise add up \(-\mu N\,dx\) over each small piece of the path.
+
+232. **Q:** Work along a path made of straight pieces parallel to the axes: what simplifies on each piece?
+   **A:** Where \(y\) is constant, \(dy = 0\): only \(\int F_x\,dx\) counts (and the other way round)
+   **Why:** \(\vec F\cdot d\vec r = F_x\,dx + F_y\,dy\). Put the fixed coordinate's value into \(F_x\) before integrating.
+
 ## 11 Potential energy and conservation (ahead of lectures)
 
-231. **Q:** Vertical circle (no friction): how do you relate the speeds at the top and bottom?
+233. **Q:** Vertical circle (no friction): how do you relate the speeds at the top and bottom?
    **A:** Energy conservation between the two points (height difference \(2R\))
    **Why:** The tension is always perpendicular to the velocity, so it does no work. The speed still changes, because gravity does work.
 
-232. **Q:** Conservative force?
+234. **Q:** Conservative force?
    **A:** Its work depends only on the start and end points, not the path
    **Why:** Equivalently: zero work around any closed path.
 
-233. **Q:** Conservative or not: gravity, spring, friction, drag?
+235. **Q:** Conservative or not: gravity, spring, friction, drag?
    **A:** Gravity, spring: conservative. Friction, drag: not.
    **Why:** Friction's work depends on the length of the path: a longer route loses more energy.
 
-234. **Q:** Force from potential energy in 1D?
+236. **Q:** Force from potential energy in 1D?
    **A:** \(F = -\dfrac{dU}{dx}\)
    **Why:** The force points toward lower \(U\).
 
-235. **Q:** Gravitational potential energy (course sheet)?
+237. **Q:** Gravitational potential energy (course sheet)?
    **A:** \(U_g = -m\vec g\cdot\vec r = mgh\)
    **Why:** With \(\vec g = -g\hat y\): \(-m(-g)\,y = mgy\).
 
-236. **Q:** Spring potential energy?
+238. **Q:** Spring potential energy?
    **A:** \(U_k = \dfrac{k(\Delta l)^2}{2}\)
    **Why:** \(U = -\int F\,dx = \int kx\,dx\), with \(U = 0\) at the rest length.
 
-237. **Q:** Mechanical energy?
+239. **Q:** Mechanical energy?
    **A:** \(E = K + U\)
    **Why:** \(K\) is the energy of motion. \(U\) is energy stored in the position (height, spring stretch).
 
-238. **Q:** When is mechanical energy conserved?
+240. **Q:** When is mechanical energy conserved?
    **A:** When only conservative forces do work
    **Why:** Then the net work is \(-\Delta U\), and the work-energy theorem gives \(\Delta K + \Delta U = 0\).
 
-239. **Q:** Energy with non-conservative forces (course sheet)?
+241. **Q:** Energy with non-conservative forces (course sheet)?
    **A:** \(\Delta E = W_{\text{non-cons}}\)
    **Why:** Example: friction makes \(W \lt  0\), so \(E\) drops.
 
-240. **Q:** Speed after falling \(h\) from rest (no air)?
+242. **Q:** Speed after falling \(h\) from rest (no air)?
    **A:** \(v = \sqrt{2gh}\)
    **Why:** \(mgh = \tfrac12 mv^2\). Mass cancels.
 
-241. **Q:** Equilibrium points on a \(U(x)\) graph?
+243. **Q:** Equilibrium points on a \(U(x)\) graph?
    **A:** Where \(\dfrac{dU}{dx} = 0\)
    **Why:** There \(F = -dU/dx = 0\).
 
-242. **Q:** Stable vs unstable equilibrium on \(U(x)\)?
+244. **Q:** Stable vs unstable equilibrium on \(U(x)\)?
    **A:** Stable: minimum of \(U\). Unstable: maximum.
    **Why:** At a minimum, a small push creates a force back toward it.
 
-243. **Q:** Where should you put \(U = 0\)?
+245. **Q:** Where should you put \(U = 0\)?
    **A:** Anywhere you like
    **Why:** Only differences in \(U\) affect the physics.
 
-244. **Q:** Gravitational potential energy of a system?
+246. **Q:** Gravitational potential energy of a system?
    **A:** \(U_g = -M\vec g\cdot\vec R_{cm}\) (= \(Mgh_{cm}\))
    **Why:** As if all the mass sat at the center of mass.
 
-245. **Q:** Energy or Newton's laws: which one do you use?
+247. **Q:** Energy or Newton's laws: which one do you use?
    **A:** Energy for speeds at given positions; Newton when you need forces, accelerations or time
    **Why:** Energy conservation has no time in it, and it skips forces that do no work.
 
-246. **Q:** Energy diagram \(U(x)\) with total energy \(E\): where are the turning points?
+248. **Q:** Energy diagram \(U(x)\) with total energy \(E\): where are the turning points?
    **A:** Where \(U(x) = E\)
    **Why:** There \(K = E - U = 0\): the body stops for an instant and turns back.
 
-247. **Q:** Energy diagram: where can a body with energy \(E\) be?
+249. **Q:** Energy diagram: where can a body with energy \(E\) be?
    **A:** Only where \(U(x) \le E\)
    **Why:** \(K = E - U\) can't be negative.
 
-248. **Q:** 1D motion with energy conserved: how do you get the time to go from \(x_1\) to \(x_2\)?
+250. **Q:** 1D motion with energy conserved: how do you get the time to go from \(x_1\) to \(x_2\)?
    **A:** \(t = \displaystyle\int_{x_1}^{x_2}\frac{dx}{\sqrt{\frac{2}{m}\left(E - U(x)\right)}}\)
    **Why:** Solve \(E = \tfrac12m\dot x^2 + U(x)\) for \(\dot x = \frac{dx}{dt}\), then separate. Written for motion toward larger \(x\).
 
-249. **Q:** Gravitational potential energy of \(m\) at distance \(r\) from a mass \(M\) (or outside a uniform sphere)?
+251. **Q:** Gravitational potential energy of \(m\) at distance \(r\) from a mass \(M\) (or outside a uniform sphere)?
    **A:** \(U = -\dfrac{GMm}{r}\), zero at \(r\to\infty\)
    **Why:** \(F_r = -\frac{dU}{dr} = -\frac{GMm}{r^2}\), attractive. \(U \lt 0\) because work is needed to pull the two apart.
 
-250. **Q:** How is \(mgh\) related to \(-\dfrac{GMm}{r}\)?
+252. **Q:** How is \(mgh\) related to \(-\dfrac{GMm}{r}\)?
    **A:** \(mgh\) is the first term of \(U(R + h) - U(R)\), valid for \(h \ll R\)
    **Why:** \(-\frac{GMm}{R+h} + \frac{GMm}{R} \approx \frac{GMm}{R^2}h = mgh\). For large heights use the full \(-\frac{GMm}{r}\).
 
-251. **Q:** How do you find the escape speed from a planet's surface?
+253. **Q:** How do you find the escape speed from a planet's surface?
    **A:** Set the total energy to 0: \(\tfrac12mv^2 - \dfrac{GMm}{R} = 0\), so \(v = \sqrt{\dfrac{2GM}{R}}\)
    **Why:** That is just enough to reach \(r\to\infty\) with zero speed left. It ignores air and the planet's spin.
 
+254. **Q:** Body sliding on the outside of a smooth sphere (radius \(R\)): how do you find where it leaves the surface?
+   **A:** Set \(N = 0\) in \(mg\cos\theta - N = \dfrac{mv^2}{R}\), with \(v^2\) from energy conservation
+   **Why:** \(\theta\) is measured from the top. Contact ends where the surface would have to pull the body instead of pushing it.
+
 ## 12 Momentum and systems (ahead of lectures)
 
-252. **Q:** Momentum?
+255. **Q:** Momentum?
    **A:** \(\vec p = m\vec v\)
 
-253. **Q:** Impulse (course sheet)?
+256. **Q:** Impulse (course sheet)?
    **A:** \(\Delta\vec p = \displaystyle\int\vec F\,dt\)
    **Why:** Integrate \(\vec F = d\vec p/dt\) over time.
 
-254. **Q:** Units of impulse?
+257. **Q:** Units of impulse?
    **A:** \(\mathrm{N\cdot s} = \mathrm{kg\cdot m/s}\)
 
-255. **Q:** Total momentum of a system?
+258. **Q:** Total momentum of a system?
    **A:** \(\vec P = \sum_i m_i\vec v_i\)
 
-256. **Q:** Newton's 2nd law for a system?
+259. **Q:** Newton's 2nd law for a system?
    **A:** \(\dfrac{d\vec P}{dt} = \sum\vec F_{\text{ext}}\)
    **Why:** Internal forces cancel in pairs by Newton's 3rd law.
 
-257. **Q:** When is a system's momentum conserved?
+260. **Q:** When is a system's momentum conserved?
    **A:** When the net EXTERNAL force is zero
    **Why:** Also per component: no external force along \(x\) means \(P_x\) is conserved.
 
-258. **Q:** Center of mass position?
+261. **Q:** Center of mass position?
    **A:** \(\vec R_{cm} = \dfrac{\sum_i m_i\vec r_i}{\sum_i m_i}\)
    **Why:** A weighted average of the positions: heavier parts count more.
 
-259. **Q:** Two masses on a line: center of mass?
+262. **Q:** Two masses on a line: center of mass?
    **A:** \(x_{cm} = \dfrac{m_1x_1 + m_2x_2}{m_1 + m_2}\), closer to the heavier one
    **Why:** Check: equal masses give the midpoint, \(\frac{x_1 + x_2}{2}\).
 
-260. **Q:** Velocity of the center of mass?
+263. **Q:** Velocity of the center of mass?
    **A:** \(\vec V_{cm} = \dfrac{\vec P}{M}\)
    **Why:** Differentiate \(\vec R_{cm}\): the numerator becomes \(\sum m_i\vec v_i = \vec P\).
 
-261. **Q:** How does the center of mass move?
+264. **Q:** How does the center of mass move?
    **A:** \(M\vec a_{cm} = \sum\vec F_{\text{ext}}\)
    **Why:** Like one particle with all the mass and all the external force.
 
-262. **Q:** A projectile explodes in midair (no air). The center of mass?
+265. **Q:** A projectile explodes in midair (no air). The center of mass?
    **A:** Keeps following the original parabola (until a piece hits something)
    **Why:** The explosion's forces are internal.
 
 ## 13 Collisions (ahead of lectures)
 
-263. **Q:** Why is momentum conserved in a collision?
+266. **Q:** Why is momentum conserved in a collision?
    **A:** Collision forces are internal and act briefly; external impulse during it is negligible
 
-264. **Q:** Elastic collision?
+267. **Q:** Elastic collision?
    **A:** Kinetic energy is conserved too
    **Why:** Momentum is conserved as well. Example: billiard balls, to a good approximation.
 
-265. **Q:** Inelastic collision?
+268. **Q:** Inelastic collision?
    **A:** Kinetic energy is not conserved (some goes to heat, deformation)
    **Why:** Momentum is still conserved.
 
-266. **Q:** Perfectly inelastic (bodies stick): final velocity?
+269. **Q:** Perfectly inelastic (bodies stick): final velocity?
    **A:** \(v_f = \dfrac{m_1v_1 + m_2v_2}{m_1 + m_2}\)
    **Why:** Momentum conservation with one common final velocity.
 
-267. **Q:** 1D elastic, equal masses, one initially at rest?
+270. **Q:** 1D elastic, equal masses, one initially at rest?
    **A:** They swap velocities
    **Why:** Momentum gives \(v_1 = v_1' + v_2'\), and the reversed relative velocity gives \(v_2' - v_1' = v_1\). Together: \(v_1' = 0\), \(v_2' = v_1\).
 
-268. **Q:** 1D elastic collision: what happens to the relative velocity?
+271. **Q:** 1D elastic collision: what happens to the relative velocity?
    **A:** It reverses: \(v_2' - v_1' = -(v_2 - v_1)\)
    **Why:** It follows from momentum and energy conservation together. It holds only for elastic collisions.
 
-269. **Q:** 1D elastic collision: which two equations do you solve?
+272. **Q:** 1D elastic collision: which two equations do you solve?
    **A:** Momentum conservation, plus either energy conservation or "relative velocity reverses"
    **Why:** The relative-velocity rule is the energy equation already simplified. It's linear, so it's much easier to solve.
 
-270. **Q:** A ball dropped from height \(h\) bounces back up to \(h'\). How do you get the floor's impulse?
+273. **Q:** A ball dropped from height \(h\) bounces back up to \(h'\). How do you get the floor's impulse?
    **A:** \(v = \sqrt{2gh}\) and \(v' = \sqrt{2gh'}\) from energy, then \(I = m(v + v')\), upward
    **Why:** The velocity reverses, so the speeds add. Gravity's impulse during the short contact is ignored.
 
-271. **Q:** Elastic collision seen in the CM frame: what changes?
+274. **Q:** Elastic collision seen in the CM frame: what changes?
    **A:** Only the directions; each body keeps its speed
    **Why:** In the CM frame \(\vec p_1 = -\vec p_2\), before and after. Then energy conservation, \(\frac{p^2}{2m_1} + \frac{p^2}{2m_2}\) = const, keeps the same \(|\vec p|\).
 
-272. **Q:** Elastic collision, equal masses, one at rest, NOT head-on: angle between the final velocities?
+275. **Q:** Elastic collision, equal masses, one at rest, NOT head-on: angle between the final velocities?
    **A:** \(90^\circ\)
    **Why:** Momentum: \(\vec v = \vec v_1' + \vec v_2'\). Energy: \(v^2 = v_1'^2 + v_2'^2\), which with the first holds only if \(\vec v_1'\cdot\vec v_2' = 0\).
 
-273. **Q:** The most kinetic energy a collision can lose (no external force)?
+276. **Q:** The most kinetic energy a collision can lose (no external force)?
    **A:** The kinetic energy relative to the CM, \(K_{int}\). It is all lost when the bodies stick
    **Why:** Momentum fixes \(\vec V_{cm}\), so \(\tfrac12MV_{cm}^2\) can't change. Only \(K_{int}\) can turn into heat.
 
-274. **Q:** 1D elastic, target at rest, hit at speed \(v\): a very light body hits a very heavy one? A very heavy body hits a very light one?
+277. **Q:** 1D elastic, target at rest, hit at speed \(v\): a very light body hits a very heavy one? A very heavy body hits a very light one?
    **A:** Light hits heavy: it bounces back at about \(-v\) / Heavy hits light: the light one flies off at about \(2v\)
    **Why:** The heavy body hardly changes speed. Relative to it, the light one just reverses its velocity (the relative velocity reverses).
 
 ## 14 Rotation kinematics (ahead of lectures)
 
-275. **Q:** Angular velocity and angular acceleration (course sheet)?
+278. **Q:** Angular velocity and angular acceleration (course sheet)?
    **A:** \(\omega = \dfrac{d\varphi}{dt},\quad \alpha = \dfrac{d\omega}{dt}\)
 
-276. **Q:** Constant \(\alpha\): \(\varphi(t)\)?
+279. **Q:** Constant \(\alpha\): \(\varphi(t)\)?
    **A:** \(\varphi = \varphi_0 + \omega_0 t + \tfrac12\alpha t^2\)
    **Why:** Same form as \(x(t)\) with constant \(a\).
 
-277. **Q:** Speed of a point at distance \(r\) from the axis (course sheet)?
+280. **Q:** Speed of a point at distance \(r\) from the axis (course sheet)?
    **A:** \(v = |\omega|\,r\)
    **Why:** The arc length is \(s = r\varphi\); differentiate with \(r\) fixed.
 
-278. **Q:** Tangential acceleration on a circle (course sheet)?
+281. **Q:** Tangential acceleration on a circle (course sheet)?
    **A:** \(a_t = \alpha r\)
    **Why:** Differentiate \(v = \omega r\) with \(r\) fixed.
 
-279. **Q:** Radial (centripetal) acceleration (course sheet)?
+282. **Q:** Radial (centripetal) acceleration (course sheet)?
    **A:** \(a_r = \omega^2 r\)
    **Why:** It is \(\frac{v^2}{r}\) with \(v = \omega r\).
 
-280. **Q:** Total acceleration size on a circle with changing speed?
+283. **Q:** Total acceleration size on a circle with changing speed?
    **A:** \(\sqrt{a_t^2 + a_r^2}\)
    **Why:** The two components are perpendicular.
 
-281. **Q:** Direction of the angular velocity vector?
+284. **Q:** Direction of the angular velocity vector?
    **A:** Along the axis, by the right-hand rule
    **Why:** Fingers curl with the rotation; thumb points along \(\vec\omega\).
 
-282. **Q:** Vector \(\vec A\) of fixed length rotating with angular velocity \(\vec\omega\): \(\dfrac{d\vec A}{dt}\)?
+285. **Q:** Vector \(\vec A\) of fixed length rotating with angular velocity \(\vec\omega\): \(\dfrac{d\vec A}{dt}\)?
    **A:** \(\vec\omega\times\vec A\)
    **Why:** The tip moves on a circle around \(\vec\omega\), perpendicular to both. Example: \(\dot{\hat r} = \dot\theta\,\hat\theta\) is this with \(\vec\omega = \dot\theta\,\hat k\).
 
-283. **Q:** Point of a body rotating about a fixed axis through the origin: velocity?
+286. **Q:** Point of a body rotating about a fixed axis through the origin: velocity?
    **A:** \(\vec v = \vec\omega\times\vec r\)
    **Why:** Its size is \(\omega r\sin\phi\) (\(\phi\): angle between \(\vec\omega\) and \(\vec r\)), which is \(\omega\) times the distance from the axis. It points along the point's circle.
 
 ## 15 Torque and angular momentum (ahead of lectures)
 
-284. **Q:** Torque (course sheet)?
+287. **Q:** Torque (course sheet)?
    **A:** \(\vec\tau = \vec r\times\vec F\)
    **Why:** It measures how strongly a force turns a body about the point that \(\vec r\) is measured from.
 
-285. **Q:** Size of torque?
+288. **Q:** Size of torque?
    **A:** \(\tau = rF\sin\phi\) = force × lever arm
    **Why:** \(\phi\) = angle between \(\vec r\) and \(\vec F\). Lever arm = \(r\sin\phi\).
 
-286. **Q:** When is the torque about a point zero?
+289. **Q:** When is the torque about a point zero?
    **A:** When \(\vec F\) is along \(\vec r\) (its line passes through the point), or \(\vec r = 0\)
    **Why:** Then the lever arm is zero: the force can't turn the body about that point.
 
-287. **Q:** Angular momentum of a particle (course sheet)?
+290. **Q:** Angular momentum of a particle (course sheet)?
    **A:** \(\vec\ell = \vec r\times\vec p\)
    **Why:** The rotational version of momentum, about the point that \(\vec r\) is measured from.
 
-288. **Q:** Do \(\vec\tau\) and \(\vec\ell\) depend on the choice of origin?
+291. **Q:** Do \(\vec\tau\) and \(\vec\ell\) depend on the choice of origin?
    **A:** Yes
    **Why:** Both use \(\vec r\), which is measured from that point.
 
-289. **Q:** Rotational Newton's 2nd law (course sheet)?
+292. **Q:** Rotational Newton's 2nd law (course sheet)?
    **A:** \(\dfrac{d\vec L}{dt} = \sum\vec\tau_{\text{ext}}\)
    **Why:** Torques from internal forces cancel (for central forces).
 
-290. **Q:** When is angular momentum conserved?
+293. **Q:** When is angular momentum conserved?
    **A:** When the net external torque (about that point) is zero
    **Why:** From \(\frac{d\vec L}{dt} = \sum\vec\tau_{\text{ext}}\): zero torque means \(\vec L\) doesn't change.
 
-291. **Q:** Particle moving in a straight line at constant velocity: \(\vec\ell\) about the origin?
+294. **Q:** Particle moving in a straight line at constant velocity: \(\vec\ell\) about the origin?
    **A:** Constant (\(= mvd\), \(d\) = perpendicular distance to the line)
    **Why:** No force, so no torque.
 
-292. **Q:** Rigid body about a fixed axis: angular momentum along the axis (course sheet)?
+295. **Q:** Rigid body about a fixed axis: angular momentum along the axis (course sheet)?
    **A:** \(L = I\omega\)
    **Why:** Like \(p = mv\): \(I\) plays the role of the mass and \(\omega\) of the velocity.
 
-293. **Q:** Rigid body about a fixed axis: Newton's 2nd law (course sheet)?
+296. **Q:** Rigid body about a fixed axis: Newton's 2nd law (course sheet)?
    **A:** \(\sum\tau = I\alpha\)
    **Why:** Like \(F = ma\). It is \(\frac{dL}{dt} = \tau\) with \(L = I\omega\) and constant \(I\).
 
-294. **Q:** Angular momentum of a system (course sheet)?
+297. **Q:** Angular momentum of a system (course sheet)?
    **A:** \(\vec L = \vec L_{cm} + \vec L_{int}\), with \(\vec L_{cm} = M\vec R_{cm}\times\vec V_{cm}\)
 
-295. **Q:** Skater pulls her arms in. What happens and why?
+298. **Q:** Skater pulls her arms in. What happens and why?
    **A:** Spins faster: \(I\) drops, and \(L = I\omega\) is conserved
 
-296. **Q:** Conditions for a rigid body in static equilibrium?
+299. **Q:** Conditions for a rigid body in static equilibrium?
    **A:** \(\sum\vec F = 0\) and \(\sum\vec\tau = 0\)
    **Why:** If \(\sum\vec F = 0\), the total torque is the same about every point, so pick any convenient point.
 
-297. **Q:** Atwood machine whose pulley has moment of inertia \(I\) (rope doesn't slip): are the two tensions equal?
+300. **Q:** Atwood machine whose pulley has moment of inertia \(I\) (rope doesn't slip): are the two tensions equal?
    **A:** No: \((T_1 - T_2)R = I\alpha\), with \(\alpha = \dfrac{a}{R}\)
    **Why:** The difference of the tensions gives the torque that spins the pulley up. Only a massless pulley (\(I = 0\)) has equal tensions.
 
-298. **Q:** Torque of gravity on an extended body (uniform \(\vec g\))?
+301. **Q:** Torque of gravity on an extended body (uniform \(\vec g\))?
    **A:** \(\vec\tau = \vec R_{cm}\times M\vec g\): as if all the weight acted at the CM
    **Why:** \(\sum\vec r_j\times m_j\vec g = \left(\sum m_j\vec r_j\right)\times\vec g\). So gravity gives no torque about the CM itself.
 
-299. **Q:** Angular impulse?
+302. **Q:** Angular impulse?
    **A:** \(\displaystyle\int\vec\tau\,dt = \Delta\vec L\)
    **Why:** Integrate \(\frac{d\vec L}{dt} = \vec\tau\) over time, just like \(\int\vec F\,dt = \Delta\vec p\).
 
-300. **Q:** Power delivered by a torque on a body rotating about a fixed axis?
+303. **Q:** Power delivered by a torque on a body rotating about a fixed axis?
    **A:** \(P = \tau\omega\)
    **Why:** Only the tangential part \(F_t\) of a force at radius \(r\) does work: \(dW = F_tr\,d\theta = \tau\,d\theta\). Divide by \(dt\).
 
 ## 16 Rigid bodies (ahead of lectures)
 
-301. **Q:** Moment of inertia (course sheet)?
+304. **Q:** Moment of inertia (course sheet)?
    **A:** \(I = \sum_i m_i R_i^2\), \(R_i\) = distance from the AXIS
    **Why:** Distance from the axis, not from the origin.
 
-302. **Q:** Units of \(I\)?
+305. **Q:** Units of \(I\)?
    **A:** \(\mathrm{kg\cdot m^2}\)
    **Why:** Mass times distance squared, from \(I = \sum m_iR_i^2\).
 
-303. **Q:** Parallel-axis (Steiner) theorem?
+306. **Q:** Parallel-axis (Steiner) theorem?
    **A:** \(I_O = I_{cm} + Md^2\)
    **Why:** \(d\) = distance between the two parallel axes; one must pass through the center of mass.
 
-304. **Q:** About which of many parallel axes is \(I\) smallest?
+307. **Q:** About which of many parallel axes is \(I\) smallest?
    **A:** The one through the center of mass
    **Why:** Steiner: any other axis adds \(Md^2 \gt  0\).
 
-305. **Q:** Thin ring (hoop), axis through its center perpendicular to its plane?
+308. **Q:** Thin ring (hoop), axis through its center perpendicular to its plane?
    **A:** \(MR^2\)
    **Why:** All the mass is at distance \(R\).
 
-306. **Q:** Uniform disk (or solid cylinder), axis through its center perpendicular to its face?
+309. **Q:** Uniform disk (or solid cylinder), axis through its center perpendicular to its face?
    **A:** \(\tfrac12 MR^2\)
    **Why:** Less than the ring's \(MR^2\), because most of the mass is closer to the axis than \(R\).
 
-307. **Q:** Thin rod of length \(L\) about its center (perpendicular axis)?
+310. **Q:** Thin rod of length \(L\) about its center (perpendicular axis)?
    **A:** \(\tfrac{1}{12}ML^2\)
 
-308. **Q:** Thin rod of length \(L\) about one end (perpendicular axis)?
+311. **Q:** Thin rod of length \(L\) about one end (perpendicular axis)?
    **A:** \(\tfrac13 ML^2\)
    **Why:** Steiner: \(\frac{1}{12}ML^2 + M(\frac{L}{2})^2\).
 
-309. **Q:** Solid sphere about a diameter?
+312. **Q:** Solid sphere about a diameter?
    **A:** \(\tfrac25 MR^2\)
    **Why:** Less than the shell's \(\tfrac23MR^2\): the mass is spread inward, closer to the axis.
 
-310. **Q:** Thin spherical shell about a diameter?
+313. **Q:** Thin spherical shell about a diameter?
    **A:** \(\tfrac23 MR^2\)
 
-311. **Q:** Kinetic energy of a rigid body (course sheet)?
+314. **Q:** Kinetic energy of a rigid body (course sheet)?
    **A:** \(K = \dfrac{MV_{cm}^2}{2} + \dfrac{I_{cm}\omega^2}{2}\)
    **Why:** Motion of the center of mass + rotation about it.
 
-312. **Q:** Rolling without slipping: relation between \(v_{cm}\) and \(\omega\)?
+315. **Q:** Rolling without slipping: relation between \(v_{cm}\) and \(\omega\)?
    **A:** \(v_{cm} = \omega R\)
    **Why:** The contact point is momentarily at rest.
 
-313. **Q:** Rolling without slipping: velocity of the contact point?
+316. **Q:** Rolling without slipping: velocity of the contact point?
    **A:** 0
    **Why:** \(v_{cm} - \omega R = 0\).
 
-314. **Q:** Rolling without slipping down a slope: how do you find the acceleration?
+317. **Q:** Rolling without slipping down a slope: how do you find the acceleration?
    **A:** Newton for the center of mass + torque about the center, linked by \(a = \alpha R\)
    **Why:** Friction appears in both equations; the rolling condition lets you eliminate it. Energy conservation also works.
 
-315. **Q:** Race down a slope, rolling without slipping: hoop vs solid disk. Who wins?
+318. **Q:** Race down a slope, rolling without slipping: hoop vs solid disk. Who wins?
    **A:** The disk
    **Why:** Smaller \(I/(MR^2)\) (½ vs 1), so less energy goes into spinning.
 
-316. **Q:** Does static friction do work on a body rolling without slipping?
+319. **Q:** Does static friction do work on a body rolling without slipping?
    **A:** No
    **Why:** It acts at the contact point, which isn't moving.
 
-317. **Q:** Moment of inertia of a continuous body?
+320. **Q:** Moment of inertia of a continuous body?
    **A:** \(I = \displaystyle\int r_\perp^2\,dm\), with \(r_\perp\) = distance from the axis
    **Why:** The sum \(\sum m_iR_i^2\) with the mass spread out. Write \(dm\) the same way as for the center of mass.
 
-318. **Q:** Perpendicular-axis theorem (flat body in the \(xy\) plane)?
+321. **Q:** Perpendicular-axis theorem (flat body in the \(xy\) plane)?
    **A:** \(I_z = I_x + I_y\)
    **Why:** For each piece, distance\(^2\) from the \(z\) axis is \(x^2 + y^2\). Only for flat bodies; example: a disk has \(I_x = \frac14MR^2\).
 
-319. **Q:** Physical pendulum (a body swinging about a fixed pivot), small angles: \(\omega\)?
+322. **Q:** Physical pendulum (a body swinging about a fixed pivot), small angles: \(\omega\)?
    **A:** \(\omega = \sqrt{\dfrac{Mgl}{I}}\)
    **Why:** \(l\): pivot to CM; \(I\): about the pivot. Gravity's torque \(-Mgl\sin\theta \approx -Mgl\theta\) gives SHM.
 
-320. **Q:** Is \(\vec L\) always parallel to \(\vec\omega\)?
+323. **Q:** Is \(\vec L\) always parallel to \(\vec\omega\)?
    **A:** No: only when the body spins about a principal axis (e.g. a symmetry axis)
    **Why:** In general \(L_i = I_{ij}\omega_j\). A rod tilted to its rotation axis has \(\vec L\) tilted too, and needs a torque to keep turning.
 
-321. **Q:** Gyroscope with a fast spin \(L_s = I_s\omega_s\), CM a distance \(l\) from the pivot, axle horizontal: precession rate?
+324. **Q:** Gyroscope with a fast spin \(L_s = I_s\omega_s\), CM a distance \(l\) from the pivot, axle horizontal: precession rate?
    **A:** \(\Omega = \dfrac{\tau}{L_s} = \dfrac{Mgl}{I_s\omega_s}\)
    **Why:** The torque is horizontal and perpendicular to \(\vec L_s\), so it only swings \(\vec L_s\) around: \(\tau = \Omega L_s\). Valid when the spin is fast (\(\Omega \ll \omega_s\)).
 
 ## 17 Harmonic motion (ahead of lectures)
 
-322. **Q:** Equation of simple harmonic motion (course sheet)?
+325. **Q:** Equation of simple harmonic motion (course sheet)?
    **A:** \(m\ddot x = -kx\), with \(\omega^2 = k/m\)
    **Why:** A restoring force proportional to the displacement: it always pushes back toward \(x = 0\).
 
-323. **Q:** General solution of SHM (course sheet)?
+326. **Q:** General solution of SHM (course sheet)?
    **A:** \(x = A\cos(\omega t + \phi)\)
    **Why:** Check: differentiating \(\cos\) twice gives \(\ddot x = -\omega^2 x\).
 
-324. **Q:** What fixes \(A\) and \(\phi\) in SHM?
+327. **Q:** What fixes \(A\) and \(\phi\) in SHM?
    **A:** The initial conditions (\(x_0\) and \(v_0\))
    **Why:** Second-order equation, so two constants.
 
-325. **Q:** Does the period of SHM depend on the amplitude?
+328. **Q:** Does the period of SHM depend on the amplitude?
    **A:** No
    **Why:** \(\omega = \sqrt{k/m}\) has no \(A\) in it.
 
-326. **Q:** SHM: maximum speed?
+329. **Q:** SHM: maximum speed?
    **A:** \(A\omega\)
    **Why:** \(v = -A\omega\sin(\omega t + \phi)\).
 
-327. **Q:** SHM: maximum acceleration?
+330. **Q:** SHM: maximum acceleration?
    **A:** \(A\omega^2\)
    **Why:** \(a = -\omega^2 x\), largest at \(x = \pm A\).
 
-328. **Q:** SHM: where is the speed largest?
+331. **Q:** SHM: where is the speed largest?
    **A:** At the equilibrium point (\(x = 0\))
    **Why:** There all the energy is kinetic.
 
-329. **Q:** Total energy of SHM?
+332. **Q:** Total energy of SHM?
    **A:** \(E = \tfrac12 kA^2\)
    **Why:** At \(x = A\) the speed is 0, so all energy is spring energy.
 
-330. **Q:** Small oscillations around a minimum \(x_c\) of \(U(x)\) (course sheet): effective \(k\)?
+333. **Q:** Small oscillations around a minimum \(x_c\) of \(U(x)\) (course sheet): effective \(k\)?
    **A:** \(k = \left.\dfrac{d^2U}{dx^2}\right|_{x_c}\)
    **Why:** Taylor: \(U \approx U(x_c) + \tfrac12 U''(x_c)(x - x_c)^2\), since \(U'(x_c) = 0\).
 
-331. **Q:** Simple pendulum (small angles): \(\omega\)?
+334. **Q:** Simple pendulum (small angles): \(\omega\)?
    **A:** \(\omega = \sqrt{g/L}\)
    **Why:** \(\sin\theta\approx\theta\) turns the equation into SHM. Mass cancels.
 
-332. **Q:** How do you find the oscillation frequency of any system?
+335. **Q:** How do you find the oscillation frequency of any system?
    **A:** Bring its equation of motion to the form \(\ddot x = -\omega^2 x\) + constant; read off \(\omega\)
    **Why:** \(\omega\) is the square root of the coefficient of \(x\). A constant term only shifts the equilibrium point.
 
-333. **Q:** Normal mode of coupled oscillators?
+336. **Q:** Normal mode of coupled oscillators?
    **A:** A motion where every part oscillates at the same frequency, with fixed amplitude ratios
    **Why:** Any motion of the system is a sum of its normal modes. \(N\) coupled coordinates give \(N\) modes.
 
-334. **Q:** Two equal masses \(m\) between two walls, joined in a line by three equal springs \(k\): the normal modes?
+337. **Q:** Two equal masses \(m\) between two walls, joined in a line by three equal springs \(k\): the normal modes?
    **A:** In phase: \(\omega = \sqrt{k/m}\) / Opposite: \(\omega = \sqrt{3k/m}\)
    **Why:** In phase, the middle spring never stretches. Moving oppositely, each mass feels its outer spring plus the middle one stretched twice as much.
 
-335. **Q:** Quality factor \(Q\) of a lightly damped oscillator, \(m\ddot x = -kx - b\dot x\)?
+338. **Q:** Quality factor \(Q\) of a lightly damped oscillator, \(m\ddot x = -kx - b\dot x\)?
    **A:** \(Q = \dfrac{\omega_0 m}{b}\), with \(\omega_0 = \sqrt{k/m}\)
    **Why:** \(Q \approx 2\pi\times\) (stored energy) / (energy lost per cycle). Large \(Q\): many swings before it dies out, and a sharp resonance.
 
-336. **Q:** Lightly damped oscillator (\(m\ddot x = -kx - b\dot x\)): how does its energy decay?
+339. **Q:** Lightly damped oscillator (\(m\ddot x = -kx - b\dot x\)): how does its energy decay?
    **A:** \(E \propto e^{-bt/m}\)
    **Why:** The amplitude decays like \(e^{-bt/2m}\), and the energy goes as the amplitude squared.
 
+340. **Q:** Pendulum of length \(L\) at angle \(\theta\): height above the lowest point, and its small-angle form?
+   **A:** \(h = L(1 - \cos\theta) \approx \tfrac12 L\theta^2\)
+   **Why:** \(\cos\theta \approx 1 - \frac{\theta^2}{2}\). So \(U \approx \frac12 mgL\,\theta^2\), the shape of a spring's potential, which is why small swings are SHM.
+
 ## 18 Special relativity (ahead of lectures)
 
-337. **Q:** The two postulates of special relativity?
+341. **Q:** The two postulates of special relativity?
    **A:** Physics laws are the same in all inertial frames; \(c\) is the same in all inertial frames
 
-338. **Q:** \(\gamma\) (course sheet)?
+342. **Q:** \(\gamma\) (course sheet)?
    **A:** \(\gamma = \dfrac{1}{\sqrt{1 - v^2/c^2}}\)
 
-339. **Q:** Range of \(\gamma\)?
+343. **Q:** Range of \(\gamma\)?
    **A:** \(\gamma \ge 1\); \(\gamma \to 1\) when \(v \ll c\)
    **Why:** \(v \lt c\), so the square root is at most 1 and its inverse is at least 1.
 
-340. **Q:** Lorentz transformation for \(x'\) (boost along \(x\))?
+344. **Q:** Lorentz transformation for \(x'\) (boost along \(x\))?
    **A:** \(x' = \gamma(x - vt)\)
    **Why:** The ordinary \(x - vt\), multiplied by \(\gamma\). For \(v \ll c\), \(\gamma \to 1\) and the ordinary rule is back.
 
-341. **Q:** Lorentz transformation for \(t'\) (boost along \(x\))?
+345. **Q:** Lorentz transformation for \(t'\) (boost along \(x\))?
    **A:** \(t' = \gamma\left(t - \dfrac{vx}{c^2}\right)\)
 
-342. **Q:** Boost along \(x\): what happens to \(y\) and \(z\)?
+346. **Q:** Boost along \(x\): what happens to \(y\) and \(z\)?
    **A:** Unchanged: \(y' = y,\ z' = z\)
    **Why:** There is no relative motion along those directions.
 
-343. **Q:** Spacetime interval, this course's sign convention?
+347. **Q:** Spacetime interval, this course's sign convention?
    **A:** \(ds^2 = -c^2dt^2\) \(+\,dx^2 + dy^2 + dz^2\)
    **Why:** Note the minus on the time part. Some books use the opposite signs.
 
-344. **Q:** Is \(ds^2\) the same in all inertial frames?
+348. **Q:** Is \(ds^2\) the same in all inertial frames?
    **A:** Yes, it's invariant
 
-345. **Q:** In this course's convention, a timelike interval (\(|dx| \lt  c\,dt\)) has \(ds^2\)?
+349. **Q:** In this course's convention, a timelike interval (\(|dx| \lt  c\,dt\)) has \(ds^2\)?
    **A:** Negative
    **Why:** The \(-c^2dt^2\) term is the bigger one.
 
-346. **Q:** Proper time \(\tau\)?
+350. **Q:** Proper time \(\tau\)?
    **A:** Time between two events in the frame where they happen at the same place
    **Why:** For example, time read on a clock moving with the object.
 
-347. **Q:** Time dilation?
+351. **Q:** Time dilation?
    **A:** \(\Delta t = \gamma\,\Delta\tau\)
    **Why:** A moving clock runs slow: the frame where it moves measures more time.
 
-348. **Q:** Length contraction?
+352. **Q:** Length contraction?
    **A:** \(L = \dfrac{L_0}{\gamma}\)
    **Why:** \(L_0\) = proper length, measured in the object's rest frame. Only the length along the motion shrinks.
 
-349. **Q:** Why aren't simultaneous events always simultaneous in another frame?
+353. **Q:** Why aren't simultaneous events always simultaneous in another frame?
    **A:** \(t' = \gamma(t - vx/c^2)\) depends on \(x\)
    **Why:** Same \(t\) at different \(x\) gives different \(t'\).
 
-350. **Q:** Relativistic velocity addition (course sheet), \(x\) component?
+354. **Q:** Relativistic velocity addition (course sheet), \(x\) component?
    **A:** \(V_x' = \dfrac{V_x - v}{1 - V_xv/c^2}\)
 
-351. **Q:** Relativistic velocity addition (course sheet), \(y\) component?
+355. **Q:** Relativistic velocity addition (course sheet), \(y\) component?
    **A:** \(V_y' = \dfrac{V_y}{\gamma\left(1 - V_xv/c^2\right)}\)
    **Why:** \(y' = y\), but time transforms.
 
-352. **Q:** Velocity addition: what if \(V_x = c\)?
+356. **Q:** Velocity addition: what if \(V_x = c\)?
    **A:** \(V_x' = c\) too
    **Why:** Light has the same speed in every frame.
 
-353. **Q:** Velocity addition when all speeds \(\ll c\)?
+357. **Q:** Velocity addition when all speeds \(\ll c\)?
    **A:** \(V_x' \approx V_x - v\) (the ordinary rule)
    **Why:** The \(V_xv/c^2\) term is tiny.
 
-354. **Q:** Relativistic momentum?
+358. **Q:** Relativistic momentum?
    **A:** \(\vec p = \gamma m\vec v\)
    **Why:** For \(v \ll c\), \(\gamma \to 1\) and it becomes the ordinary \(m\vec v\).
 
-355. **Q:** Relativistic energy?
+359. **Q:** Relativistic energy?
    **A:** \(E = \gamma mc^2\); rest energy \(mc^2\)
    **Why:** Even at rest (\(\gamma = 1\)) a body has the energy \(mc^2\).
 
-356. **Q:** 4-momentum (course sheet)?
+360. **Q:** 4-momentum (course sheet)?
    **A:** \(P^\mu = \left(\dfrac{E}{c},\ \vec P\right)\) / \(= (\gamma mc,\ \gamma m\vec V)\)
 
-357. **Q:** Square of the 4-momentum, this course's convention?
+361. **Q:** Square of the 4-momentum, this course's convention?
    **A:** \(P^2 = -\dfrac{E^2}{c^2} + \vec P^2 = -m^2c^2\)
 
-358. **Q:** Energy-momentum relation?
+362. **Q:** Energy-momentum relation?
    **A:** \(E^2 = (pc)^2 + (mc^2)^2\)
    **Why:** Same as \(P^2 = -m^2c^2\), multiplied by \(-c^2\).
 
-359. **Q:** Energy of a massless particle (like light)?
+363. **Q:** Energy of a massless particle (like light)?
    **A:** \(E = pc\)
    **Why:** Set \(m = 0\) in \(E^2 = (pc)^2 + (mc^2)^2\).
 
-360. **Q:** Relativistic kinetic energy?
+364. **Q:** Relativistic kinetic energy?
    **A:** \(K = (\gamma - 1)mc^2\)
    **Why:** For \(v \ll c\) it becomes \(\tfrac12 mv^2\).
 
-361. **Q:** Relativistic Doppler effect: source and observer approaching at speed \(v\) (\(\beta = v/c\))?
+365. **Q:** Relativistic Doppler effect: source and observer approaching at speed \(v\) (\(\beta = v/c\))?
    **A:** \(f = f_0\sqrt{\dfrac{1 + \beta}{1 - \beta}}\) (higher)
    **Why:** \(f_0\) is the frequency in the source's own frame; moving apart, change \(\beta\) to \(-\beta\) (lower). Unlike sound, only the relative speed matters.
 
-362. **Q:** Invariant mass \(M\) of a system of particles?
+366. **Q:** Invariant mass \(M\) of a system of particles?
    **A:** \(M^2c^4 = \left(\sum E\right)^2 - \left(\sum\vec p\right)^2c^2\), the same in every frame
    **Why:** It is minus \(c^2\) times the square of the total 4-momentum. In the CM frame \(\sum\vec p = 0\), so there \(Mc^2\) is the total energy.
 
-363. **Q:** Is a system's rest mass the sum of its particles' rest masses?
+367. **Q:** Is a system's rest mass the sum of its particles' rest masses?
    **A:** No. Total energy and momentum are conserved, not the sum of rest masses
    **Why:** Two photons moving apart have \(M \gt 0\) though each has \(m = 0\). The particles' kinetic energy counts toward \(M\).
 
-364. **Q:** Relativistic Newton's 2nd law: is \(\vec F = m\vec a\)?
+368. **Q:** Relativistic Newton's 2nd law: is \(\vec F = m\vec a\)?
    **A:** No: \(\vec F = \dfrac{d\vec p}{dt}\), with \(\vec p = \gamma m\vec v\)
    **Why:** \(\gamma\) changes with the speed, so in general \(\vec F\) is not even parallel to \(\vec a\).
 
 ## 19 Formula sheet terms (Hebrew)
 
-365. **Q:** מהירות רגעית
+369. **Q:** מהירות רגעית
    **A:** instantaneous velocity
 
-366. **Q:** תאוצה רגעית
+370. **Q:** תאוצה רגעית
    **A:** instantaneous acceleration
 
-367. **Q:** כוח הכבידה
+371. **Q:** כוח הכבידה
    **A:** gravitational force (weight)
 
-368. **Q:** כוח הקפיץ
+372. **Q:** כוח הקפיץ
    **A:** spring force
 
-369. **Q:** כוח חיכוך סטטי / קינטי
+373. **Q:** כוח חיכוך סטטי / קינטי
    **A:** static / kinetic friction
 
-370. **Q:** מתקף
+374. **Q:** מתקף
    **A:** impulse
 
-371. **Q:** תנע
+375. **Q:** תנע
    **A:** momentum
 
-372. **Q:** הספק
+376. **Q:** הספק
    **A:** power
 
-373. **Q:** עבודה
+377. **Q:** עבודה
    **A:** work
 
-374. **Q:** משפט עבודה-אנרגיה
+378. **Q:** משפט עבודה-אנרגיה
    **A:** work-energy theorem
 
-375. **Q:** אנרגיה מכנית
+379. **Q:** אנרגיה מכנית
    **A:** mechanical energy
 
-376. **Q:** כוחות לא משמרים
+380. **Q:** כוחות לא משמרים
    **A:** non-conservative forces
 
-377. **Q:** מרכז המסה
+381. **Q:** מרכז המסה
    **A:** center of mass
 
-378. **Q:** זווית הסיבוב, מהירות זוויתית, תאוצה זוויתית
+382. **Q:** זווית הסיבוב, מהירות זוויתית, תאוצה זוויתית
    **A:** rotation angle, angular velocity, angular acceleration
 
-379. **Q:** תנועה הרמונית פשוטה
+383. **Q:** תנועה הרמונית פשוטה
    **A:** simple harmonic motion
 
-380. **Q:** תנע זוויתי
+384. **Q:** תנע זוויתי
    **A:** angular momentum
 
-381. **Q:** מומנט פיתול (מומנט כוח)
+385. **Q:** מומנט פיתול (מומנט כוח)
    **A:** torque
 
-382. **Q:** מומנט התמד
+386. **Q:** מומנט התמד
    **A:** moment of inertia
 
-383. **Q:** משפט שטיינר
+387. **Q:** משפט שטיינר
    **A:** parallel-axis (Steiner) theorem
 
-384. **Q:** גוף קשיח
+388. **Q:** גוף קשיח
    **A:** rigid body
 
-385. **Q:** אלמנט אורך במרחב-זמן
+389. **Q:** אלמנט אורך במרחב-זמן
    **A:** spacetime interval (ds²)
 
-386. **Q:** טרנספורמציות לורנץ
+390. **Q:** טרנספורמציות לורנץ
    **A:** Lorentz transformations
 
-387. **Q:** חיבור מהירויות
+391. **Q:** חיבור מהירויות
    **A:** velocity addition
 
-388. **Q:** וקטור תנע-אנרגיה יחסותי
+392. **Q:** וקטור תנע-אנרגיה יחסותי
    **A:** relativistic 4-momentum
 
 ## 20 Momentum, center of mass, impulse (K&K 4.1-4.6)
 
-389. **Q:** \(\vec F_{jk}\) in a system of particles?
+393. **Q:** \(\vec F_{jk}\) in a system of particles?
    **A:** The force on particle \(j\) exerted by particle \(k\) (an internal force)
    **Why:** By the 3rd law \(\vec F_{kj} = -\vec F_{jk}\). So when you add the forces on all the particles, the internal ones cancel in pairs.
 
-390. **Q:** What decides whether a force is internal or external?
+394. **Q:** What decides whether a force is internal or external?
    **A:** Which bodies you chose to include in the system
    **Why:** The rope between two blocks is internal if both blocks are in the system, external if you take one block alone.
 
-391. **Q:** Total momentum is conserved. Is each body's momentum constant?
+395. **Q:** Total momentum is conserved. Is each body's momentum constant?
    **A:** No, only the sum
    **Why:** Internal forces move momentum from one body to another; what one gains, the other loses.
 
-392. **Q:** Center of mass of a continuous body?
+396. **Q:** Center of mass of a continuous body?
    **A:** \(\vec R_{cm} = \dfrac{1}{M}\displaystyle\int\vec r\,dm\)
    **Why:** The sum \(\sum m_j\vec r_j\) becomes an integral when the mass is spread out. \(M = \int dm\) is the total mass.
 
-393. **Q:** \(dm\) for a thin rod, a thin sheet, a solid?
+397. **Q:** \(dm\) for a thin rod, a thin sheet, a solid?
    **A:** Rod: \(dm = \lambda\,dx\) / Sheet: \(dm = \sigma\,dA\) / Solid: \(dm = \rho\,dV\)
    **Why:** \(\lambda\), \(\sigma\), \(\rho\) are the mass per unit length, per unit area and per unit volume.
 
-394. **Q:** Uniform body of mass \(M\) (length \(L\), area \(A\) or volume \(V\)): \(\lambda\), \(\sigma\) and \(\rho\)?
+398. **Q:** Uniform body of mass \(M\) (length \(L\), area \(A\) or volume \(V\)): \(\lambda\), \(\sigma\) and \(\rho\)?
    **A:** \(\lambda = \dfrac{M}{L}\), \(\sigma = \dfrac{M}{A}\), \(\rho = \dfrac{M}{V}\)
    **Why:** Uniform means the same mass in every piece of the same size, so divide the mass by the length, area or volume.
 
-395. **Q:** Center-of-mass integral: the key step?
+399. **Q:** Center-of-mass integral: the key step?
    **A:** Write \(dm\) in terms of one variable (e.g. \(dm = \lambda\,dx\)) with limits that cover the whole body
    **Why:** Then \(\int\vec r\,dm\) is an ordinary integral. Find \(M = \int dm\) the same way, or from the density.
 
-396. **Q:** How do you compute the vector \(\vec R_{cm}\) in practice?
+400. **Q:** How do you compute the vector \(\vec R_{cm}\) in practice?
    **A:** One component at a time: \(X = \dfrac1M\displaystyle\int x\,dm\), and the same for \(Y\), \(Z\)
    **Why:** Use symmetry first: often some components are zero without any integral.
 
-397. **Q:** Symmetry shortcut for the center of mass?
+401. **Q:** Symmetry shortcut for the center of mass?
    **A:** If the body AND its density are symmetric about a plane or an axis, the CM lies on it
    **Why:** Each piece on one side has a mirror piece on the other side, so their contributions across it cancel.
 
-398. **Q:** Must the center of mass be inside the body?
+402. **Q:** Must the center of mass be inside the body?
    **A:** No: a ring's CM is at its empty center
    **Why:** The CM is a mass-weighted average position, not a point of material.
 
-399. **Q:** Center of mass of a body made of several parts?
+403. **Q:** Center of mass of a body made of several parts?
    **A:** Treat each part as a point mass at its own CM: \(\vec R_{cm} = \dfrac{\sum M_i\vec R_i}{\sum M_i}\)
    **Why:** \(M_i\), \(\vec R_i\): mass and CM of part \(i\). The integral over the whole body splits into one integral per part.
 
-400. **Q:** Center of mass of a body with a piece cut out?
+404. **Q:** Center of mass of a body with a piece cut out?
    **A:** Treat the hole as a NEGATIVE mass: \(\vec R_{cm} = \dfrac{M\vec R_M - m\vec R_m}{M - m}\)
    **Why:** \(M\), \(\vec R_M\): the full body before cutting; \(m\), \(\vec R_m\): the removed piece. Full body = what's left + the piece, so subtract the piece.
 
-401. **Q:** Non-uniform rod from \(x = 0\) to \(L\), density \(\lambda(x)\): center of mass?
+405. **Q:** Non-uniform rod from \(x = 0\) to \(L\), density \(\lambda(x)\): center of mass?
    **A:** \(X = \dfrac{\int_0^L x\,\lambda(x)\,dx}{\int_0^L \lambda(x)\,dx}\)
    **Why:** The denominator is the mass \(M\). Where \(\lambda\) is larger, \(X\) is pulled toward that end.
 
-402. **Q:** Area element \(dA\) in polar coordinates (for a 2D center-of-mass integral)?
+406. **Q:** Area element \(dA\) in polar coordinates (for a 2D center-of-mass integral)?
    **A:** \(dA = r\,dr\,d\theta\)
    **Why:** A small patch has sides \(dr\) and \(r\,d\theta\) (a piece of arc). Forgetting the \(r\) is a common mistake.
 
-403. **Q:** Thin wire arc (circle of radius \(R\)): how do you write \(dm\) and the position of the piece?
+407. **Q:** Thin wire arc (circle of radius \(R\)): how do you write \(dm\) and the position of the piece?
    **A:** \(dm = \lambda R\,d\theta\), at \((R\cos\theta,\ R\sin\theta)\)
    **Why:** An arc of angle \(d\theta\) has length \(R\,d\theta\). Then integrate over \(\theta\).
 
-404. **Q:** Uniform thin semicircular wire of radius \(R\): center of mass?
+408. **Q:** Uniform thin semicircular wire of radius \(R\): center of mass?
    **A:** On the symmetry axis, \(\dfrac{2R}{\pi}\) from the circle's center
    **Why:** \(\frac{1}{\pi R}\int_0^\pi R\sin\theta\,R\,d\theta = \frac{2R}{\pi}\). It is outside the wire, in the empty middle.
 
-405. **Q:** Uniform semicircular disk (half a flat disk) of radius \(R\): center of mass?
+409. **Q:** Uniform semicircular disk (half a flat disk) of radius \(R\): center of mass?
    **A:** On the symmetry axis, \(\dfrac{4R}{3\pi}\) from the center
    **Why:** Smaller than the wire's \(\frac{2R}{\pi}\): the disk also has mass near the center.
 
-406. **Q:** Uniform flat triangle with corners \(\vec r_1, \vec r_2, \vec r_3\): center of mass?
+410. **Q:** Uniform flat triangle with corners \(\vec r_1, \vec r_2, \vec r_3\): center of mass?
    **A:** \(\vec R_{cm} = \dfrac{\vec r_1 + \vec r_2 + \vec r_3}{3}\), where the medians meet
    **Why:** It lies \(\tfrac23\) of the way from each corner to the middle of the opposite side.
 
-407. **Q:** Uniform solid hemisphere: which slices make the CM integral easy?
+411. **Q:** Uniform solid hemisphere: which slices make the CM integral easy?
    **A:** Thin disks parallel to the flat face: \(dm = \rho\,\pi(R^2 - z^2)\,dz\)
    **Why:** Every point of a slice has the same height \(z\) above the flat face, so \(\int z\,dm\) is a 1D integral. The slice's radius comes from \(r^2 + z^2 = R^2\).
 
-408. **Q:** Uniform solid hemisphere of radius \(R\): center of mass?
+412. **Q:** Uniform solid hemisphere of radius \(R\): center of mass?
    **A:** On the axis, \(\dfrac{3R}{8}\) from the flat face
    **Why:** Slices near the flat face are bigger, so the CM sits below \(\frac{R}{2}\).
 
-409. **Q:** Uniform thin hemispherical shell (a bowl) of radius \(R\): center of mass?
+413. **Q:** Uniform thin hemispherical shell (a bowl) of radius \(R\): center of mass?
    **A:** On the axis, \(\dfrac{R}{2}\) from the rim's plane
    **Why:** Higher than the solid hemisphere's \(\frac{3R}{8}\): the shell has no mass near the flat face's center.
 
-410. **Q:** Uniform solid cone of height \(h\): center of mass?
+414. **Q:** Uniform solid cone of height \(h\): center of mass?
    **A:** On the axis, \(\dfrac{h}{4}\) above the base
    **Why:** Most of the volume is near the wide base. Slice it into disks whose radius shrinks linearly toward the tip.
 
-411. **Q:** No external force on a system: how does its center of mass move?
+415. **Q:** No external force on a system: how does its center of mass move?
    **A:** In a straight line at constant velocity (it stays put if it starts at rest)
    **Why:** \(M\ddot{\vec R}_{cm} = \sum\vec F_{\text{ext}} = 0\). The parts can move in any way.
 
-412. **Q:** Person walks along a boat on frictionless water: how do you find how far the boat moves?
+416. **Q:** Person walks along a boat on frictionless water: how do you find how far the boat moves?
    **A:** The CM doesn't move: \(m\,\Delta x_{\text{person}} + M\,\Delta x_{\text{boat}} = 0\)
    **Why:** \(m\): person, \(M\): boat; both \(\Delta x\) are measured relative to the water, not to the boat. Water friction is ignored, so nothing external acts horizontally.
 
-413. **Q:** Person walks a distance \(L\) along the boat. Is the person's displacement relative to the water \(L\)?
+417. **Q:** Person walks a distance \(L\) along the boat. Is the person's displacement relative to the water \(L\)?
    **A:** No: it's \(L + \Delta x_{\text{boat}}\) (with signs)
    **Why:** \(L\) is measured relative to the boat, which moves the other way. Mixing frames is the classic mistake here.
 
-414. **Q:** A shell splits in two in midair, and both pieces land at the same time on level ground. Where are they?
+418. **Q:** A shell splits in two in midair, and both pieces land at the same time on level ground. Where are they?
    **A:** Their CM lands where the whole shell would have: \(m_1x_1 + m_2x_2 = (m_1 + m_2)X\)
    **Why:** \(X\): the landing point with no explosion. The split is internal, and until the landing only gravity acts.
 
-415. **Q:** A baton is thrown spinning through the air (no air drag): how does its center of mass move?
+419. **Q:** A baton is thrown spinning through the air (no air drag): how does its center of mass move?
    **A:** Along a parabola, like a point mass; the rest of the baton spins around it
    **Why:** The only external force is gravity: \(M\ddot{\vec R}_{cm} = M\vec g\).
 
-416. **Q:** Center-of-mass coordinates: \(\vec r_j\,'\)?
+420. **Q:** Center-of-mass coordinates: \(\vec r_j\,'\)?
    **A:** \(\vec r_j\,' = \vec r_j - \vec R_{cm}\): position of particle \(j\) measured from the CM
    **Why:** So \(\vec r_j = \vec R_{cm} + \vec r_j\,'\): the motion splits into the CM's motion plus motion around the CM.
 
-417. **Q:** \(\sum_j m_j\vec r_j\,' = \;?\)
+421. **Q:** \(\sum_j m_j\vec r_j\,' = \;?\)
    **A:** \(\vec 0\)
    **Why:** \(\sum m_j(\vec r_j - \vec R_{cm}) = M\vec R_{cm} - M\vec R_{cm}\). The CM is at the origin of its own coordinates.
 
-418. **Q:** Total momentum measured in the CM frame?
+422. **Q:** Total momentum measured in the CM frame?
    **A:** Zero: \(\sum_j m_j\vec v_j\,' = 0\)
    **Why:** Differentiate \(\sum m_j\vec r_j\,' = 0\). That's why collisions look simplest in the CM frame.
 
-419. **Q:** Two bodies, \(\vec r = \vec r_1 - \vec r_2\): their positions \(\vec r_1\,'\), \(\vec r_2\,'\) from the CM?
+423. **Q:** Two bodies, \(\vec r = \vec r_1 - \vec r_2\): their positions \(\vec r_1\,'\), \(\vec r_2\,'\) from the CM?
    **A:** \(\vec r_1\,' = \dfrac{m_2}{m_1 + m_2}\,\vec r\) / \(\vec r_2\,' = -\dfrac{m_1}{m_1 + m_2}\,\vec r\)
    **Why:** They point in opposite directions, and the LIGHTER body is farther from the CM.
 
-420. **Q:** Two bodies orbit each other, no external force: what does each one do?
+424. **Q:** Two bodies orbit each other, no external force: what does each one do?
    **A:** Each moves around their common CM, always on opposite sides of it
    **Why:** \(m_1\vec r_1\,' = -m_2\vec r_2\,'\) at every moment. A star wobbles around its CM with a planet, which is how some planets are found.
 
-421. **Q:** Before writing momentum conservation, what do you decide?
+425. **Q:** Before writing momentum conservation, what do you decide?
    **A:** The system, and the two moments (before and after) you compare
    **Why:** Then check that no net external force (or impulse) acts on that system between the two moments, in an inertial frame.
 
-422. **Q:** Short collision or explosion: which external forces may you ignore?
+426. **Q:** Short collision or explosion: which external forces may you ignore?
    **A:** Ordinary-sized ones like gravity. NOT forces from a wall, floor or pivot that takes part in the collision
    **Why:** Impulse = force \(\times\) time, so an ordinary force over a tiny time gives a tiny impulse. A surface that takes part in the collision pushes (and rubs) very hard during that time.
 
-423. **Q:** A ball falls toward the Earth. Is momentum conserved for the ball? For ball + Earth?
+427. **Q:** A ball falls toward the Earth. Is momentum conserved for the ball? For ball + Earth?
    **A:** Ball alone: no / Ball + Earth: yes
    **Why:** Gravity is external to the ball but internal to ball + Earth. The Earth gets the opposite momentum, but its huge mass makes its velocity tiny.
 
-424. **Q:** A gun on a frictionless floor fires a shell upward at an angle. Which momentum component is conserved?
+428. **Q:** A gun on a frictionless floor fires a shell upward at an angle. Which momentum component is conserved?
    **A:** Only the horizontal one
    **Why:** During the firing the floor pushes up hard (a big vertical external impulse); nothing pushes horizontally.
 
-425. **Q:** Horizontal recoil: a shell \(m\) leaves at speed \(v_0\) RELATIVE TO the gun \(M\), all at rest at first. The gun's velocity?
+429. **Q:** Horizontal recoil: a shell \(m\) leaves at speed \(v_0\) RELATIVE TO the gun \(M\), all at rest at first. The gun's velocity?
    **A:** \(V = -\dfrac{m v_0}{M + m}\)
    **Why:** The shell's ground velocity is \(v_0 + V\), so \(m(v_0 + V) + MV = 0\). Using \(v_0\) as the ground speed would give the wrong \(-mv_0/M\).
 
-426. **Q:** Speeds given RELATIVE to another moving body: what must you do before using momentum conservation?
+430. **Q:** Speeds given RELATIVE to another moving body: what must you do before using momentum conservation?
    **A:** Convert them all to velocities in one inertial frame (e.g. the ground)
    **Why:** \(\vec P = \sum m_j\vec v_j\) needs every velocity measured in the same inertial frame.
 
-427. **Q:** Two bodies at rest push apart (no external force): ratio of their speeds?
+431. **Q:** Two bodies at rest push apart (no external force): ratio of their speeds?
    **A:** \(\dfrac{v_1}{v_2} = \dfrac{m_2}{m_1}\), in opposite directions
    **Why:** \(m_1\vec v_1 + m_2\vec v_2 = 0\): equal momenta, so the lighter body moves faster.
 
-428. **Q:** Impulse on a body is the area under which graph?
+432. **Q:** Impulse on a body is the area under which graph?
    **A:** \(F(t)\), between the start and end times
    **Why:** \(\vec I = \int_{t_1}^{t_2}\vec F\,dt\). For a vector, each component has its own graph and area.
 
-429. **Q:** Average force during a collision?
+433. **Q:** Average force during a collision?
    **A:** \(\vec F_{\text{avg}} = \dfrac{\Delta\vec p}{\Delta t}\)
    **Why:** It's the constant force that would give the same impulse in the same time.
 
-430. **Q:** Same change of momentum spread over a longer time: what happens to the force?
+434. **Q:** Same change of momentum spread over a longer time: what happens to the force?
    **A:** The average force gets smaller
    **Why:** \(F_{\text{avg}} = \Delta p/\Delta t\). That's why you bend your knees when you land, and why airbags work.
 
-431. **Q:** Direction of the impulse (and of the average force) on a body?
+435. **Q:** Direction of the impulse (and of the average force) on a body?
    **A:** Along \(\Delta\vec p = \vec p_f - \vec p_i\)
    **Why:** Not along \(\vec p_i\) or \(\vec p_f\). A ball bouncing off a wall gets an impulse pointing away from the wall.
 
-432. **Q:** A ball hits a wall head-on at speed \(v\) and bounces back at speed \(v\): \(|\Delta\vec p|\)?
+436. **Q:** A ball hits a wall head-on at speed \(v\) and bounces back at speed \(v\): \(|\Delta\vec p|\)?
    **A:** \(2mv\) (not 0)
    **Why:** The velocity goes from \(+v\) to \(-v\): momentum is a vector, so the change is \(-v - (+v)\) times \(m\).
 
-433. **Q:** A ball sticks to a wall vs bounces back from it: which gives the wall a bigger impulse?
+437. **Q:** A ball sticks to a wall vs bounces back from it: which gives the wall a bigger impulse?
    **A:** Bouncing back (up to twice as much)
    **Why:** Sticking: \(\Delta p = mv\). Bouncing at the same speed: \(2mv\), because the wall also has to send it back.
 
-434. **Q:** A ball hits a smooth wall at angle \(\theta\) from the wall's normal and bounces elastically: \(|\Delta\vec p|\)?
+438. **Q:** A ball hits a smooth wall at angle \(\theta\) from the wall's normal and bounces elastically: \(|\Delta\vec p|\)?
    **A:** \(2mv\cos\theta\), pointing straight out of the wall
    **Why:** A smooth wall only pushes perpendicular to itself, so only the perpendicular component (\(v\cos\theta\)) reverses.
 
-435. **Q:** Impulse of gravity on a body during a time \(t\)?
+439. **Q:** Impulse of gravity on a body during a time \(t\)?
    **A:** \(m\vec g\,t\)
    **Why:** A constant force gives \(\int\vec F\,dt = \vec F\,t\). So a projectile's momentum changes only vertically.
 
-436. **Q:** Two bodies collide: how do the impulses they give each other compare?
+440. **Q:** Two bodies collide: how do the impulses they give each other compare?
    **A:** Equal in size, opposite in direction
    **Why:** By the 3rd law the forces are opposite at every instant, and they act for the same time.
 
-437. **Q:** Do you need the force at every instant to find a collision's impulse?
+441. **Q:** Do you need the force at every instant to find a collision's impulse?
    **A:** No: the impulse equals \(\Delta\vec p\), from the velocities before and after
    **Why:** The details of \(F(t)\) during the collision are usually unknown. \(\Delta\vec p\) gives the total anyway.
 
+442. **Q:** A very short collision in the middle of a longer motion (e.g. an acrobat grabs a clown in midair): how do you split the problem?
+   **A:** Before and after the grab: ordinary kinematics. During the grab: momentum conservation only
+   **Why:** The grab is so short that gravity's impulse during it is negligible. During the long flights gravity does act, so momentum isn't conserved there.
+
+443. **Q:** Two bodies interact only with each other (force law unknown) and meet: where?
+   **A:** At the center of mass, which moves at constant velocity: \(X_{cm}(t) = X_{cm}(0) + V_{cm}\,t\)
+   **Why:** Internal forces don't change \(\vec P\), so the CM moves uniformly whatever the force is. When they touch, both are at the CM.
+
+444. **Q:** Someone jumps off a cart at speed \(u\) "relative to the cart": relative to its velocity before the jump, or after?
+   **A:** The problem must say: the jumper's ground velocity is \(v_{\text{before}} + u\) or \(v_{\text{after}} + u\)
+   **Why:** The two readings give different momentum equations. In the week-5 tutorial they even flip which is faster: jumping together or one at a time.
+
 ## 21 Mass flow, rockets, momentum flux (K&K 4.7-4.10)
 
-438. **Q:** Body gaining or losing mass: why not just write \(\vec F = \dfrac{d}{dt}(M\vec v)\)?
+445. **Q:** Body gaining or losing mass: why not just write \(\vec F = \dfrac{d}{dt}(M\vec v)\)?
    **A:** Newton's law holds for a FIXED set of particles; mass that arrives or leaves carries momentum too
    **Why:** \(\frac{d}{dt}(M\vec v)\) ignores the momentum of that mass. Include it in the system instead.
 
-439. **Q:** Method for any mass-flow problem (sand into a cart, rockets)?
+446. **Q:** Method for any mass-flow problem (sand into a cart, rockets)?
    **A:** System = body + the bit \(\Delta m\). Write \(\vec P(t)\) and \(\vec P(t + \Delta t)\), then \(\vec F_{\text{ext}} = \lim\dfrac{\Delta\vec P}{\Delta t}\)
    **Why:** Both moments must contain the same particles. Terms like \(\Delta m\,\Delta v\) vanish in the limit.
 
-440. **Q:** Body of mass \(M(t)\) gaining or losing mass: equation of motion?
+447. **Q:** Body of mass \(M(t)\) gaining or losing mass: equation of motion?
    **A:** \(M\dfrac{d\vec v}{dt} = \vec F_{\text{ext}} + \vec u_{\text{rel}}\dfrac{dM}{dt}\)
    **Why:** \(\vec u_{\text{rel}}\): velocity of the arriving or leaving mass RELATIVE TO the body. \(\frac{dM}{dt} \gt 0\) when gaining mass, \(\lt 0\) when losing.
 
-441. **Q:** Sand falls straight down into a cart moving at constant speed \(v\): horizontal force needed?
+448. **Q:** Sand falls straight down into a cart moving at constant speed \(v\): horizontal force needed?
    **A:** \(F = v\dfrac{dM}{dt}\)
    **Why:** The sand arrives with no horizontal velocity and must be brought up to \(v\). In the general equation \(u_{\text{rel}} = -v\) and \(\dot v = 0\).
 
-442. **Q:** A cart leaks sand through a hole in its floor, no horizontal external force. Does its speed change?
+449. **Q:** A cart leaks sand through a hole in its floor, no horizontal external force. Does its speed change?
    **A:** No
    **Why:** The sand leaves with the cart's own velocity, so \(\vec u_{\text{rel}} = 0\) and \(M\dot{\vec v} = 0\).
 
-443. **Q:** Rocket equation (exhaust speed \(u\) relative to the rocket, no external force)?
+450. **Q:** Rocket equation (exhaust speed \(u\) relative to the rocket, no external force)?
    **A:** \(M\dfrac{dv}{dt} = -u\dfrac{dM}{dt}\)
    **Why:** The exhaust leaves backward, \(u_{\text{rel}} = -u\). Since \(\frac{dM}{dt} \lt 0\), the right side is positive: the rocket speeds up.
 
-444. **Q:** Thrust of a rocket?
+451. **Q:** Thrust of a rocket?
    **A:** \(u\left|\dfrac{dM}{dt}\right|\), forward
    **Why:** Each second the exhaust carries away momentum \(u|\dot M|\) backward (relative to the rocket); the rocket gets the same forward.
 
-445. **Q:** Rocket in free space: speed gained burning from mass \(M_0\) to \(M_f\)?
+452. **Q:** Rocket in free space: speed gained burning from mass \(M_0\) to \(M_f\)?
    **A:** \(v_f - v_0 = u\ln\dfrac{M_0}{M_f}\)
    **Why:** Separate variables: \(dv = -u\frac{dM}{M}\), integrate from \(M_0\) to \(M_f\). It doesn't depend on how fast the fuel burns.
 
-446. **Q:** Rocket rising straight up in uniform gravity, starting from rest: \(v(t)\)?
+453. **Q:** Rocket rising straight up in uniform gravity, starting from rest: \(v(t)\)?
    **A:** \(v = u\ln\dfrac{M_0}{M(t)} - gt\)
    **Why:** Gravity adds \(-Mg\): \(M\dot v = -u\dot M - Mg\). It only lifts off if the thrust \(u|\dot M|\) exceeds the weight.
 
-447. **Q:** Can a rocket go faster than its own exhaust speed \(u\)?
+454. **Q:** Can a rocket go faster than its own exhaust speed \(u\)?
    **A:** Yes, once \(\dfrac{M_0}{M_f} \gt e \approx 2.7\)
    **Why:** Then \(\ln\frac{M_0}{M_f} \gt 1\). \(u\) is measured relative to the rocket, which keeps moving faster.
 
-448. **Q:** Rocket problems: is the exhaust speed \(u\) relative to the ground?
+455. **Q:** Rocket problems: is the exhaust speed \(u\) relative to the ground?
    **A:** No, relative to the rocket. The exhaust's ground velocity is \(v - u\) (forward positive)
    **Why:** Using \(u\) as a ground velocity is the most common mistake. The equation needs the velocity relative to the rocket.
 
-449. **Q:** A steady stream hits a surface: force on the surface?
+456. **Q:** A steady stream hits a surface: force on the surface?
    **A:** (Mass per second) \(\times\) (change in velocity of each bit): \(F = \dfrac{dm}{dt}\,|\Delta\vec v|\)
    **Why:** Each second the surface takes that much momentum out of the stream. By the 3rd law it feels that force.
 
-450. **Q:** A stream (mass per second \(\dfrac{dm}{dt}\), speed \(v\)) hits a wall head-on. Force if it stops? If it bounces straight back at \(v\)?
+457. **Q:** A stream (mass per second \(\dfrac{dm}{dt}\), speed \(v\)) hits a wall head-on. Force if it stops? If it bounces straight back at \(v\)?
    **A:** Stops: \(\dfrac{dm}{dt}\,v\) / Bounces back: \(2\dfrac{dm}{dt}\,v\)
    **Why:** Bouncing reverses the velocity, so each bit's \(\Delta v\) is \(2v\) instead of \(v\).
 
-451. **Q:** Balls of mass \(m\) hit a wall, \(n\) per second, at speed \(v\), each bouncing straight back at \(v\): average force?
+458. **Q:** Balls of mass \(m\) hit a wall, \(n\) per second, at speed \(v\), each bouncing straight back at \(v\): average force?
    **A:** \(F_{\text{avg}} = 2nmv\)
    **Why:** Each ball gives the wall an impulse \(2mv\), and there are \(n\) of them per second. This is how a gas presses on its container.
 
-452. **Q:** Jet of fluid (density \(\rho\), cross-section area \(A\), speed \(v\)): mass per second?
+459. **Q:** Jet of fluid (density \(\rho\), cross-section area \(A\), speed \(v\)): mass per second?
    **A:** \(\dfrac{dm}{dt} = \rho A v\)
    **Why:** In a time \(dt\) a cylinder of length \(v\,dt\), volume \(Av\,dt\), passes any point.
 
-453. **Q:** Same jet stopped head-on by a wall (no bounce): force on the wall?
+460. **Q:** Same jet stopped head-on by a wall (no bounce): force on the wall?
    **A:** \(F = \rho A v^2\)
    **Why:** \(\frac{dm}{dt}\,v\) with \(\frac{dm}{dt} = \rho Av\). Double the speed and the force is 4 times bigger.
 
-454. **Q:** Momentum flux of a stream (density \(\rho\), speed \(v\))?
+461. **Q:** Momentum flux of a stream (density \(\rho\), speed \(v\))?
    **A:** \(J = \rho v^2\): momentum carried per unit area per unit time
    **Why:** \(\rho v\) is the mass crossing each m² per second, and each kg carries momentum \(v\).
 
-455. **Q:** Units of momentum flux?
+462. **Q:** Units of momentum flux?
    **A:** \(\mathrm{N/m^2}\), the same as pressure
    **Why:** Momentum per time is force, so momentum per area per time is force per area.
 
-456. **Q:** Stream with momentum flux \(J\) hits an area \(A\) head-on: force if absorbed? if reflected straight back?
+463. **Q:** Stream with momentum flux \(J\) hits an area \(A\) head-on: force if absorbed? if reflected straight back?
    **A:** Absorbed: \(JA\) / Reflected: \(2JA\)
    **Why:** Reflecting reverses the momentum, so twice as much is transferred.
 
-457. **Q:** Why does a fire hose push back on the person holding it?
+464. **Q:** Why does a fire hose push back on the person holding it?
    **A:** The nozzle speeds the water up, so it pushes the water forward; the water pushes back
    **Why:** The force is (mass per second) \(\times\) (gain in speed). By the 3rd law it acts backward on the nozzle.
+
+465. **Q:** Wind at speed \(v\) hits a sail of area \(S\) moving downwind at \(v_s\), and the air stops relative to the sail. Force on the sail?
+   **A:** \(F = \rho S\,(v - v_s)^2\)
+   **Why:** Both the mass per second, \(\rho S(v - v_s)\), and each bit's change of velocity, \(v - v_s\), use the speed relative to the sail. So the push dies out as \(v_s\) approaches \(v\).
+
+466. **Q:** \(N\) people jump off the back of a flatcar, each at speed \(u\) relative to the car right AFTER their jump. Which gives the car more speed: all together, or one at a time?
+   **A:** One at a time
+   **Why:** Each later jumper pushes off a car that is already moving, so the speed-ups add up. It's a rocket that throws its fuel in lumps.
+
+467. **Q:** Rocket losing mass at the rate \(\gamma = -\dfrac{dM}{dt} \gt 0\), exhaust at speed \(u\) backward relative to it: equation of motion?
+   **A:** \(M a = F_{\text{ext}} + \gamma u\) (forward positive)
+   **Why:** \(\gamma u\) is the thrust. It is \(M\frac{dv}{dt} = -u\frac{dM}{dt}\) with the external forces added, written with the week-5 tutorial's \(\gamma\).
+
+468. **Q:** Rocket at rest on a rough slope (angle \(\theta\), coefficient \(\mu_s\)), exhaust pointing downhill: when does it start moving uphill?
+   **A:** When \(\gamma u \gt Mg(\sin\theta + \mu_s\cos\theta)\)
+   **Why:** The thrust \(\gamma u\) must beat gravity's pull down the slope and the largest static friction, \(\mu_s Mg\cos\theta\). Friction points downhill because the rocket tends to move uphill.
+
+## 22 Non-inertial frames (K&K ch. 9)
+
+469. **Q:** Frame accelerating at \(\vec A\) (not rotating) relative to an inertial frame: Newton's 2nd law written in it?
+   **A:** \(m\vec a\,' = \vec F - m\vec A\)
+   **Why:** \(\vec a = \vec a\,' + \vec A\), and \(\vec F = m\vec a\) holds only in the inertial frame. \(\vec F\) is the sum of the real forces.
+
+470. **Q:** Fictitious (inertial) force in a frame accelerating at \(\vec A\)?
+   **A:** \(\vec F_{\text{fict}} = -m\vec A\), on every body, opposite to the frame's acceleration
+   **Why:** No other body exerts it, so it has no 3rd-law partner. Add it to the real forces only when you work in the accelerating frame.
+
+471. **Q:** Effective gravity in a frame accelerating at \(\vec A\)?
+   **A:** \(\vec g_{\text{eff}} = \vec g - \vec A\)
+   **Why:** Weight plus the fictitious force: \(m\vec g - m\vec A = m\vec g_{\text{eff}}\). A plumb line or a hanging pendulum lines up with \(\vec g_{\text{eff}}\).
+
+472. **Q:** Pendulum of length \(L\) in a car with constant HORIZONTAL acceleration \(A\): period of small swings?
+   **A:** \(T = 2\pi\sqrt{\dfrac{L}{g_{\text{eff}}}}\), with \(g_{\text{eff}} = \sqrt{g^2 + A^2}\)
+   **Why:** In the car's frame, \(\vec g\) is replaced by \(\vec g_{\text{eff}} = \vec g - \vec A\), and the pendulum swings about the tilted direction of \(\vec g_{\text{eff}}\).
+
+473. **Q:** Principle of equivalence?
+   **A:** Locally, a uniform gravitational field can't be told apart from an accelerating frame
+   **Why:** It works because gravitational mass equals inertial mass: weight \(m\vec g\) and the fictitious force \(-m\vec A\) are proportional to the same \(m\).
+
+474. **Q:** Any vector \(\vec A\), seen from a frame rotating at \(\vec\Omega\): how do its rates of change in the two frames relate?
+   **A:** \(\left(\dfrac{d\vec A}{dt}\right)_{\text{in}} =\) / \(\left(\dfrac{d\vec A}{dt}\right)_{\text{rot}} + \vec\Omega\times\vec A\)
+   **Why:** Even a vector fixed in the rotating frame changes as seen from outside, at the rate \(\vec\Omega\times\vec A\). "in" = inertial, "rot" = rotating.
+
+475. **Q:** Velocity of a body: inertial frame vs a frame rotating at \(\vec\Omega\) (same origin)?
+   **A:** \(\vec v_{\text{in}} = \vec v_{\text{rot}} + \vec\Omega\times\vec r\)
+   **Why:** Apply the rule for rates of change in a rotating frame to \(\vec r\).
+
+476. **Q:** Acceleration: inertial frame vs a frame rotating at a constant \(\vec\Omega\)?
+   **A:** \(\vec a_{\text{in}} = \vec a_{\text{rot}} + 2\vec\Omega\times\vec v_{\text{rot}}\) / \(+\ \vec\Omega\times(\vec\Omega\times\vec r)\)
+   **Why:** Apply the derivative rule twice. \(\vec\Omega\times\vec v_{\text{rot}}\) appears twice: once from differentiating \(\vec v_{\text{rot}}\), once from differentiating \(\vec\Omega\times\vec r\).
+
+477. **Q:** Newton's 2nd law in a frame rotating at a constant \(\vec\Omega\)?
+   **A:** \(m\vec a_{\text{rot}} = \vec F - 2m\vec\Omega\times\vec v_{\text{rot}}\) / \(-\ m\vec\Omega\times(\vec\Omega\times\vec r)\)
+   **Why:** Put \(m\vec a_{\text{in}} = \vec F\) into the acceleration rule. The two extra terms are the Coriolis force and the centrifugal force.
+
+478. **Q:** Centrifugal force in a frame rotating at \(\vec\Omega\): formula, size and direction?
+   **A:** \(-m\vec\Omega\times(\vec\Omega\times\vec r)\): size \(m\Omega^2 r_\perp\), pointing straight away from the axis
+   **Why:** \(r_\perp\) is the distance from the rotation axis. It is the outward push you feel in a turning car, described in the car's frame.
+
+479. **Q:** Coriolis force: formula, and which bodies feel it?
+   **A:** \(-2m\vec\Omega\times\vec v_{\text{rot}}\): only bodies that move in the rotating frame
+   **Why:** It is perpendicular to \(\vec v_{\text{rot}}\), so it does no work, it only bends the path. It is also zero for motion parallel to \(\vec\Omega\).
+
+480. **Q:** A body at rest in an inertial frame, at distance \(r\) from the axis of a frame rotating at \(\Omega\): in the rotating frame, what gives it the inward force for its circle?
+   **A:** Centrifugal \(m\Omega^2 r\) outward plus Coriolis \(2m\Omega^2 r\) inward: net \(m\Omega^2 r\) inward
+   **Why:** In the rotating frame it goes around a circle at speed \(\Omega r\), so it needs a net inward \(m\Omega^2 r\). No real force acts on it at all.
+
+481. **Q:** Water in a bucket spinning at a constant \(\Omega\) about its vertical axis: shape of the surface?
+   **A:** A parabola: \(z = \dfrac{\Omega^2 r^2}{2g}\) above the height at the center
+   **Why:** In the rotating frame the water is at rest, so its surface is perpendicular to \(\vec g_{\text{eff}}\), which has an outward part \(\Omega^2 r\). The slope is \(\frac{dz}{dr} = \frac{\Omega^2 r}{g}\).
+
+482. **Q:** Rotating Earth: how does the centrifugal force change the measured \(g\) at the equator? At the poles?
+   **A:** Equator: smaller by \(\Omega^2 R\) (about 0.3%) / Poles: no change
+   **Why:** The centrifugal force, \(m\Omega^2 r_\perp\), is largest at the equator, where it points straight up, and zero on the axis.
+
+483. **Q:** Northern hemisphere: which way does the Coriolis force deflect a body moving horizontally?
+   **A:** To the right of its motion (to the left in the southern hemisphere)
+   **Why:** Only the vertical part of \(\vec\Omega\) gives a horizontal force on horizontal motion, and it points up in the north. The horizontal part of \(\vec\Omega\) gives only a small up-or-down force.
+
+484. **Q:** Foucault pendulum at latitude \(\lambda\): how fast does its swing plane turn?
+   **A:** At \(\Omega\sin\lambda\): one full turn a day at a pole, no turning at the equator
+   **Why:** Only the vertical part of Earth's rotation, \(\Omega\sin\lambda\), bends the swing sideways (through the Coriolis force).
+
+485. **Q:** Why does the Moon raise TWO tidal bulges, one facing it and one on the opposite side?
+   **A:** Tides come from the DIFFERENCE between the Moon's pull at each point and at Earth's center
+   **Why:** The whole Earth falls toward the Moon. The near side is pulled more than the center and the far side less, so both sides stretch away from the center.
+
+## 23 Central forces and orbits (K&K ch. 10) (ahead of lectures)
+
+486. **Q:** Two bodies that interact only with each other: how do you reduce it to a one-body problem?
+   **A:** Relative coordinate \(\vec r = \vec r_1 - \vec r_2\): \(\mu\ddot{\vec r} = \vec F\), with \(\mu = \dfrac{m_1m_2}{m_1 + m_2}\)
+   **Why:** \(\vec F\) is the force on body 1 from body 2, and \(\mu\) is called the reduced mass. The CM moves at constant velocity, so only \(\vec r\) needs solving.
+
+487. **Q:** Reduced mass when one body is much heavier, \(m_2 \gg m_1\)?
+   **A:** \(\mu \approx m_1\), slightly less
+   **Why:** \(\mu = \frac{m_1}{1 + m_1/m_2}\). That's why a planet can be treated as orbiting a fixed Sun.
+
+488. **Q:** Central force \(f(r)\hat r\): which two quantities are conserved?
+   **A:** Angular momentum \(\vec L\) about the force center, and the energy \(E\)
+   **Why:** \(\vec r\times f(r)\hat r = 0\): no torque about the center. And \(f(r)\hat r\) is conservative, with \(U(r) = -\int f(r)\,dr\).
+
+489. **Q:** Why does motion under a central force stay in one plane?
+   **A:** \(\vec L = \vec r\times\vec p\) is constant, and \(\vec r\) is always perpendicular to it
+   **Why:** So the body never leaves the plane through the force center perpendicular to \(\vec L\).
+
+490. **Q:** Energy of a central-force orbit written with \(r\) and \(\dot r\) only?
+   **A:** \(E = \tfrac12\mu\dot r^2 + \dfrac{L^2}{2\mu r^2} + U(r)\)
+   **Why:** The kinetic energy is \(\frac12\mu(\dot r^2 + r^2\dot\theta^2)\), and \(\dot\theta = \frac{L}{\mu r^2}\). So the sideways part becomes a function of \(r\) alone.
+
+491. **Q:** Effective potential \(U_{\text{eff}}(r)\) of a central-force problem?
+   **A:** \(U_{\text{eff}} = U(r) + \dfrac{L^2}{2\mu r^2}\)
+   **Why:** With it the radial motion is a 1D problem: \(E = \frac12\mu\dot r^2 + U_{\text{eff}}(r)\). The \(\frac{L^2}{2\mu r^2}\) term (the centrifugal barrier) keeps an orbit with \(L \neq 0\) away from \(r = 0\).
+
+492. **Q:** Orbit with energy \(E\): how do you find its nearest and farthest distances?
+   **A:** They are the turning points, where \(U_{\text{eff}}(r) = E\)
+   **Why:** There \(\dot r = 0\), so the velocity is purely sideways. Between them the orbit is allowed, where \(U_{\text{eff}} \le E\).
+
+493. **Q:** Circular orbit of radius \(r_0\): condition on \(U_{\text{eff}}\)?
+   **A:** \(U_{\text{eff}}'(r_0) = 0\) and \(E = U_{\text{eff}}(r_0)\); stable if \(r_0\) is a minimum
+   **Why:** \(\dot r\) must stay 0, which needs zero radial "force" \(-U_{\text{eff}}'\). At a minimum a small push only makes \(r\) oscillate.
+
+494. **Q:** Speed of a circular orbit of radius \(r\) around a mass \(M\) (with \(M \gg m\))?
+   **A:** \(v = \sqrt{\dfrac{GM}{r}}\)
+   **Why:** Gravity supplies the centripetal force: \(\frac{GMm}{r^2} = \frac{mv^2}{r}\). The mass \(m\) cancels.
+
+495. **Q:** Circular orbit under gravity: kinetic, potential and total energy?
+   **A:** \(K = \dfrac{GMm}{2r}\), \(U = -\dfrac{GMm}{r}\), \(E = -\dfrac{GMm}{2r}\)
+   **Why:** So \(K = -\frac12 U\) and \(E = -K\). A bound orbit has negative total energy.
+
+496. **Q:** Orbit under gravity: what decides whether it is an ellipse, a parabola or a hyperbola?
+   **A:** The energy: \(E \lt 0\) ellipse (a circle at the bottom of \(U_{\text{eff}}\)), \(E = 0\) parabola, \(E \gt 0\) hyperbola
+   **Why:** With \(E \lt 0\) the body is trapped between two turning points. With \(E \ge 0\) there is no far turning point, so it escapes.
+
+497. **Q:** Kepler orbit (\(U = -\dfrac{k}{r}\)): equation of the orbit?
+   **A:** \(r = \dfrac{r_0}{1 + \epsilon\cos\theta}\), with \(r_0 = \dfrac{L^2}{\mu k}\) and \(\theta\) measured from the nearest point
+   **Why:** K&K writes \(1 - \epsilon\cos\theta\): the same orbit with \(\theta\) measured from the far point instead. For gravity, \(k = GMm\).
+
+498. **Q:** Kepler orbit: eccentricity \(\epsilon\) in terms of the energy and angular momentum?
+   **A:** \(\epsilon = \sqrt{1 + \dfrac{2EL^2}{\mu k^2}}\)
+   **Why:** It comes from the two turning points of \(U_{\text{eff}}\). The lowest allowed \(E\) for a given \(L\), the bottom of \(U_{\text{eff}}\), gives \(\epsilon = 0\): a circle.
+
+499. **Q:** Kepler's first law?
+   **A:** Planets move on ellipses with the Sun at one focus
+   **Why:** It is the bound (\(E \lt 0\)) solution for a \(\frac{1}{r^2}\) force. Strictly, the Sun also moves a little around the common CM.
+
+500. **Q:** Kepler's second law, and why it holds?
+   **A:** Equal areas in equal times: \(\dfrac{dA}{dt} = \dfrac{L}{2\mu}\), a constant
+   **Why:** In a time \(dt\) the radius sweeps a thin triangle of area \(\frac12 r^2\,d\theta\), and \(r^2\dot\theta = \frac{L}{\mu}\). It holds for ANY central force.
+
+501. **Q:** Kepler's third law?
+   **A:** \(T^2 = \dfrac{4\pi^2}{G(M + m)}\,a^3\), \(a\) = semi-major axis
+   **Why:** For \(m \ll M\) it's \(T^2 \propto a^3\) with the same constant for every planet. Quick check with a circle: \(v = \frac{2\pi a}{T} = \sqrt{\frac{GM}{a}}\).
+
+502. **Q:** Energy of an elliptical orbit with semi-major axis \(a\) (gravity, \(m \ll M\))?
+   **A:** \(E = -\dfrac{GMm}{2a}\)
+   **Why:** It depends only on \(a\), not on how stretched the ellipse is. For a circle \(a = r\), giving \(-\frac{GMm}{2r}\).
+
+503. **Q:** Ellipse with nearest and farthest distances \(r_{\min}\), \(r_{\max}\) from the focus: semi-major axis?
+   **A:** \(a = \dfrac{r_{\min} + r_{\max}}{2}\)
+   **Why:** The major axis runs from the nearest point to the farthest one, passing through the focus.
+
+504. **Q:** Orbit: how do the speeds at the nearest and farthest points compare?
+   **A:** \(r_{\min}v_{\max} = r_{\max}v_{\min}\)
+   **Why:** At both points \(\vec v\perp\vec r\), so there \(L = \mu r v\), and \(L\) is conserved.
+
+505. **Q:** Small radial oscillations about a circular orbit at \(r_0\): their frequency?
+   **A:** \(\omega_r = \sqrt{\dfrac{U_{\text{eff}}''(r_0)}{\mu}}\)
+   **Why:** The radial motion is 1D motion in \(U_{\text{eff}}\), so the small-oscillation rule applies at its minimum. For gravity \(\omega_r\) equals the orbital \(\dot\theta\), so the slightly perturbed orbit closes: an ellipse.
+
+506. **Q:** Satellite in a circular orbit fires its engine briefly forward (speeding up): what happens to the orbit?
+   **A:** It becomes an ellipse whose nearest point is where the engine fired; \(E\) and \(a\) grow
+   **Why:** Right after the burn \(\vec v\) is still perpendicular to \(\vec r\), so that point is a turning point. With more than circular speed, it is the nearest one.

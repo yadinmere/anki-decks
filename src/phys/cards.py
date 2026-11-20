@@ -866,3 +866,7 @@ for _key, _new in MOVED.items():
     _m = [c for c in cards if c['front'].startswith(_key)]
     assert len(_m) == 1, (_key, len(_m))
     _c = _m[0]; _c['guid_sub'] = _c['sub']; _c['sub'] = _new; _c['moved'] = True
+
+# Nov 20 (i): tutorial weeks 4-6 gaps (existing subdecks) + NEW subdecks 22 (K&K ch. 9, non-inertial frames)
+# and 23 (K&K ch. 10, central forces), both in the official syllabus of 203-1-1281. See nov20_tutorials_ch9_10.py.
+import nov20_tutorials_ch9_10; nov20_tutorials_ch9_10.add(card, z, close, AHEAD)

@@ -9,6 +9,10 @@ from cards import cards
 S = sp.Symbol
 SUBS = [  # LaTeX pieces -> plain symbols (applied before parsing)
     (r'\ddot r', ' Q_{2} '), (r'\dot r', ' Q_{1} '), (r'\ddot\theta', ' H_{2} '), (r'\dot\theta', ' H_{1} '),
+    (r"\vec a\,'", ' B_{p} '), (r'F_{\text{ext}}', 'F'), (r'g_{\text{eff}}', 'G_{e}'), (r'U_{\text{eff}}', 'V_{e}'),
+    (r'v_{\text{rot}}', 'v_{r}'), (r'a_{\text{rot}}', 'a_{r}'), (r'v_{\text{in}}', 'v_{i}'), (r'a_{\text{in}}', 'a_{i}'),
+    (r'\dfrac{dA}{dt}', 'A_{d}'), (r'r_{\min}', 'r_{n}'), (r'r_{\max}', 'r_{x}'), (r'v_{\min}', 'v_{n}'), (r'v_{\max}', 'v_{x}'),
+    (r'r_\perp', 'r_{p}'), (r'S\,(v', r'S \cdot (v'), (r'\ddot{\vec r}', ' R_{2} '), (r'\times', ' '),
     (r'T_{\text{big}}', 'T_{b}'), (r'T_{\text{small}}', 'T_{s}'), (r'g(h)', 'g_{h}'), (r'\approx', '='), (r'\hat r', 'U_{r}'),
     (r'\dfrac{d\vec v}{dt}', 'a'), (r'\dfrac{dv}{dt}', 'a'), (r'\dfrac{dM}{dt}', 'D'), (r'\dfrac{dm}{dt}', 'D'),
     (r'\vec u_{\text{rel}}', 'u'), (r'\vec F_{\text{ext}}', 'F'), (r'F_{\text{avg}}', 'F'),
@@ -107,12 +111,57 @@ CASES += [
 RHS_ONLY = {"Two bodies, \\(\\vec r = ", "Uniform thin semicircular wire", "Uniform semicircular disk", "Uniform solid hemisphere of radius",
             "Uniform thin hemispherical shell", "Uniform solid cone"}
 
+S3 = S
+Om, gam, mu_ = S('Omega'), S('gamma'), S('mu')
+CASES += [   # Nov 20 (i): tutorial gaps, K&K ch. 9 and ch. 10
+ ("Wind at speed", 0, F - rho*S('S')*(v - S('v_{s}'))**2),
+ ("Rocket losing mass at the rate", 0, M*a - F - gam*u),
+ ("Rocket at rest on a rough slope", 0, gam*u - M*g*(sp.sin(th) + S('mu_{s}')*sp.cos(th))),
+ ("Body sliding on the outside of a smooth sphere", 1, m*g*sp.cos(th) - S('N') - m*v**2/R),
+ ("Frame accelerating at", 0, m*S('B_{p}') - F + m*A),
+ ("Effective gravity in a frame", 0, S('G_{e}') - g + A),
+ ("Pendulum of length \\(L\\) in a car", 0, S('T') - 2*sp.pi*sp.sqrt(L/S('G_{e}'))),
+ ("Pendulum of length \\(L\\) in a car", 1, S('G_{e}') - sp.sqrt(g**2 + A**2)),
+ ("Velocity of a body: inertial frame", 0, S('v_{i}') - S('v_{r}') - Om*r),
+ ("Acceleration: inertial frame", 0, S('a_{i}') - S('a_{r}') - 2*Om*S('v_{r}')),
+ ("Acceleration: inertial frame", 1, Om*Om*r),
+ ("Newton's 2nd law in a frame rotating", 0, m*S('a_{r}') - F + 2*m*Om*S('v_{r}')),
+ ("Newton's 2nd law in a frame rotating", 1, -m*Om*Om*r),
+ ("Centrifugal force in a frame", 0, -m*Om*Om*r),
+ ("Centrifugal force in a frame", 1, m*Om**2*S('r_{p}')),
+ ("Coriolis force: formula", 0, -2*m*Om*S('v_{r}')),
+ ("A body at rest in an inertial frame", 0, m*Om**2*r),
+ ("A body at rest in an inertial frame", 1, 2*m*Om**2*r),
+ ("A body at rest in an inertial frame", 2, m*Om**2*r),
+ ("Water in a bucket", 0, z - Om**2*r**2/(2*g)),
+ ("Rotating Earth: how does", 0, Om**2*R),
+ ("Foucault pendulum", 0, Om*sp.sin(S('lambda'))),
+ ("Two bodies that interact only", 0, r - (p - q)),
+ ("Two bodies that interact only", 1, mu_*S('R_{2}') - F),
+ ("Two bodies that interact only", 2, mu_ - m1*m2/(m1 + m2)),
+ ("Energy of a central-force orbit", 0, S('E') - (mu_*S('Q_{1}')**2/2 + L**2/(2*mu_*r**2) + S('U')*r)),
+ ("Effective potential", 0, S('V_{e}') - (S('U')*r + L**2/(2*mu_*r**2))),
+ ("Speed of a circular orbit", 0, v - sp.sqrt(S('G')*M/r)),
+ ("Circular orbit under gravity", 0, S('K') - S('G')*M*m/(2*r)),
+ ("Circular orbit under gravity", 1, S('U') + S('G')*M*m/r),
+ ("Circular orbit under gravity", 2, S('E') + S('G')*M*m/(2*r)),
+ ("Kepler orbit (", 0, r - S('r_{0}')/(1 + S('epsilon')*sp.cos(th))),
+ ("Kepler orbit (", 1, S('r_{0}') - L**2/(mu_*S('k'))),
+ ("Kepler orbit: eccentricity", 0, S('epsilon') - sp.sqrt(1 + 2*S('E')*L**2/(mu_*S('k')**2))),
+ ("Kepler's second law", 0, S('A_{d}') - L/(2*mu_)),
+ ("Kepler's third law", 0, S('T')**2 - 4*sp.pi**2*a**3/(S('G')*(M + m))),
+ ("Energy of an elliptical orbit", 0, S('E') + S('G')*M*m/(2*a)),
+ ("Ellipse with nearest and farthest", 0, a - (S('r_{n}') + S('r_{x}'))/2),
+ ("Orbit: how do the speeds", 0, S('r_{n}')*S('v_{x}') - S('r_{x}')*S('v_{n}')),
+]
+RHS_ONLY |= set()
+
 def find(prefix):
     hits = [c for c in cards if c['front'].startswith(prefix)]
     assert len(hits) == 1, (prefix, len(hits))
     return hits[0]
 def value(prefix, seg):
-    seg = seg.replace(r'\approx', '=')
+    seg = seg.replace(r'\approx', '=').replace(r'\gt', '=')
     if prefix in RHS_ONLY or ('=' not in seg):
         return side(seg.split('=', 1)[-1])
     return lhs_minus_rhs(seg)
