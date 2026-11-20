@@ -7,3 +7,4 @@ src/**/preview*.html
 src/trigchk/
 src/la_calc/mut_*.py
 *.log
+src/mj/package-lock.json
