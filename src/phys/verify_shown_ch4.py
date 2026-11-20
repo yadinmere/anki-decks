@@ -1,0 +1,123 @@
+# Nov 20: checks the K&K ch.4 formulas exactly as SHOWN on the cards (the Back's LaTeX is parsed),
+# against expected expressions written separately here, then plants errors to prove the check catches them.
+import re, sys, random
+import sympy as sp
+from sympy.parsing.latex import parse_latex
+sys.path.insert(0, '.')
+from cards import cards
+
+S = sp.Symbol
+SUBS = [  # LaTeX pieces -> plain symbols (applied before parsing)
+    (r'\dfrac{d\vec v}{dt}', 'a'), (r'\dfrac{dv}{dt}', 'a'), (r'\dfrac{dM}{dt}', 'D'), (r'\dfrac{dm}{dt}', 'D'),
+    (r'\vec u_{\text{rel}}', 'u'), (r'\vec F_{\text{ext}}', 'F'), (r'F_{\text{avg}}', 'F'),
+    (r'\Delta x_{\text{person}}', 'P'), (r'\Delta x_{\text{boat}}', 'B'), (r'M(t)', 'W'),
+    (r'\vec R_{cm}', 'C'), (r'\vec R_M', 'Y'), (r'\vec R_m', 'Z'), (r'\vec r_1', 'p'), (r'\vec r_2', 'q'), (r'\vec r_3', 's'),
+    (r'\vec r', 'r'), (r"v'", 'w'), (r'\left', ''), (r'\right', ''), (r'\dfrac', r'\frac'), (r'\tfrac', r'\frac'),
+    (r'\,', ' '), (r'\ ', ' '), (r'\displaystyle', ''), (r'\vec', ''),
+]
+def prep(tex):
+    for a, b in SUBS: tex = tex.replace(a, b)
+    return tex
+from sympy.core.function import AppliedUndef
+def side(expr_tex):
+    e = parse_latex(prep(expr_tex))
+    # "m(v + w)" and "\pi(R^2 - z^2)" parse as function calls: they are products here
+    e = e.replace(lambda x: isinstance(x, AppliedUndef) and len(x.args) == 1, lambda x: sp.Symbol(x.func.__name__)*x.args[0])
+    return e.subs(sp.Symbol('pi'), sp.pi)
+def lhs_minus_rhs(seg):
+    l, r = seg.split('=', 1) if seg.count('=') == 1 else (None, seg)
+    return (side(l) - side(r)) if l is not None else side(r)
+
+m, M, v, g, h, t, R, u, D, F, a = map(S, 'm M v g h t R u D F a'.split())
+m1, m2, v1, v2, v0, K1, K2 = S('m_{1}'), S('m_{2}'), S('v_{1}'), S('v_{2}'), S('v_{0}'), S('K_{1}'), S('K_{2}')
+M0, Mf, vf, W = S('M_{0}'), S('M_{f}'), S('v_{f}'), S('W')
+x1, x2, X, P, B, C, Y, Z = map(S, ['x_{1}', 'x_{2}', 'X', 'P', 'B', 'C', 'Y', 'Z'])
+rho, A, J, n, w, z, r, p, q, s_, th, V = S('rho'), S('A'), S('J'), S('n'), S('w'), S('z'), S('r'), S('p'), S('q'), S('s'), S('theta'), S('V')
+lam, sig, L, Vol = S('lambda'), S('sigma'), S('L'), S('V')
+
+# (front start, segment index in the Back, expected value of LHS - RHS, or of the whole segment if it has no '=')
+CASES = [
+ ("Horizontal recoil", 0, V + m*v0/(M + m)),
+ ("Two bodies, \\(\\vec r = ", 0, m2/(m1 + m2)*r),             # RHS only (the primed LHS is not parsed)
+ ("Two bodies, \\(\\vec r = ", 1, -m1/(m1 + m2)*r),
+ ("Center of mass of a body with a piece cut out", 0, C - (M*Y - m*Z)/(M - m)),
+ ("Two bodies at rest push apart (no external force)", 0, v1/v2 - m2/m1),
+ ("Two bodies at rest push apart: which one", 0, K1/K2 - m2/m1),
+ ("A ball hits a smooth wall at angle", 0, 2*m*v*sp.cos(th)),
+ ("A ball dropped from height", 0, v - sp.sqrt(2*g*h)),
+ ("A ball dropped from height", 1, w - sp.sqrt(2*g*S("h'"))),
+ ("A ball dropped from height", 2, S('I') - m*(v + w)),
+ ("Impulse of gravity", 0, m*S('g')*t),
+ ("A ball hits a wall head-on", 0, 2*m*v),
+ ("Uniform thin semicircular wire", 0, 2*R/sp.pi),
+ ("Uniform semicircular disk", 0, 4*R/(3*sp.pi)),
+ ("Uniform solid hemisphere of radius", 0, 3*R/8),
+ ("Uniform thin hemispherical shell", 0, R/2),
+ ("Uniform solid cone", 0, h/4),
+ ("Uniform flat triangle", 0, C - (p + q + s_)/3),
+ ("Uniform solid hemisphere: which slices", 0, S('dm') - rho*sp.pi*(R**2 - z**2)*S('dz')),
+ ("Area element \\(dA\\)", 0, S('dA') - r*S('dr')*S('dtheta')),
+ ("Uniform body of mass", 0, lam - M/L),
+ ("Uniform body of mass", 1, sig - M/A),
+ ("Uniform body of mass", 2, rho - M/Vol),
+ ("Person walks along a boat", 0, m*P + M*B),
+ ("A shell splits in two", 0, m1*x1 + m2*x2 - (m1 + m2)*X),
+ ("Body of mass \\(M(t)\\)", 0, M*a - F - u*D),
+ ("Sand falls straight down", 0, F - v*D),
+ ("Rocket equation", 0, M*a + u*D),
+ ("Thrust of a rocket", 0, u*sp.Abs(D)),
+ ("Rocket in free space", 0, vf - v0 - u*sp.log(M0/Mf)),
+ ("Rocket rising straight up", 0, v - (u*sp.log(M0/W) - g*t)),
+ ("A stream (mass per second", 0, D*v),
+ ("A stream (mass per second", 1, 2*D*v),
+ ("Balls of mass \\(m\\) hit a wall", 0, F - 2*n*m*v),
+ ("Jet of fluid", 0, D - rho*A*v),
+ ("Same jet stopped", 0, F - rho*A*v**2),
+ ("Momentum flux of a stream", 0, J - rho*v**2),
+ ("Stream with momentum flux", 0, J*A),
+ ("Stream with momentum flux", 1, 2*J*A),
+]
+RHS_ONLY = {"Two bodies, \\(\\vec r = ", "Uniform thin semicircular wire", "Uniform semicircular disk", "Uniform solid hemisphere of radius",
+            "Uniform thin hemispherical shell", "Uniform solid cone"}
+
+def find(prefix):
+    hits = [c for c in cards if c['front'].startswith(prefix)]
+    assert len(hits) == 1, (prefix, len(hits))
+    return hits[0]
+def value(prefix, seg):
+    if prefix in RHS_ONLY or ('=' not in seg):
+        return side(seg.split('=', 1)[-1])
+    return lhs_minus_rhs(seg)
+def same(e1, e2, rng):
+    if e1.free_symbols != e2.free_symbols: return False
+    syms = sorted(e1.free_symbols | e2.free_symbols, key=str)
+    for _ in range(25):
+        vals = {s: rng.uniform(0.3, 2.0) for s in syms}
+        a_, b_ = complex(e1.subs(vals).evalf()), complex(e2.subs(vals).evalf())
+        if abs(a_ - b_) > 1e-9*max(1, abs(b_)): return False
+    return True
+
+rng = random.Random(5); bad = []
+for prefix, i, exp in CASES:
+    segs = re.findall(r'\\\((.*?)\\\)', find(prefix)['back'])
+    got = value(prefix, segs[i])
+    if not same(got, exp, rng): bad.append(f"{prefix} [{i}]: shown {segs[i]!r} -> {got} vs expected {exp}")
+print(f"shown-formula check: {len(CASES)} formulas, {len(bad)} mismatches")
+for b in bad: print("  -", b)
+
+# planted errors: each mutation of a shown formula must be caught (unless it doesn't change the math)
+MUT = [(r'm_2', r'm_1'), (r'm_1', r'm_2'), ('+', '-'), ('-', '+'), ('2', '3'), ('3', '5'), ('8', '4'), ('4', '2'),
+       (r'\pi', '2'), (r'^2', '^3'), (r'\ln', r'\log_{2}'), ('v', 'u'), ('M', 'm')]
+caught = missed = 0; missed_list = []
+for prefix, i, exp in CASES:
+    seg = re.findall(r'\\\((.*?)\\\)', find(prefix)['back'])[i]
+    for a_, b_ in MUT:
+        if a_ not in seg: continue
+        mut = seg.replace(a_, b_, 1)
+        try: got = value(prefix, mut)
+        except Exception: caught += 1; continue
+        if same(got, exp, rng): missed += 1; missed_list.append((prefix, seg, mut))
+        else: caught += 1
+print(f"planted errors: {caught} caught, {missed} not caught")
+for x in missed_list: print("   not caught:", x)
+sys.exit(1 if bad else 0)

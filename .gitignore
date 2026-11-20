@@ -1,0 +1,9 @@
+__pycache__/
+node_modules/
+src/mj/*_exprs.json
+src/**/exprs.json
+src/**/*_exprs.json
+src/**/preview*.html
+src/trigchk/
+src/la_calc/mut_*.py
+*.log
