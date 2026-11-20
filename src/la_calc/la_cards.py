@@ -228,6 +228,15 @@ card(S, f"Cayley–Hamilton theorem ({H('משפט קיילי-המילטון')})?
 def hcard(sub, en_front, f, b, w="", check=None, mistake=False):
     card(sub, en_front, "", "", check=check, mistake=mistake); cards[-1]['he'] = (f, b, w)
 import la_new; la_new.add(hcard)
+# ---- Nov 20: checked against the official BGU syllabus and Shachar Ovadia's summary (see la_book.py) ----
+import la_book; la_book.add(hcard)
+# Eigenvalues/diagonalization are NOT in the official syllabus of 201.1.9511 (Linear Algebra for EE 1);
+# cards can't be removed, so they get the tag not_in_course (suspend in Anki: Browse > tag:not_in_course).
+_n = 0
+for _c in cards:
+    if _c['sub'].startswith("10 Eigenvalues"):
+        _c['extra_tags'] = ["not_in_course"]; _n += 1
+assert _n == 21, _n
 
 from he_hook import hebrew
 hebrew(cards, "he_la")
