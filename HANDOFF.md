@@ -1,4 +1,4 @@
-# Anki decks: handoff file (state on 20 Nov 2026, after the K&K ch. 4 cards, moved to GitHub)
+# Anki decks: handoff file (state on 20 Nov 2026, after the K&K work on Physics and the Landesman audit of Calculus, moved to GitHub)
 
 ## 0. מכתב לגרסה הבאה שממשיכה את העבודה: קרא את זה קודם
 
@@ -21,12 +21,12 @@
 
 ## Where everything lives (since 20 Nov 2026): the GitHub repository
 
-**The private GitHub repository `anki-decks` is the only source of truth.** Every chat starts by cloning it and ends by pushing to it. Don't take decks or source from Drive, old chat attachments or zip files: those are copies and go out of date.
+**The private GitHub repository `yadinmere/anki-decks` is the only source of truth.** Every chat starts by cloning it and ends by pushing to it. Don't take decks or source from Drive, old chat attachments, zip files or the project's text bundle: those are copies and go out of date.
 
 ```
-src/      all source (cards, Hebrew layer, build and check scripts)
-decks/    the five finished .apkg files, always the latest build
-cards/    a readable text copy of every card (made by src/tools/export_cards.py; never edit by hand)
+src/        all source (cards, Hebrew layer, build and check scripts)
+decks/      the five finished .apkg files, always the latest build
+cards/      a readable text copy of every card (made by src/tools/export_cards.py; never edit by hand)
 HANDOFF.md  this file
 ```
 
@@ -34,11 +34,9 @@ Workflow for any change:
 1. Clone (or pull) the repository.
 2. Change the source in `src/` (never the `.apkg` or the `cards/` text).
 3. Run all checks in section 4. Build the changed deck(s), copy the new `.apkg` from `/home/claude/` into `decks/`, then run `python3 src/tools/export_cards.py`.
-4. Commit with a message that says which cards changed and why, and push.
-5. Make a GitHub release with the five `.apkg` files attached, so Yadin can download them from his phone (release name = the date).
-6. In the claude.ai project "Anki Cards", replace `claude/ANKI_DECKS_HANDOFF.md` and the changed `claude/cards_<Deck>.md` files with the new versions, so the project stays in step. The project holds only those text files plus the course PDFs; it's for asking questions about cards, not for building.
-
-If two chats work at the same time, pull before pushing; Git will show a conflict instead of silently losing work.
+4. Commit with a message that says which cards changed and why, and push. If another chat pushed meanwhile, pull first; Git shows a conflict instead of silently losing work.
+5. Make a GitHub release with the five `.apkg` files attached (name = the date), so Yadin can download them from his phone.
+6. In the claude.ai project "Anki Cards", replace `claude/ANKI_DECKS_HANDOFF.md` and the changed `claude/cards_<Deck>.md` files with the new versions. The project holds only those text files plus the course PDFs; it is for asking about cards, not for building. (`claude/anki_sources_bundle.txt` is no longer kept up to date; use the repository.)
 
 ## 1. Who and what
 
@@ -47,18 +45,18 @@ If two chats work at the same time, pull before pushing; Git will show a conflic
 
 | Deck | File | Cards | Language | Without "Why" |
 |---|---|---|---|---|
-| Calculus 1 (חדו"א 1) | `Calculus_1.apkg` | 266 | Hebrew only | 0 |
+| Calculus 1 (חדו"א 1) | `Calculus_1.apkg` | 307 | Hebrew only | 0 |
 | Linear Algebra 1 | `Linear_Algebra_1.apkg` | 167 | Hebrew only | 0 |
 | Trig Identities | `Trig_Identities.apkg` | 121 | Hebrew only | 0 |
-| Physics 1 (Mechanics) | `Physics_1_Mechanics.apkg` | 415 | English | 43 |
+| Physics 1 (Mechanics) | `Physics_1_Mechanics.apkg` | 457 | English | 43 |
 | Mathematical Methods in Physics | `Mathematical_Methods_in_Physics.apkg` | 337 | English (Hebrew term in brackets) | 43 |
 
-Total: 1,306 cards. The 86 English cards still without a "Why" are ones where it would add nothing (units, plain definitions, notation).
+Total: 1,389 cards. The 86 English cards still without a "Why" are ones where it would add nothing (units, plain definitions, notation).
 
 ## 2. Card rules (Yadin's standing preferences)
 
 1. **Being 100% correct matters most.** Every formula is checked in code before delivery.
-2. One fact per card. One-line answer. "Why" of at most 2 short sentences, in plain language. Always explain why when it helps.
+2. One fact per card. A card goes in the subdeck of the latest chapter whose ideas it uses (never use an idea before its chapter). One-line answer. "Why" of at most 2 short sentences, in plain language. Always explain why when it helps.
 3. No cards whose answer is the final number of one specific problem. Make "how do you get it?" cards instead.
 4. Common-mistake cards are wanted.
 5. No duplicates inside a deck or between decks.
@@ -77,9 +75,9 @@ Fields of every note: `Front`, `Back`, `Why`.
 
 | Deck | Source | Build command |
 |---|---|---|
-| Physics | `phys/cards.py`, `phys/why_add.py`, `phys/ch4_cards.py` (K&K ch. 4, subdecks 20-21) | `cd phys && python3 verify.py && python3 verify_shown_ch4.py && python3 build.py` |
+| Physics | `phys/cards.py`, `phys/why_add.py`, `phys/ch4_cards.py` (K&K ch. 4, subdecks 20-21), `phys/kk_audit.py` (K&K audit, added into existing subdecks) | `cd phys && python3 verify.py && python3 verify_shown_ch4.py && python3 build.py` |
 | Math Methods | `mm/cards.py`, `mm/why_add.py` | `cd mm && python3 verify.py && python3 build.py` |
-| Calculus | `la_calc/calc_cards.py` (English source), `he_calc.py` (Hebrew), `calc_new.py` (native Hebrew cards), `calc_why.py` | `cd la_calc && python3 verify.py calc_cards && python3 build.py calc_cards` |
+| Calculus | `la_calc/calc_cards.py` (English source), `he_calc.py` (Hebrew), `calc_new.py` (native Hebrew cards), `calc_why.py`, `calc_land.py` (Landesman audit, native Hebrew) | `cd la_calc && python3 verify.py calc_cards && python3 build.py calc_cards` |
 | Linear Algebra | `la_calc/la_cards.py`, `he_la.py`, `la_new.py`, `la_why.py` | same with `la_cards` |
 | Trig | `build_trig.py`, `he_trig.py`, `trig_why.py` | `python3 build_trig.py > log` (don't pipe to `head`) |
 
@@ -90,6 +88,7 @@ Builds write to `/home/claude/<Deck>.apkg`; copy them into `decks/` before commi
 - GUID = `genanki.guid_for(prefix, subdeck, ENGLISH front)`. Prefixes: `trig`, `phys1`, `mathmethods`, `calc1`, `linalg1`.
 - Hebrew cards keep the English front as the ID key (`guid_front`); the visible text is Hebrew.
 - If a front must be reworded, map the new front to the old one (`OLD_FRONTS` in `phys/cards.py`, `GUID_FRONT` in `build_trig.py`).
+- Physics only: a card can be moved to another subdeck without changing its ID. `MOVED` at the end of `phys/cards.py` sets `guid_sub` (the old subdeck, used for the GUID) and the new `sub`; `build.py` creates the decks in the original first-appearance order, so deck IDs don't move either. Anki does NOT move existing cards on import: moved cards get the tag `moved_20nov` so Yadin can move them once with Browse > Change Deck.
 - Model IDs: 1607392319 (trig), 1735204471 (phys), 1735204472 (mm), 1735204473 (calc), 1735204474 (LA).
 - Deck IDs = base + order of first appearance of the subdeck: 2104300000 (phys), 2104400000 (mm), 2104500000 (calc), 2104600000 (LA), 2059400110 (trig). So **a new subdeck must be added last**, and new cards are appended at the end of the file.
 
@@ -112,7 +111,7 @@ Builds write to `/home/claude/<Deck>.apkg`; copy them into `decks/` before commi
 ## 4. Checks to run before every delivery
 
 1. `verify.py` per deck (truth checks with sympy/numpy, answer length, Why ≤ 2 sentences, units for physics).
-2. `la_calc/mutate.py`, `phys/verify_shown.py`, `phys/verify_shown_tn.py`, `phys/verify_shown_ch4.py`, `la_calc/verify_shown_new.py` (planted errors must be caught; `verify_shown_ch4.py` leaves 5 known uncaught mutations that only touch labels it doesn't parse, \(\vec r_1'\)/\(\vec r_2'\) and \(dM\)/\(dm\): check those by eye).
+2. `la_calc/mutate.py`, `phys/verify_shown.py`, `phys/verify_shown_tn.py`, `phys/verify_shown_ch4.py`, `la_calc/verify_shown_new.py`, `la_calc/verify_shown_land.py` (planted errors must be caught; `verify_shown_ch4.py` leaves 5 known uncaught mutations that only touch labels it doesn't parse, \(\vec r_1'\)/\(\vec r_2'\) and \(dM\)/\(dm\): check those by eye).
 3. MathJax: copy each `*exprs.json` into `mj/` and run `node check_<deck>.js` (needs `npm i mathjax-full@3` inside `mj/`). Must give 0 errors.
 4. `python3 tools/narrow.py <preview.html>`: no overflow at 390/360/320, and every Hebrew block really RTL.
 5. Look at screenshots of changed cards: `python3 tools/shot_cards.py <preview.html> out.png 12,45`.
@@ -132,11 +131,15 @@ Last run (12 Nov): all truth checks pass, 4,034 MathJax expressions with 0 error
 - Nov 17: Physics card "In 1D, what does the area under v(t) give?": the Why wrote \(\Delta x = \int v\,dt\) without limits (an indefinite integral is a function, not a displacement). Now \(\int_{t_1}^{t_2} v\,dt\). Scanned Physics and Math Methods for the same pattern: no other case.
 - Nov 19: 3 Calculus cards added at the end of `calc_new.py` (subdeck 01): sum of squares \(\frac{n(n+1)(2n+1)}{6}\), how to sum only the odd squares (all squares minus \(4\times\) the squares up to \(n\)), and the leading term \(\frac{n^3}{3}\) for limits. Yadin needed it for a limit exercise and the deck had no card.
 - Nov 20: Physics, Kleppner & Kolenkow chapter 4 (Momentum). Yadin said subdeck 12 was too easy and too thin. 74 cards added in `phys/ch4_cards.py` (loaded at the end of `cards.py`), in two NEW subdecks at the end, split as he asked: **20 Momentum, center of mass, impulse (K&K 4.1-4.6)** (53 cards: internal/external forces, continuous CM integrals and \(dm\), symmetry, composite bodies and cut-outs, standard CMs (semicircular wire and disk, triangle, solid and hollow hemisphere, cone), boat/explosion/recoil methods, CM coordinates, impulse) and **21 Mass flow, rockets, momentum flux (K&K 4.7-4.10)** (21 cards: the \(\vec u_{\text{rel}}\) equation, sand cart, leaking cart, rocket equation, thrust, Tsiolkovsky, gravity, stream force, \(\rho Av^2\), momentum flux). Old subdeck 12 left as it is (no card removed). Written from knowledge of the book; Yadin's own copy was not used. Every formula has an independent check (numeric simulation, brute-force sum or grid integral, or a separate sympy derivation), and `verify_shown_ch4.py` parses 39 formulas as shown on the cards. One planned card (\(K = p^2/2m\)) was dropped as a duplicate of card 205. During the read-through: the collision card no longer lists friction as ignorable (friction from a surface that takes part in the collision can be impulsive too). Old 341 notes byte-identical, old deck IDs unchanged; new deck IDs 2104300020 and 2104300021. Not checked: that the subdeck split matches exactly how BGU's course covers chapter 4.
-- Nov 20: everything moved into one private GitHub repository (see "Where everything lives" at the top). No card changed in the move.
+- Nov 20 (b): whole Physics deck audited against K&K 2nd ed. (chapters 1-3 and 5-14). 42 cards added in `phys/kk_audit.py`, INTO THE EXISTING SUBDECKS (Yadin: no new subdecks except the ch. 4 ones; subdecks no smaller than whole chapters). Added: Newton's law in polar form and the bead on a spinning rod (05); capstan \(e^{\mu\theta}\), hanging heavy rope, gravitation, \(g = GM/R^2\), shell theorem outside/inside, inside a solid sphere, \(g(h)\), quadratic drag (06); moving wedge constraint, Atwood with a massive pulley (07); spheres' \(r\) is center-to-center (09); turning points, allowed region, time from energy, \(-GMm/r\), \(mgh\) as its approximation, escape speed (11); elastic collision in the CM frame, \(90^\circ\) rule, max KE loss \(= K_{int}\), light/heavy limits (13); \(\dot{\vec A} = \vec\omega\times\vec A\), \(\vec v = \vec\omega\times\vec r\) (14); gravity's torque at the CM, angular impulse, \(P = \tau\omega\) (15); \(I = \int r_\perp^2dm\), perpendicular-axis theorem, physical pendulum, \(\vec L\) not always parallel to \(\vec\omega\), gyroscope precession (16); normal modes, two-mass three-spring modes, \(Q\), energy decay \(e^{-bt/m}\) (17); relativistic Doppler, invariant mass, rest mass not additive, \(\vec F = d\vec p/dt\) (18). Left out on purpose because the Math Methods deck already has them: damped/driven oscillator amplitude and frequency, gradient/curl tests for conservative forces, the inertia tensor. Left out: K&K ch. 9 (non-inertial frames) and ch. 10 (central forces): no matching subdeck and no sign they are in the course; ask Yadin. `verify_shown_ch4.py` now parses 61 shown formulas (both batches). One check was wrong, not the card: \(2\pi E/\Delta E_{\text{cycle}}\) equals \(Q + \pi\), so the card says "\(Q \approx\)" and the check now tests the exact relation. Known duplicate across decks, NOT fixed: ch. 4 card "Area element \(dA\) in polar coordinates" repeats Math Methods "Polar coordinates: area element?" (found after the ch. 4 delivery; cards are never removed). Old 415 notes byte-identical, no deck ID changed, no new subdeck.
+- Nov 20 (c): Yadin found a Chapter 4 card using kinetic energy (Chapter 5). Whole deck scanned for cards using an idea from a LATER K&K chapter than their subdeck (keyword scan for momentum/energy/rotation/relativity terms + reading every hit). 10 cards moved, same note IDs: to 10 Work, energy and power: internal forces and KE, push-apart KE ratio, force x time vs force x distance, sand-cart power, "does the net force do work" (was 08), KE of a system (was 12); to 11 Potential energy: vertical circle speeds by energy (was 08), \(U_g\) of a system (was 12); to 13 Collisions: ball bouncing from \(h\) to \(h'\) (was 20); to 15 Torque: Atwood with a massive pulley (was 07). Reworded in place: Newton's 2nd law now \(\sum\vec F = m\vec a\) (constant mass) without \(d\vec p/dt\) (momentum is ch. 4); card \(a(x)\) Why no longer mentions the work-energy theorem. Left as is: linear drag cards in 02 (drag is ch. 3, but the card gives \(a(v)\), so nothing from ch. 3 is needed). Rescan afterwards: only false hits. Rule from now on: a card goes in the subdeck of the LATEST chapter whose ideas it uses.
+- Nov 20 (d): Calculus audited page by page against Landesman's full-semester summary (169 pages). 41 cards added in `la_calc/calc_land.py` (native Hebrew, appended at the end, existing subdecks only). Biggest gap: the deck had NO cards for the basic derivative rules (product, quotient, chain, inverse function, \((x^\alpha)'\), \((\ln x)'\), \((a^x)'\), \((\tan x)'\)) and none for the Taylor polynomial, Lagrange remainder or the Maclaurin series of \(\sin, \cos, \ln(1+x)\). They had been left out because Math Methods has them in English (the no-duplicates-between-decks rule); Yadin studies calculus in Hebrew, so they are now repeated in Hebrew ON PURPOSE (Yadin told). Also added: sequence ratio test with limit \(\gt 1\) and \(= 1\) (Yadin asked), quotient of polynomials in \(n\), \(a_n^q\), convergence in the broad sense, B-W for unbounded sequences, partial limit by neighbourhoods, \((1 + 1/d_n)^{d_n}\), \(2 \lt e \lt 3\), limsup of an unbounded sequence, liminf formula, proving Cauchy, ratio-comparison test, ratio test for general series with \(q \gt 1\), Cauchy product and Cauchy's theorem, Taylor-order comparison for series like \(\sum(\frac1n - \sin\frac1n)\), arithmetic of function limits, image of an interval, \([x]\) one-sided continuity, \(x\sin\frac1x\) not differentiable, L'Hopital at \(\infty\), \(f'(a)/g'(a)\) form, sin 0.1 approximation method, Euler's formula, \(a^{m/n}\), graph of a function. `verify_shown_land.py` parses 17 shown formulas (0 mismatches; 32 planted errors caught, 2 harmless misses). Three fronts/answers reworded during review because a formula at the end of a parenthesis flipped in RTL (cards with \(n = 0\), \(x \gt 0\), \(a \gt 0\) inside parentheses at the end of a line): avoid that pattern. Old 266 notes byte-identical, no deck ID changed. Subdeck 10 "(check syllabus)": the summary confirms Cauchy sequences, limsup and uniform continuity ARE in the course; the name was left as is (renaming changes note IDs in the calc build).
+- Nov 20 (e): BUG FOUND AND FIXED in `anki_sources_bundle.txt`: the versions uploaded earlier on Nov 20 were built by a script that cut the header at the first "===== FILE: " string, which also appears INSIDE the unpack instructions. Result: broken unpack instructions and 4 missing files (`he_tools.py`, `build_trig.py`, `he_trig.py`, `ANKI_DECKS_HANDOFF.md`), so the Hebrew decks could not be rebuilt from the bundle. Fixed: header cut at the first LINE that starts with "===== FILE: ". Tested: unpacked with the bundle's own instructions and rebuilt all five decks; notes, tags and deck assignments identical to the working tree (457 / 337 / 307 / 167 / 121). When regenerating the bundle, always run this round-trip test on all five decks.
+- Nov 20 (f): everything moved into the private GitHub repository `yadinmere/anki-decks` (see "Where everything lives" at the top). Built from the project's newest source; all checks re-run (457 / 337 / 307 / 167 / 121, 0 problems; only the known harmless mutation misses). No card changed in the move.
 
 ## 6. Course material used
 
-Math Methods lectures 1–11 (Dr. Evgeny Katz), Physics tutorials weeks 1–3, the five-steps sheet, the Physics formula sheet, and Yadin's handwritten Calculus 1 summary (26 lectures). **No Linear Algebra course material was provided**: that deck follows a standard first course, so check it against the real syllabus.
+Math Methods lectures 1–11 (Dr. Evgeny Katz), Physics tutorials weeks 1–3, the five-steps sheet, the Physics formula sheet, and the Calculus 1 summary by Landesman (26 lectures, 169 handwritten pages; in the project as `Landesman_summary_part1..5`, scanned images with no text layer, so read them as page images). Physics was also audited against Kleppner & Kolenkow 2nd ed. (from knowledge, not the book itself). **No Linear Algebra course material was provided**: that deck follows a standard first course, so check it against the real syllabus.
 
 ## 7. Open items
 

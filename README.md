@@ -4,10 +4,10 @@ Five Anki decks, built from Python source with genanki:
 
 | Deck | Cards | Language |
 |---|---|---|
-| Calculus 1 (חדו״א 1) | 266 | Hebrew |
+| Calculus 1 (חדו״א 1) | 307 | Hebrew |
 | Linear Algebra 1 | 167 | Hebrew |
 | Trig Identities | 121 | Hebrew |
-| Physics 1 (Mechanics) | 415 | English |
+| Physics 1 (Mechanics) | 457 | English |
 | Mathematical Methods in Physics | 337 | English |
 
 - **To study:** download the `.apkg` files from the latest release (or from `decks/`) and import them into Anki over the existing decks. Your progress is kept.

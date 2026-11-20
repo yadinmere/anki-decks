@@ -8,6 +8,8 @@ from cards import cards
 
 S = sp.Symbol
 SUBS = [  # LaTeX pieces -> plain symbols (applied before parsing)
+    (r'\ddot r', ' Q_{2} '), (r'\dot r', ' Q_{1} '), (r'\ddot\theta', ' H_{2} '), (r'\dot\theta', ' H_{1} '),
+    (r'T_{\text{big}}', 'T_{b}'), (r'T_{\text{small}}', 'T_{s}'), (r'g(h)', 'g_{h}'), (r'\approx', '='), (r'\hat r', 'U_{r}'),
     (r'\dfrac{d\vec v}{dt}', 'a'), (r'\dfrac{dv}{dt}', 'a'), (r'\dfrac{dM}{dt}', 'D'), (r'\dfrac{dm}{dt}', 'D'),
     (r'\vec u_{\text{rel}}', 'u'), (r'\vec F_{\text{ext}}', 'F'), (r'F_{\text{avg}}', 'F'),
     (r'\Delta x_{\text{person}}', 'P'), (r'\Delta x_{\text{boat}}', 'B'), (r'M(t)', 'W'),
@@ -23,7 +25,7 @@ def side(expr_tex):
     e = parse_latex(prep(expr_tex))
     # "m(v + w)" and "\pi(R^2 - z^2)" parse as function calls: they are products here
     e = e.replace(lambda x: isinstance(x, AppliedUndef) and len(x.args) == 1, lambda x: sp.Symbol(x.func.__name__)*x.args[0])
-    return e.subs(sp.Symbol('pi'), sp.pi)
+    return e.subs({sp.Symbol('pi'): sp.pi, sp.Symbol('e'): sp.E})
 def lhs_minus_rhs(seg):
     l, r = seg.split('=', 1) if seg.count('=') == 1 else (None, seg)
     return (side(l) - side(r)) if l is not None else side(r)
@@ -77,6 +79,31 @@ CASES = [
  ("Stream with momentum flux", 0, J*A),
  ("Stream with momentum flux", 1, 2*J*A),
 ]
+S2 = lambda n: S(n)
+CASES += [
+ ("Newton's 2nd law in polar coordinates", 0, S('F_{r}') - m*(S('Q_{2}') - r*S('H_{1}')**2)),
+ ("Newton's 2nd law in polar coordinates", 1, S('F_{theta}') - m*(r*S('H_{2}') + 2*S('Q_{1}')*S('H_{1}'))),
+ ("Bead on a frictionless straight rod", 0, S('Q_{2}') - S('omega')**2*r),
+ ("Bead on a frictionless straight rod", 1, S('N') - 2*m*S('omega')*S('Q_{1}')),
+ ("Rope wrapped around a fixed post", 0, S('T_{b}')/S('T_{s}') - sp.exp(S('mu')*th)),
+ ("Uniform rope (mass", 0, S('T') - M*g*S('y')/L),
+ ("Newton's law of gravitation", 0, S('F') + S('G')*m1*m2/r**2*S('U_{r}')),
+ ("Surface gravity", 0, g - S('G')*M/R**2),
+ ("Inside a uniform solid sphere", 0, F - S('G')*M*m*r/R**3),
+ ("Gravity at a small height", 0, S('g_{h}') - g*(1 - 2*h/R)),
+ ("Quadratic drag", 0, S('v_{t}') - sp.sqrt(m*g/S('C'))),
+ ("Gravitational potential energy of \\(m\\)", 0, S('U') + S('G')*M*m/r),
+ ("How do you find the escape speed", 0, m*v**2/2 - S('G')*M*m/R),
+ ("How do you find the escape speed", 1, v - sp.sqrt(2*S('G')*M/R)),
+ ("Atwood machine whose pulley", 0, (S('T_{1}') - S('T_{2}'))*R - S('I')*S('alpha')),
+ ("Atwood machine whose pulley", 1, S('alpha') - a/R),
+ ("Power delivered by a torque", 0, S('P') - S('tau')*S('omega')),
+ ("Physical pendulum", 0, S('omega') - sp.sqrt(M*g*S('l')/S('I'))),
+ ("Two equal masses \\(m\\) between two walls", 0, S('omega') - sp.sqrt(S('k')/m)),
+ ("Two equal masses \\(m\\) between two walls", 1, S('omega') - sp.sqrt(3*S('k')/m)),
+ ("Quality factor", 0, S('Q') - S('omega_{0}')*m/S('b')),
+ ("Relativistic Doppler", 0, S('f') - S('f_{0}')*sp.sqrt((1 + S('beta'))/(1 - S('beta')))),
+]
 RHS_ONLY = {"Two bodies, \\(\\vec r = ", "Uniform thin semicircular wire", "Uniform semicircular disk", "Uniform solid hemisphere of radius",
             "Uniform thin hemispherical shell", "Uniform solid cone"}
 
@@ -85,6 +112,7 @@ def find(prefix):
     assert len(hits) == 1, (prefix, len(hits))
     return hits[0]
 def value(prefix, seg):
+    seg = seg.replace(r'\approx', '=')
     if prefix in RHS_ONLY or ('=' not in seg):
         return side(seg.split('=', 1)[-1])
     return lhs_minus_rhs(seg)

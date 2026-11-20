@@ -190,7 +190,7 @@ card(S, r"Same boat, uniform current \(u\): how far downstream does it land?", r
 # =====================================================================
 S = "05 Newton's laws"
 card(S, r"Newton's 1st law?", r"In an inertial frame, a body with zero net force keeps a constant velocity (or stays at rest)", r"In symbols: \(\sum\vec F = 0 \iff \vec a = 0\). It is what defines an inertial frame.")
-card(S, r"Newton's 2nd law?", r"\(\sum\vec F = \dfrac{d\vec p}{dt}\); for constant mass, \(\sum\vec F = m\vec a\)", r"It holds in an inertial frame. \(\sum\vec F\) is the net force on that one body.", dims=[("F", "m*a"), ("F", "p/t")])
+card(S, r"Newton's 2nd law?", r"\(\sum\vec F = m\vec a\) (body of constant mass)", r"It holds in an inertial frame. \(\sum\vec F\) is the net force on that one body.", dims=[("F", "m*a")])
 card(S, r"Newton's 3rd law?", r"\(\vec F_{ab} = -\vec F_{ba}\): equal size, opposite direction, acting on different bodies", r"One is the force of \(b\) on \(a\), the other of \(a\) on \(b\). Both are the same type of force (e.g. both gravity).")
 card(S, r"Why don't a 3rd-law pair of forces cancel each other?", r"They act on different bodies", r"Only forces on the same body add up in that body's \(\sum\vec F\).")
 card(S, r"Is the normal force the 3rd-law partner of a body's weight?", r"No", r"Weight's partner is the body pulling the Earth up. The normal force's partner is the body pushing on the surface.")
@@ -811,7 +811,7 @@ def _audit_nov12():
         xf = sp.Function('x')(t); vf = sp.Function('V')
         return z(sp.diff(vf(xf), t) - vf(xf).diff(xf)*xf.diff(t))
     card(CA, r"The acceleration is given as a function of position, \(a(x)\): how do you find \(v(x)\)?", r"Use \(a = v\,\dfrac{dv}{dx}\), so \(v\,dv = a(x)\,dx\)",
-         r"Chain rule: \(\frac{dv}{dt} = \frac{dv}{dx}\frac{dx}{dt}\). It is the work-energy theorem in disguise.", dims=[("a", "v*v/x")], check=chk_avdv)
+         r"Chain rule: \(\frac{dv}{dt} = \frac{dv}{dx}\frac{dx}{dt}\). Then integrate both sides between two positions.", dims=[("a", "v*v/x")], check=chk_avdv)
     card(RV, r"Position in frame S, from the position \(\vec r\,'\) in a frame S′ whose origin is at \(\vec R\)?", r"\(\vec r = \vec R + \vec r\,'\)",
          r"Vector addition (the triangle rule). Differentiating it gives the relative-velocity rule.", dims=[("r", "r + r")])
     card(RV, r"\(\vec v_{AB}\) in terms of \(\vec v_{BA}\)?", r"\(\vec v_{AB} = -\vec v_{BA}\)", r"If B sees A moving east, A sees B moving west at the same speed.", dims=[("v", "v")])
@@ -843,3 +843,26 @@ import why_add; why_add.apply(cards)   # final clarity audit (Nov 12): Why texts
 
 # Nov 20: K&K chapter 4 (Momentum), two new subdecks at the end (see ch4_cards.py)
 import ch4_cards; ch4_cards.add(card, z, close)
+# Nov 20 (b): whole-deck audit against K&K, cards added to the existing subdecks (see kk_audit.py)
+import kk_audit; kk_audit.add(card, z, close, AHEAD)
+
+# Nov 20 (c): cards that used an idea from a later K&K chapter than their subdeck are moved to the right
+# subdeck. Their note IDs stay the same: the GUID is still computed from the ORIGINAL subdeck (guid_sub),
+# and build.py creates the decks in the original order, so no deck ID moves either. Anki does not move
+# existing cards on import: the tag "moved_20nov" lets Yadin move them once with Browse > Change Deck.
+MOVED = {   # front (start) -> new subdeck
+ "Can internal forces change a system's total momentum?": "10 Work, energy and power" + AHEAD,
+ "Two bodies at rest push apart: which one gets more kinetic energy?": "10 Work, energy and power" + AHEAD,
+ "Force \\(\\times\\) time gives the change of what?": "10 Work, energy and power" + AHEAD,
+ "Cart loaded with sand at constant speed": "10 Work, energy and power" + AHEAD,
+ "Uniform circular motion: does the net force do work?": "10 Work, energy and power" + AHEAD,
+ "Kinetic energy of a system (course sheet)?": "10 Work, energy and power" + AHEAD,
+ "Vertical circle (no friction): how do you relate the speeds": "11 Potential energy and conservation" + AHEAD,
+ "Gravitational potential energy of a system?": "11 Potential energy and conservation" + AHEAD,
+ "A ball dropped from height \\(h\\) bounces back up": "13 Collisions" + AHEAD,
+ "Atwood machine whose pulley has moment of inertia": "15 Torque and angular momentum" + AHEAD,
+}
+for _key, _new in MOVED.items():
+    _m = [c for c in cards if c['front'].startswith(_key)]
+    assert len(_m) == 1, (_key, len(_m))
+    _c = _m[0]; _c['guid_sub'] = _c['sub']; _c['sub'] = _new; _c['moved'] = True

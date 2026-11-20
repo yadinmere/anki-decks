@@ -248,6 +248,8 @@ card(S, r"\(a^x\) as a power of \(e\) (\(a \gt 0\))?", r"\(a^x = e^{x\ln a}\)", 
 def hcard(sub, en_front, f, b, w="", check=None, mistake=False):
     card(sub, en_front, "", "", check=check, mistake=mistake); cards[-1]['he'] = (f, b, w)
 import calc_new; calc_new.add(hcard)
+# ---- Nov 20: gaps found by reading Landesman's full-semester summary (see calc_land.py) ----
+import calc_land; calc_land.add(hcard)
 
 from he_hook import hebrew
 hebrew(cards, "he_calc")
