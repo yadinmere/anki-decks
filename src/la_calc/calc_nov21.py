@@ -97,3 +97,44 @@ def add(H):
       r'\(\sqrt{a}\)',
       r'החסם \(\left|\sqrt{a_n} - \sqrt{a}\right| \le \sqrt{|a_n - a|}\) שואף לאפס. עבור מעריך שלילי המקרה \(a = 0\) נכשל: \(\frac1n \to 0\) אבל \(\left(\frac1n\right)^{-1} = n\).',
       check=chk_sqrt_lim)
+
+    # ---- Nov 21 (c): limits with infinity that ARE defined, and the full list of indeterminate forms ----
+    def chk_inf_over_L():
+        cases = [(lambda n: 3*n, lambda n: 2*math.sqrt(3) + 1/n), (lambda n: math.sqrt(n), lambda n: 0.01 + (-1)**n/n**2)]
+        for a, b in cases:
+            v = [a(n)/b(n) for n in (10**2, 10**4, 10**6, 10**8)]
+            if not (all(x > 0 for x in v) and v[-1] > 1e3 and v[-1] > v[0]*10): return False
+        return True
+    H(S03, "If a_n -> infinity and b_n -> L > 0 (finite): limit of a_n/b_n?",
+      r'אם \(a_n \to \infty\) ו-\(b_n\) שואפת למספר סופי \(L \gt 0\): \(\dfrac{a_n}{b_n} \to \;?\)',
+      r'\(\infty\)',
+      r'החל ממקום מסוים \(0 \lt b_n \lt 2L\), ולכן \(\frac{a_n}{b_n} \gt \frac{a_n}{2L} \to \infty\). דוגמה: \(\frac{3n}{\sqrt{3 + 4/n^2} + \sqrt{3 + 1/n^2}} \to \infty\).',
+      check=chk_inf_over_L)
+    def chk_L_over_0plus():
+        pos = [(1 + 1/n)/(1/n**2) for n in (10, 10**3, 10**5)]
+        alt = [1/((-1)**n/n) for n in range(1000, 1010)]
+        return ok(pos[0] < pos[1] < pos[2] and pos[2] > 1e9
+                  and any(x > 999 for x in alt) and any(x < -999 for x in alt))     # sign keeps flipping: no limit
+    H(S03, "If a_n -> L > 0, b_n -> 0 and b_n > 0: limit of a_n/b_n?",
+      r'אם \(a_n \to L \gt 0\), \(b_n \to 0\) ו-\(b_n \gt 0\): \(\dfrac{a_n}{b_n} \to \;?\)',
+      r'\(\infty\)',
+      r'כי \(\frac{1}{b_n} \to \infty\) כש-\(b_n\) שואפת לאפס מצד חיובי. בלי התנאי זה נכשל: עבור \(a_n = 1\) ו-\(b_n = \frac{(-1)^n}{n}\) המנה היא \((-1)^n n\), ואין לה גבול.',
+      check=chk_L_over_0plus)
+    def chk_forms():
+        # each form: two pairs of sequences of that form with different limits (so the form alone decides nothing)
+        N = 10**6
+        pairs = {
+            'inf-inf': ((N + 1) - N, (N + N**0.5) - N),
+            '0*inf': ((1/N)*N, (1/N**2)*N),
+            '0/0': ((1/N)/(1/N), (1/N**2)/(1/N)),
+            'inf/inf': (N/N, N**2/N),
+            '1^inf': ((1 + 1/N)**N, (1 + 1/N**2)**N),
+            '0^0': ((1/N)**(1/math.log(N)), (1/N)**(1/N)),            # e^-1 and 1
+            'inf^0': (N**(1/math.log(N)), N**(1/N)),
+        }
+        return ok(len(pairs) == 7 and all(abs(a - b) > 0.1 for a, b in pairs.values()))
+    H(S03, "Which limit forms are indeterminate (no substituting)?",
+      'אילו צורות של גבול אינן מוגדרות, כלומר אסור פשוט להציב בהן?',
+      r'\(\infty - \infty,\ \ 0 \cdot \infty,\ \ \frac00,\ \ \frac\infty\infty,\)<br>\(1^\infty,\ \ 0^0,\ \ \infty^0\)',
+      r'בכל אחת שני חלקים מושכים לכיוונים מנוגדים, והתוצאה תלויה בקצב: \(n \cdot \frac1n \to 1\) אבל \(n \cdot \frac{1}{n^2} \to 0\). לכן קודם משנים את צורת הביטוי, למשל בצמוד או בהוצאת גורם משותף.',
+      check=chk_forms)

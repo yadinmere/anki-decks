@@ -66,3 +66,17 @@ for k, s in segs:
             if res: missed += 1; print("  not caught:", k, mut)
             else: caught += 1
 print(f"planted errors: {caught} caught, {missed} not caught")
+
+# Nov 21 (c): the indeterminate-forms card must show exactly the seven forms, each once
+def forms(t):
+    t = re.sub(r'\\\(|\\\)|<br>|<[^>]*>|\\ |\s', '', t)
+    t = t.replace(r'\frac00', '0/0').replace(r'\frac\infty\infty', 'inf/inf').replace(r'\infty', 'inf').replace(r'\cdot', '*')
+    return [f for f in t.split(',') if f]
+WANT7 = sorted(['inf-inf', '0*inf', '0/0', 'inf/inf', '1^inf', '0^0', 'inf^0'])
+back = by["Which limit forms are indeterminate (no substituting)?"]['back']
+got = sorted(forms(back))
+print("indeterminate forms shown:", got, "OK" if got == WANT7 else "WRONG")
+bad7 = 0
+for a, b in [('1^\\infty', '1^0'), ('0^0', '0^1'), ('\\infty^0', '\\infty^1'), ('\\infty - \\infty', '\\infty + \\infty'), ('0 \\cdot', '1 \\cdot')]:
+    if sorted(forms(back.replace(a, b, 1))) != WANT7: bad7 += 1
+print(f"forms card: {bad7}/5 planted errors caught")
