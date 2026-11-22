@@ -871,6 +871,10 @@ for _key, _new in MOVED.items():
 # and 23 (K&K ch. 10, central forces), both in the official syllabus of 203-1-1281. See nov20_tutorials_ch9_10.py.
 import nov20_tutorials_ch9_10; nov20_tutorials_ch9_10.add(card, z, close, AHEAD)
 
+# Nov 22: three general mass-flow cards (equal in/out flows, several flows, momentum carried away),
+# into the existing subdeck 21 (renamed 12 below). See nov22_mass_flow.py.
+import nov22_mass_flow; nov22_mass_flow.add(card, z, close)
+
 # Nov 21: subdecks renumbered to follow the order of K&K (2nd ed.). Yadin asked for book order.
 # Anki lists subdecks alphabetically, so the number prefix IS the order. Cards keep their subdeck.
 # Note IDs do not change: the GUID is computed from the ORIGINAL subdeck name (guid_sub), and build.py

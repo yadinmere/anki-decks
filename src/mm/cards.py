@@ -712,3 +712,6 @@ import why_add; why_add.apply(cards)   # final clarity audit (Nov 12): Why texts
 # Nov 20 (i): gaps found against tutorials 1-5, the extra handouts, the exam formula sheet and the 2026 review
 # problems; appended to the existing subdecks (see nov20_tutorials.py).
 import nov20_tutorials; nov20_tutorials.add(card, H, z, close, numeq)
+
+# Nov 22: method card (integral equation -> differentiate), from the rainy-day physics homework (see nov22_integral_eq.py).
+import nov22_integral_eq; nov22_integral_eq.add(card, z)

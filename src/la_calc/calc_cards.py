@@ -254,6 +254,8 @@ import calc_land; calc_land.add(hcard)
 import calc_nov21; calc_nov21.add(hcard)
 # ---- Nov 22: patterns from homework sheet 1 (telescoping, sums, Cesaro, recursion), see calc_nov22.py ----
 import calc_nov22; calc_nov22.add(hcard)
+# ---- Nov 22 (b): e^x > 1 + x, decreasing functions flip inequalities, proving f > 0 via f(0) = 0 and f' > 0 (see calc_nov22b.py) ----
+import calc_nov22b; calc_nov22b.add(hcard)
 
 # ---- Nov 20: not in the course. Neither Landesman's full-semester summary nor Uri Reuven's
 # typed EE summary covers convexity, inflection points or asymptotes (both end at the

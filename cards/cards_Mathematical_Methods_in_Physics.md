@@ -1,6 +1,6 @@
 # Mathematical Methods in Physics, English: all cards (text copy)
 
-381 cards. Read-only copy of `decks/Mathematical_Methods_in_Physics.apkg`, made by `src/tools/export_cards.py`. Edit the source in `src/`, never this file. Math is in LaTeX; " / " marks a line break on the card.
+382 cards. Read-only copy of `decks/Mathematical_Methods_in_Physics.apkg`, made by `src/tools/export_cards.py`. Edit the source in `src/`, never this file. Math is in LaTeX; " / " marks a line break on the card.
 
 ## L01 Vectors
 
@@ -814,693 +814,697 @@
 204. **Q:** Solving \(\ln x = F(t) + C\): the common slip?
    **A:** Forgetting that \(e^{F+C} = A\,e^{F}\): the constant multiplies, not adds
 
+205. **Q:** An equation contains \(\displaystyle\int_0^t f(t')\,dt'\) with the unknown function inside. How do you solve it?
+   **A:** Differentiate both sides with respect to \(t\) to get a differential equation
+   **Why:** \(\frac{d}{dt}\int_0^t f(t')\,dt' = f(t)\), so the integral disappears. Put \(t = 0\) in the original equation to get the initial condition.
+
 ## L07 Second-order ODEs
 
-205. **Q:** Linear second-order equation?
+206. **Q:** Linear second-order equation?
    **A:** \(\ddot x + p(t)\,\dot x + q(t)\,x = g(t)\)
    **Why:** Nonlinear if terms like \(x^2\), \(\dot x^2\) or \(x\dot x\) appear.
 
-206. **Q:** Initial value problem for a second-order equation: which data?
+207. **Q:** Initial value problem for a second-order equation: which data?
    **A:** \(x(t_0)\) and \(\dot x(t_0)\)
    **Why:** Two integration constants need two conditions.
 
-207. **Q:** Existence and uniqueness (משפט הקיום והיחידות) for linear 2nd order?
+208. **Q:** Existence and uniqueness (משפט הקיום והיחידות) for linear 2nd order?
    **A:** If \(p, q, g\) are continuous on an open interval, the IVP has exactly one solution there
 
-208. **Q:** Why does knowing \(x(t_0)\) and \(\dot x(t_0)\) determine the solution?
+209. **Q:** Why does knowing \(x(t_0)\) and \(\dot x(t_0)\) determine the solution?
    **A:** The equation gives \(\ddot x(t_0)\), so you can step forward to \(t_0 + \Delta t\) and repeat
 
-209. **Q:** Superposition principle (עקרון הסופרפוזיציה)?
+210. **Q:** Superposition principle (עקרון הסופרפוזיציה)?
    **A:** For a linear homogeneous equation, \(a_1x_1 + a_2x_2\) is a solution if \(x_1, x_2\) are
    **Why:** Substituting, the equation splits into one for \(x_1\) and one for \(x_2\), each zero.
 
-210. **Q:** \(\ddot x + p\dot x + qx = 0\) (constant \(p, q\)): the guess?
+211. **Q:** \(\ddot x + p\dot x + qx = 0\) (constant \(p, q\)): the guess?
    **A:** \(x = e^{rt}\)
    **Why:** Differentiating \(e^{rt}\) only multiplies it by \(r\), so every term keeps the same factor \(e^{rt}\).
 
-211. **Q:** Characteristic equation (המשוואה האופיינית)?
+212. **Q:** Characteristic equation (המשוואה האופיינית)?
    **A:** \(r^2 + pr + q = 0\)
    **Why:** Substituting \(e^{rt}\) gives \(e^{rt}(r^2 + pr + q) = 0\).
 
-212. **Q:** Which number decides the type of solution?
+213. **Q:** Which number decides the type of solution?
    **A:** The discriminant \(D = p^2 - 4q\)
    **Why:** It is the discriminant of the characteristic equation: it tells whether the roots are real, equal or complex.
 
-213. **Q:** \(D \gt  0\): general solution?
+214. **Q:** \(D \gt  0\): general solution?
    **A:** \(x = a_1e^{r_1t} + a_2e^{r_2t}\)
    **Why:** Two different real roots.
 
-214. **Q:** \(D = 0\): general solution?
+215. **Q:** \(D = 0\): general solution?
    **A:** \(x = (a_1 + a_2t)\,e^{rt}\), with \(r = -\frac p2\)
    **Why:** One root only, so the second solution is \(te^{rt}\).
 
-215. **Q:** \(D = 0\) and you write only \(x = ae^{rt}\): what's wrong?
+216. **Q:** \(D = 0\) and you write only \(x = ae^{rt}\): what's wrong?
    **A:** Only one constant, so you can't match both \(x(t_0)\) and \(\dot x(t_0)\)
    **Why:** The missing solution is \(te^{rt}\).
 
-216. **Q:** \(D \lt  0\), roots \(r = -\lambda \pm i\mu\): general real solution?
+217. **Q:** \(D \lt  0\), roots \(r = -\lambda \pm i\mu\): general real solution?
    **A:** \(x = e^{-\lambda t}(a_1\cos\mu t + a_2\sin\mu t)\)
    **Why:** By Euler's formula, \(e^{(-\lambda \pm i\mu)t} = e^{-\lambda t}(\cos\mu t \pm i\sin\mu t)\).
 
-217. **Q:** Complex roots but \(x\) is a real position: why are complex solutions still useful?
+218. **Q:** Complex roots but \(x\) is a real position: why are complex solutions still useful?
    **A:** Their combinations \(\frac12(x_+ + x_-)\) and \(\frac{1}{2i}(x_+ - x_-)\) are real solutions
    **Why:** Superposition allows any linear combination.
 
-218. **Q:** Difference of two solutions of the NON-homogeneous equation?
+219. **Q:** Difference of two solutions of the NON-homogeneous equation?
    **A:** A solution of the homogeneous equation
    **Why:** The \(g(t)\) cancels in the difference.
 
-219. **Q:** General solution of the non-homogeneous equation?
+220. **Q:** General solution of the non-homogeneous equation?
    **A:** Homogeneous solution (2 constants) + one particular solution \(\tilde X\)
    **Why:** Any two solutions differ by a homogeneous solution, so one particular solution is enough.
 
-220. **Q:** Particular solution guess for \(g = g_0e^{\lambda t}\)?
+221. **Q:** Particular solution guess for \(g = g_0e^{\lambda t}\)?
    **A:** \(\tilde X = c\,e^{\lambda t}\), \(c = \dfrac{g_0}{\lambda^2 + p\lambda + q}\)
    **Why:** Substituting gives \(c\,(\lambda^2 + p\lambda + q) = g_0\). It fails if \(\lambda\) is a root of the characteristic equation.
 
-221. **Q:** Particular solution guess for \(g = g_0\cos\omega t\) (or \(\sin\))?
+222. **Q:** Particular solution guess for \(g = g_0\cos\omega t\) (or \(\sin\))?
    **A:** \(\tilde X = A\cos\omega t + B\sin\omega t\)
    **Why:** Both terms are needed: the \(\dot x\) term turns cos into sin.
 
-222. **Q:** Guess for \(g = g_0\cos\omega t\) with only \(A\cos\omega t\)?
+223. **Q:** Guess for \(g = g_0\cos\omega t\) with only \(A\cos\omega t\)?
    **A:** Fails when \(p \ne 0\): you need \(+B\sin\omega t\) too
 
-223. **Q:** Particular solution guess for a polynomial \(g\) of degree \(N\)?
+224. **Q:** Particular solution guess for a polynomial \(g\) of degree \(N\)?
    **A:** A polynomial of degree \(N\)
    **Why:** Derivatives of a polynomial are polynomials of lower degree, so the left side is again a polynomial of degree \(N\) (when \(q \ne 0\)).
 
-224. **Q:** Standard guess coincides with a homogeneous solution: fix?
+225. **Q:** Standard guess coincides with a homogeneous solution: fix?
    **A:** Multiply the guess by \(t\) (by \(t^2\) if it's a double root)
    **Why:** Example: \(\ddot x - 2\dot x + x = e^t\) has particular solution \(\frac12t^2e^t\).
 
-225. **Q:** \(g\) is a sum or product of functions from the guess table?
+226. **Q:** \(g\) is a sum or product of functions from the guess table?
    **A:** Use the sum or product of the matching guesses
 
-226. **Q:** \(\ddot x + p\dot x + qx = g_0\cos\omega t\): amplitude \(G\) of the forced oscillation?
+227. **Q:** \(\ddot x + p\dot x + qx = g_0\cos\omega t\): amplitude \(G\) of the forced oscillation?
    **A:** \(G = \dfrac{g_0}{\sqrt{(q - \omega^2)^2 + p^2\omega^2}}\)
 
-227. **Q:** Same equation: phase lag \(\delta\) in \(G\cos(\omega t - \delta)\)?
+228. **Q:** Same equation: phase lag \(\delta\) in \(G\cos(\omega t - \delta)\)?
    **A:** \(\tan\delta = \dfrac{p\,\omega}{q - \omega^2}\)
    **Why:** Exactly: \(\sin\delta = p\omega/\sqrt{\cdots}\), \(\cos\delta = (q - \omega^2)/\sqrt{\cdots}\), which fixes the quadrant.
 
-228. **Q:** \(A\cos\omega t + B\sin\omega t\) as one cosine?
+229. **Q:** \(A\cos\omega t + B\sin\omega t\) as one cosine?
    **A:** \(G\cos(\omega t - \delta)\), \(G = \sqrt{A^2 + B^2}\), \(\cos\delta = \frac AG,\ \sin\delta = \frac BG\)
    **Why:** Expand \(G\cos(\omega t - \delta)\) / \(= G\cos\delta\cos\omega t + G\sin\delta\sin\omega t\) / and compare the coefficients.
 
-229. **Q:** Spring + linear drag \(m\ddot x = -kx - b\dot x\): \(p\) and \(q\)?
+230. **Q:** Spring + linear drag \(m\ddot x = -kx - b\dot x\): \(p\) and \(q\)?
    **A:** \(p = b/m,\ q = k/m\)
    **Why:** Divide the equation by \(m\): \(\ddot x + \frac bm\dot x + \frac km x = 0\).
 
-230. **Q:** Natural frequency of the spring?
+231. **Q:** Natural frequency of the spring?
    **A:** \(\omega_0 = \sqrt{k/m}\)
 
-231. **Q:** Small drag (\(D \lt  0\)): oscillation frequency \(\mu\)?
+232. **Q:** Small drag (\(D \lt  0\)): oscillation frequency \(\mu\)?
    **A:** \(\mu = \sqrt{\omega_0^2 - \dfrac{b^2}{4m^2}} \lt \omega_0\)
    **Why:** Drag slows the oscillation a little.
 
-232. **Q:** Small drag: decay time of the free oscillation?
+233. **Q:** Small drag: decay time of the free oscillation?
    **A:** \(1/\lambda = 2m/b\)
    **Why:** \(\lambda = p/2 = b/(2m)\) is minus the real part of the roots.
 
-233. **Q:** Driven damped spring after a long time: what's left?
+234. **Q:** Driven damped spring after a long time: what's left?
    **A:** Only the forced oscillation at the driving frequency \(\omega\)
    **Why:** The homogeneous part decays; the forced part doesn't depend on the initial conditions.
 
-234. **Q:** Resonance (תהודה)?
+235. **Q:** Resonance (תהודה)?
    **A:** The forced amplitude is largest when \(\omega \approx \omega_0\), especially with small drag
    **Why:** In \(G\), the term \((q - \omega^2)^2\) vanishes at \(\omega^2 = q = \omega_0^2\), leaving only the small drag term.
 
-235. **Q:** Large drag (\(D \gt  0\)): sign of the roots?
+236. **Q:** Large drag (\(D \gt  0\)): sign of the roots?
    **A:** Both real and negative
    **Why:** \(\sqrt{p^2 - 4q} \lt p\) because \(q \gt 0\).
 
-236. **Q:** When can the \(2\times2\) system for \(A, B\) have no solution?
+237. **Q:** When can the \(2\times2\) system for \(A, B\) have no solution?
    **A:** Only if \(p = 0\) and \(q = \omega^2\)
    **Why:** No drag and driving exactly at the natural frequency.
 
-237. **Q:** \(y'' = f(y)\), with no \(x\) and no \(y'\) in it: the trick?
+238. **Q:** \(y'' = f(y)\), with no \(x\) and no \(y'\) in it: the trick?
    **A:** Multiply by \(y'\): \(\tfrac12 y'^2 - \displaystyle\int f(y)\,dy = C\), a first-order equation
    **Why:** \(y'y'' = \frac{d}{dx}\left(\frac12 y'^2\right)\) and \(f(y)\,y' = \frac{d}{dx}\int f\,dy\). It's energy conservation; then separate variables.
 
-238. **Q:** Wronskian (ורונסקיאן) of two solutions \(y_1, y_2\)?
+239. **Q:** Wronskian (ורונסקיאן) of two solutions \(y_1, y_2\)?
    **A:** \(W = y_1y_2' - y_1'y_2\)
    **Why:** \(W \neq 0\) means the two solutions are independent, so \(C_1y_1 + C_2y_2\) is the general solution. Some notes define it with the opposite sign.
 
-239. **Q:** \(y'' + p(x)y' + q(x)y = 0\): what equation does the Wronskian satisfy?
+240. **Q:** \(y'' + p(x)y' + q(x)y = 0\): what equation does the Wronskian satisfy?
    **A:** \(W' = -p(x)\,W\), so \(W = Ce^{-\int p\,dx}\)
    **Why:** Differentiate \(W = y_1y_2' - y_1'y_2\) and use the equation for \(y_1''\), \(y_2''\): the \(q\) terms cancel. So \(W\) is known without knowing \(y_2\).
 
-240. **Q:** One solution \(y_1\) of \(y'' + py' + qy = 0\) is known: how do you get a second one?
+241. **Q:** One solution \(y_1\) of \(y'' + py' + qy = 0\) is known: how do you get a second one?
    **A:** Solve \(\left(\dfrac{y_2}{y_1}\right)' = \dfrac{W}{y_1^2}\), with \(W = Ce^{-\int p\,dx}\)
    **Why:** \(\left(\frac{y_2}{y_1}\right)' = \frac{y_1y_2' - y_1'y_2}{y_1^2}\). Review problem: \(y_1 = \frac{\sin x}{x}\), \(p = \frac2x\) gives \(y_2 = \frac{\cos x}{x}\) (up to a constant).
 
 ## L08 Multivariable functions
 
-241. **Q:** Partial derivative (נגזרת חלקית) \(\partial f/\partial x\)?
+242. **Q:** Partial derivative (נגזרת חלקית) \(\partial f/\partial x\)?
    **A:** The derivative with respect to \(x\), holding the other variables constant
    **Why:** Example: \(f = x^2y\) gives \(\partial f/\partial x = 2xy\) and \(\partial f/\partial y = x^2\).
 
-242. **Q:** Mixed partials: is \(f_{xy} = f_{yx}\)?
+243. **Q:** Mixed partials: is \(f_{xy} = f_{yx}\)?
    **A:** Yes, when \(f\) and these derivatives are continuous
    **Why:** The notes call this Euler's theorem; it's also known as Schwarz's or Clairaut's theorem.
 
-243. **Q:** Short notations for \(\dfrac{\partial^2 f}{\partial x\,\partial y}\)?
+244. **Q:** Short notations for \(\dfrac{\partial^2 f}{\partial x\,\partial y}\)?
    **A:** \(\partial_x\partial_y f = f_{xy}\)
 
-244. **Q:** Total differential (הדיפרנציאל) of \(f(x,y)\)?
+245. **Q:** Total differential (הדיפרנציאל) of \(f(x,y)\)?
    **A:** \(df = \dfrac{\partial f}{\partial x}dx + \dfrac{\partial f}{\partial y}dy\)
    **Why:** The change of \(f\) in a small step: the change caused by \(dx\) plus the change caused by \(dy\).
 
-245. **Q:** \(\dfrac{d}{dt}f(x(t), y(t)) = \;?\)
+246. **Q:** \(\dfrac{d}{dt}f(x(t), y(t)) = \;?\)
    **A:** \(\dfrac{\partial f}{\partial x}\dfrac{dx}{dt} + \dfrac{\partial f}{\partial y}\dfrac{dy}{dt}\)
    **Why:** Example: \(f = x^2 + y^2\), \(x = t^2\), \(y = t\) gives \(4t^3 + 2t\).
 
-246. **Q:** \(\dfrac{d}{dt}f(t, x(t)) = \;?\)
+247. **Q:** \(\dfrac{d}{dt}f(t, x(t)) = \;?\)
    **A:** \(\dfrac{\partial f}{\partial t} + \dfrac{\partial f}{\partial x}\dfrac{dx}{dt}\)
    **Why:** \(t\) appears both directly and through \(x\).
 
-247. **Q:** \(f(x,y)\) with \(x(u,v), y(u,v)\): \(\dfrac{\partial f}{\partial u} = \;?\)
+248. **Q:** \(f(x,y)\) with \(x(u,v), y(u,v)\): \(\dfrac{\partial f}{\partial u} = \;?\)
    **A:** \(\dfrac{\partial f}{\partial x}\dfrac{\partial x}{\partial u} + \dfrac{\partial f}{\partial y}\dfrac{\partial y}{\partial u}\)
 
-248. **Q:** Nabla operator (נבלה)?
+249. **Q:** Nabla operator (נבלה)?
    **A:** \(\vec\nabla = (\partial_x, \partial_y, \partial_z)\)
    **Why:** A vector of derivative operators.
 
-249. **Q:** Gradient (גרדיאנט)?
+250. **Q:** Gradient (גרדיאנט)?
    **A:** \(\vec\nabla f = \left(\dfrac{\partial f}{\partial x}, \dfrac{\partial f}{\partial y}, \dfrac{\partial f}{\partial z}\right)\)
 
-250. **Q:** \(df\) using the gradient?
+251. **Q:** \(df\) using the gradient?
    **A:** \(df = \vec\nabla f\cdot d\vec r\)
    **Why:** The total differential written as a dot product, with \(d\vec r = (dx, dy, dz)\).
 
-251. **Q:** Directional derivative (נגזרת כיוונית)?
+252. **Q:** Directional derivative (נגזרת כיוונית)?
    **A:** \(D_{\hat a}f = \vec\nabla f\cdot\hat a\), with \(\hat a\) a unit vector
    **Why:** Take \(d\vec r = \hat a\,ds\) in \(df = \vec\nabla f\cdot d\vec r\).
 
-252. **Q:** Directional derivative with a non-unit direction vector?
+253. **Q:** Directional derivative with a non-unit direction vector?
    **A:** Normalize it first
    **Why:** Otherwise the rate is multiplied by the vector's length.
 
-253. **Q:** Direction of fastest increase of \(f\), and the rate?
+254. **Q:** Direction of fastest increase of \(f\), and the rate?
    **A:** Along \(\vec\nabla f\), at rate \(|\vec\nabla f|\)
    **Why:** \(D_{\hat a}f = |\vec\nabla f|\cos\theta\) is largest at \(\theta = 0\).
 
-254. **Q:** Level curve (קו גובה)?
+255. **Q:** Level curve (קו גובה)?
    **A:** The set of points where \(f(x,y)\) has a constant value
    **Why:** Like a height line on a map: walking along it, \(f\) doesn't change.
 
-255. **Q:** Gradient vs the level curve through a point?
+256. **Q:** Gradient vs the level curve through a point?
    **A:** Perpendicular
    **Why:** Along the level curve \(df = 0 = \vec\nabla f\cdot d\vec r\).
 
-256. **Q:** Level surface (משטח רמה) of \(f(x,y,z)\)?
+257. **Q:** Level surface (משטח רמה) of \(f(x,y,z)\)?
    **A:** \(f(x,y,z) = w_0\), a constant; \(\vec\nabla f\) is normal to it
 
-257. **Q:** Tangent plane to the graph \(z = f(x,y)\) at \((x_0,y_0)\)?
+258. **Q:** Tangent plane to the graph \(z = f(x,y)\) at \((x_0,y_0)\)?
    **A:** \(z - z_0 = f_x(x - x_0) + f_y(y - y_0)\)
    **Why:** The 2-variable linear approximation.
 
-258. **Q:** Tangent plane to a level surface at \(\vec r_0\)?
+259. **Q:** Tangent plane to a level surface at \(\vec r_0\)?
    **A:** \(\vec\nabla f(\vec r_0)\cdot(\vec r - \vec r_0) = 0\)
    **Why:** The plane perpendicular to the gradient.
 
-259. **Q:** Implicit surface \(f(x,y,z) = w_0\): \(\dfrac{\partial z}{\partial x} = \;?\)
+260. **Q:** Implicit surface \(f(x,y,z) = w_0\): \(\dfrac{\partial z}{\partial x} = \;?\)
    **A:** \(-\dfrac{\partial f/\partial x}{\partial f/\partial z}\)
    **Why:** On the surface \(df = 0\). With \(y\) held fixed: \(f_x\,dx + f_z\,dz = 0\).
 
-260. **Q:** 2-variable Taylor series to second order?
+261. **Q:** 2-variable Taylor series to second order?
    **A:** \(f + f_x\Delta x + f_y\Delta y\) / \(+\,\tfrac12(f_{xx}\Delta x^2 + 2f_{xy}\Delta x\Delta y\) / \(+\,f_{yy}\Delta y^2)\)
    **Why:** All derivatives at \((x_0, y_0)\). Note the factor 2 on the mixed term.
 
-261. **Q:** 2-variable Taylor series, compact form?
+262. **Q:** 2-variable Taylor series, compact form?
    **A:** \(f(\vec r_0 + \Delta\vec r) =\) / \(\displaystyle\sum_n \frac{1}{n!}(\Delta\vec r\cdot\vec\nabla)^n f(\vec r_0)\)
 
-262. **Q:** Taylor series of a function of a combination like \(xy\): shortcut?
+263. **Q:** Taylor series of a function of a combination like \(xy\): shortcut?
    **A:** Substitute \(t = xy\) into the known one-variable series
    **Why:** Example: \(e^{xy} = 1 + xy + \frac{(xy)^2}{2} + \dots\), no partial derivatives needed.
 
-263. **Q:** Critical (suspicious) point of \(f(x,y)\)?
+264. **Q:** Critical (suspicious) point of \(f(x,y)\)?
    **A:** \(\vec\nabla f = 0\): \(f_x = f_y = 0\)
    **Why:** Then the derivative in every direction is 0.
 
-264. **Q:** Second-derivative test: the quantity \(D\)?
+265. **Q:** Second-derivative test: the quantity \(D\)?
    **A:** \(D = f_{xx}f_{yy} - f_{xy}^2\)
    **Why:** The determinant of the matrix of second derivatives.
 
-265. **Q:** \(D \gt 0\) at a critical point?
+266. **Q:** \(D \gt 0\) at a critical point?
    **A:** Minimum if \(f_{xx} \gt 0\), maximum if \(f_{xx} \lt 0\)
    **Why:** \(f_{xx}\) and \(f_{yy}\) then have the same sign, so either one works.
 
-266. **Q:** \(D \lt 0\) at a critical point?
+267. **Q:** \(D \lt 0\) at a critical point?
    **A:** Saddle point (נקודת אוכף): min in one direction, max in another
    **Why:** Example: \(x^2 - y^2\) rises along \(x\) and falls along \(y\).
 
-267. **Q:** \(D = 0\) at a critical point?
+268. **Q:** \(D = 0\) at a critical point?
    **A:** The test can't decide; you need higher-order terms
    **Why:** Example: \(x^4 + y^4\) (minimum) and \(x^4 - y^4\) (saddle) both have \(D = 0\) at the origin.
 
-268. **Q:** \(f = \tfrac12(x^2 - y^2)\) at the origin?
+269. **Q:** \(f = \tfrac12(x^2 - y^2)\) at the origin?
    **A:** Saddle point
    **Why:** \(f_{xx} = 1\), \(f_{yy} = -1\), so \(D = -1\).
 
-269. **Q:** After finding all critical points, what else must you check?
+270. **Q:** After finding all critical points, what else must you check?
    **A:** The boundary of the domain
    **Why:** The largest or smallest value may be on the edge.
 
-270. **Q:** What does the subscript in \(\left(\dfrac{\partial z}{\partial x}\right)_y\) mean?
+271. **Q:** What does the subscript in \(\left(\dfrac{\partial z}{\partial x}\right)_y\) mean?
    **A:** The variable held constant while \(x\) changes (here \(y\))
    **Why:** It matters when \(z\) can be written with different sets of variables. \(\left(\frac{\partial z}{\partial x}\right)_y\) and \(\left(\frac{\partial z}{\partial x}\right)_t\) are usually different.
 
-271. **Q:** \(z(x, y)\) with \(y = y(x, t)\): \(\left(\dfrac{\partial z}{\partial x}\right)_t = \;?\)
+272. **Q:** \(z(x, y)\) with \(y = y(x, t)\): \(\left(\dfrac{\partial z}{\partial x}\right)_t = \;?\)
    **A:** \(\left(\dfrac{\partial z}{\partial x}\right)_y + \left(\dfrac{\partial z}{\partial y}\right)_x\left(\dfrac{\partial y}{\partial x}\right)_t\)
    **Why:** With \(t\) fixed, changing \(x\) also changes \(y\). The second term is the change that comes through \(y\).
 
-272. **Q:** \(z_i(x_1, x_2)\) and \(x_i(y_1, y_2)\): matrix of the derivatives \(\dfrac{\partial z_i}{\partial y_j}\)?
+273. **Q:** \(z_i(x_1, x_2)\) and \(x_i(y_1, y_2)\): matrix of the derivatives \(\dfrac{\partial z_i}{\partial y_j}\)?
    **A:** The product: \(M(z; y) = M(z; x)\,M(x; y)\)
    **Why:** \(M(z; x)\) has the entries \(\frac{\partial z_i}{\partial x_j}\). This is the chain rule \(\frac{\partial z_i}{\partial y_j} = \sum_k\frac{\partial z_i}{\partial x_k}\frac{\partial x_k}{\partial y_j}\) written as matrices.
 
-273. **Q:** \(x = f(u, v)\), \(y = g(u, v)\): how do you get \(\dfrac{\partial u}{\partial x}, \dfrac{\partial u}{\partial y}, \dfrac{\partial v}{\partial x}, \dfrac{\partial v}{\partial y}\)?
+274. **Q:** \(x = f(u, v)\), \(y = g(u, v)\): how do you get \(\dfrac{\partial u}{\partial x}, \dfrac{\partial u}{\partial y}, \dfrac{\partial v}{\partial x}, \dfrac{\partial v}{\partial y}\)?
    **A:** Invert the matrix: \(M(u, v; x, y) = M(x, y; u, v)^{-1}\)
    **Why:** Going there and back is the identity, so the two derivative matrices multiply to the unit matrix. Same as writing \(dx, dy\) in terms of \(du, dv\) and solving.
 
-274. **Q:** \(z(x_1, x_2)\), with a constraint that keeps \(y(x_1, x_2)\) constant: \(\left(\dfrac{\partial z}{\partial x_1}\right)_y = \;?\)
+275. **Q:** \(z(x_1, x_2)\), with a constraint that keeps \(y(x_1, x_2)\) constant: \(\left(\dfrac{\partial z}{\partial x_1}\right)_y = \;?\)
    **A:** \(\dfrac{\partial z}{\partial x_1} - \dfrac{\partial z}{\partial x_2}\,\dfrac{\partial y/\partial x_1}{\partial y/\partial x_2}\)
    **Why:** Keeping \(y\) fixed forces \(dx_2 = -\frac{\partial y/\partial x_1}{\partial y/\partial x_2}\,dx_1\). Put that into \(dz\).
 
-275. **Q:** \(z = f(x + ay)\): how are \(\dfrac{\partial z}{\partial y}\) and \(\dfrac{\partial z}{\partial x}\) related?
+276. **Q:** \(z = f(x + ay)\): how are \(\dfrac{\partial z}{\partial y}\) and \(\dfrac{\partial z}{\partial x}\) related?
    **A:** \(\dfrac{\partial z}{\partial y} = a\,\dfrac{\partial z}{\partial x}\)
    **Why:** With \(s = x + ay\): \(\frac{\partial z}{\partial x} = f'(s)\cdot 1\) and \(\frac{\partial z}{\partial y} = f'(s)\cdot a\).
 
 ## L09 Multiple integrals
 
-276. **Q:** \(\iint_S dS\) (integrand 1)?
+277. **Q:** \(\iint_S dS\) (integrand 1)?
    **A:** The area of the region \(S\)
    **Why:** Each small piece contributes its own area.
 
-277. **Q:** \(\iint_S f\,dS\) when \(f\) is a mass per unit area?
+278. **Q:** \(\iint_S f\,dS\) when \(f\) is a mass per unit area?
    **A:** The total mass
    **Why:** Geometrically: the volume under the graph of \(f\).
 
-278. **Q:** Iterated integral: may the inner limits depend on the outer variable?
+279. **Q:** Iterated integral: may the inner limits depend on the outer variable?
    **A:** Yes, e.g. \(\int dx\int_{y_1(x)}^{y_2(x)}dy\,f\)
    **Why:** The outermost limits must be constants; only inner limits may depend on outer variables.
 
-279. **Q:** Rectangle and \(f(x)g(y)\): the double integral?
+280. **Q:** Rectangle and \(f(x)g(y)\): the double integral?
    **A:** \(\left(\int f\,dx\right)\left(\int g\,dy\right)\)
    **Why:** Only when the limits of each variable don't depend on the other.
 
-280. **Q:** Changing the order of integration over a non-rectangular region?
+281. **Q:** Changing the order of integration over a non-rectangular region?
    **A:** Re-describe the limits for the new order
    **Why:** The region stays the same; its description changes.
 
-281. **Q:** Polar coordinates: area element?
+282. **Q:** Polar coordinates: area element?
    **A:** \(dS = r\,dr\,d\varphi\)
    **Why:** A small piece has sides \(dr\) and \(r\,d\varphi\).
 
-282. **Q:** Circle area with \(\int_0^{2\pi}\!d\varphi\int_0^R dr\) (no \(r\))?
+283. **Q:** Circle area with \(\int_0^{2\pi}\!d\varphi\int_0^R dr\) (no \(r\))?
    **A:** Gives \(2\pi R\), wrong: the area element needs the factor \(r\)
    **Why:** The right one: \(\int_0^{2\pi}d\varphi\int_0^R r\,dr = \pi R^2\).
 
-283. **Q:** Jacobian (יעקוביאן) for \(x, y \to u, v\)?
+284. **Q:** Jacobian (יעקוביאן) for \(x, y \to u, v\)?
    **A:** \(dx\,dy = \left|\det\dfrac{\partial(x,y)}{\partial(u,v)}\right|du\,dv\)
    **Why:** The absolute value keeps the area positive.
 
-284. **Q:** Why does the Jacobian determinant appear?
+285. **Q:** Why does the Jacobian determinant appear?
    **A:** A small \(du\,dv\) becomes a parallelogram whose area is a cross product
    **Why:** Its sides are \(\frac{\partial\vec r}{\partial u}du\) and \(\frac{\partial\vec r}{\partial v}dv\).
 
-285. **Q:** Jacobian for polar coordinates?
+286. **Q:** Jacobian for polar coordinates?
    **A:** \(r\)
    **Why:** \(\det\begin{pmatrix}\cos\varphi & -r\sin\varphi\\ \sin\varphi & r\cos\varphi\end{pmatrix} = r\).
 
-286. **Q:** 3D Jacobian?
+287. **Q:** 3D Jacobian?
    **A:** \(dV = \left|\det\dfrac{\partial(x,y,z)}{\partial(u,v,w)}\right|du\,dv\,dw\)
    **Why:** From the triple product (volume of a parallelepiped).
 
-287. **Q:** Spherical coordinates: \(x, y, z\)?
+288. **Q:** Spherical coordinates: \(x, y, z\)?
    **A:** \(x = r\sin\theta\cos\varphi\) / \(y = r\sin\theta\sin\varphi\) / \(z = r\cos\theta\)
    **Why:** \(\theta\) is measured from the \(z\)-axis.
 
-288. **Q:** Spherical coordinates: ranges?
+289. **Q:** Spherical coordinates: ranges?
    **A:** \(r \ge 0,\ 0 \le \theta \le \pi,\ 0 \le \varphi \lt 2\pi\)
    **Why:** \(\theta\) only goes to \(\pi\), not \(2\pi\).
 
-289. **Q:** Spherical volume element?
+290. **Q:** Spherical volume element?
    **A:** \(dV = r^2\sin\theta\,dr\,d\theta\,d\varphi\)
    **Why:** A small box with sides \(dr\), \(r\,d\theta\) and \(r\sin\theta\,d\varphi\).
 
-290. **Q:** Volume of a ball of radius \(R\)?
+291. **Q:** Volume of a ball of radius \(R\)?
    **A:** \(\frac43\pi R^3\)
    **Why:** \(\int_0^R r^2dr\int_0^\pi\sin\theta\,d\theta\int_0^{2\pi}d\varphi = \frac{R^3}{3}\cdot2\cdot2\pi\).
 
-291. **Q:** Cylindrical volume element?
+292. **Q:** Cylindrical volume element?
    **A:** \(dV = r\,dr\,d\varphi\,dz\)
    **Why:** The polar area element \(r\,dr\,d\varphi\) times the height \(dz\).
 
-292. **Q:** Solid angle element (זווית מרחבית) \(d\Omega\)?
+293. **Q:** Solid angle element (זווית מרחבית) \(d\Omega\)?
    **A:** \(d\Omega = \sin\theta\,d\theta\,d\varphi\)
    **Why:** On a sphere of radius \(r\): \(dS = r^2d\Omega\).
 
-293. **Q:** Total solid angle around a point?
+294. **Q:** Total solid angle around a point?
    **A:** \(4\pi\)
    **Why:** \(\int_0^\pi\sin\theta\,d\theta\int_0^{2\pi}d\varphi = 2\cdot2\pi\). So a sphere's area is \(4\pi R^2\).
 
-294. **Q:** Area of a piece of a sphere of radius \(R\) seen at solid angle \(\Omega\)?
+295. **Q:** Area of a piece of a sphere of radius \(R\) seen at solid angle \(\Omega\)?
    **A:** \(S = R^2\Omega\)
    **Why:** Like arc length \(\ell = R\theta\) in 2D.
 
-295. **Q:** Gaussian integral \(\displaystyle\int_{-\infty}^{\infty}e^{-x^2}dx\)?
+296. **Q:** Gaussian integral \(\displaystyle\int_{-\infty}^{\infty}e^{-x^2}dx\)?
    **A:** \(\sqrt\pi\)
    **Why:** Square it, write as a double integral, switch to polar coordinates.
 
-296. **Q:** Center of mass of a continuous body?
+297. **Q:** Center of mass of a continuous body?
    **A:** \(\vec R_{cm} = \dfrac{1}{M}\displaystyle\int\vec r\,dm\), with \(dm = \rho\,dV\)
    **Why:** It is the sum \(\frac1M\sum m_i\vec r_i\) with the pieces made infinitely small.
 
 ## L10 Vector fields
 
-297. **Q:** Scalar field vs vector field (שדה סקלרי / שדה וקטורי)?
+298. **Q:** Scalar field vs vector field (שדה סקלרי / שדה וקטורי)?
    **A:** A function of position returning a number / a vector
    **Why:** Examples: temperature is a scalar field; wind velocity is a vector field.
 
-298. **Q:** Gradient: what kind of field does it give?
+299. **Q:** Gradient: what kind of field does it give?
    **A:** A vector field (from a scalar field)
    **Why:** Not every vector field is a gradient.
 
-299. **Q:** Divergence (דיברגנץ)?
+300. **Q:** Divergence (דיברגנץ)?
    **A:** \(\vec\nabla\cdot\vec F = \partial_xF_x + \partial_yF_y + \partial_zF_z\) / \(= \partial_iF_i\)
    **Why:** Vector field in, scalar field out.
 
-300. **Q:** Curl (רוטור) in components?
+301. **Q:** Curl (רוטור) in components?
    **A:** \(x\): \(\partial_yF_z - \partial_zF_y\) / \(y\): \(\partial_zF_x - \partial_xF_z\) / \(z\): \(\partial_xF_y - \partial_yF_x\)
    **Why:** The same cyclic pattern as the cross product, with \(\partial\) in place of the first vector.
 
-301. **Q:** Curl in index notation?
+302. **Q:** Curl in index notation?
    **A:** \(\vec\nabla\times\vec F = \epsilon_{ijk}\,\partial_jF_k\,\hat e_i\)
    **Why:** The cross-product formula \(\epsilon_{ijk}A_jB_k\) with \(A_j\) replaced by \(\partial_j\).
 
-302. **Q:** Divergence: intuitive meaning?
+303. **Q:** Divergence: intuitive meaning?
    **A:** Net outflow per unit volume: a source (\(\gt 0\)) or a sink (\(\lt 0\))
 
-303. **Q:** Curl: intuitive meaning?
+304. **Q:** Curl: intuitive meaning?
    **A:** Swirl: a small paddle wheel would spin, with its axis along the curl (right-hand rule)
 
-304. **Q:** Source-free (חסר-מקורות) field?
+305. **Q:** Source-free (חסר-מקורות) field?
    **A:** \(\vec\nabla\cdot\vec F = 0\) everywhere
 
-305. **Q:** Irrotational (לא-סיבובי) field?
+306. **Q:** Irrotational (לא-סיבובי) field?
    **A:** \(\vec\nabla\times\vec F = \vec 0\) everywhere
 
-306. **Q:** A field pointing straight away from the origin, like \(\vec r\): divergence or curl?
+307. **Q:** A field pointing straight away from the origin, like \(\vec r\): divergence or curl?
    **A:** Divergence, no curl
    **Why:** It spreads out from a source but doesn't swirl: \(\vec\nabla\cdot\vec r = 3\), \(\vec\nabla\times\vec r = \vec 0\).
 
-307. **Q:** A field circling the \(z\)-axis, like \((-y, x, 0)\): divergence or curl?
+308. **Q:** A field circling the \(z\)-axis, like \((-y, x, 0)\): divergence or curl?
    **A:** Curl, no divergence
    **Why:** It swirls but nothing spreads out: curl \(= 2\hat z\), divergence 0.
 
-308. **Q:** Conservative field (שדה משמר), the notes' sign convention?
+309. **Q:** Conservative field (שדה משמר), the notes' sign convention?
    **A:** \(\vec F = -\vec\nabla\phi\)
    **Why:** \(\phi\) is the scalar potential (פוטנציאל סקלרי). Note the minus.
 
-309. **Q:** Is every conservative field irrotational?
+310. **Q:** Is every conservative field irrotational?
    **A:** Yes: \(\vec\nabla\times\vec\nabla\phi = 0\)
    **Why:** \(\partial_j\partial_k\phi\) is symmetric in \(j,k\) and \(\epsilon_{ijk}\) is antisymmetric, so the sum is 0.
 
-310. **Q:** Vector potential (פוטנציאל וקטורי)?
+311. **Q:** Vector potential (פוטנציאל וקטורי)?
    **A:** A field \(\vec A\) with \(\vec F = \vec\nabla\times\vec A\)
 
-311. **Q:** If \(\vec F = \vec\nabla\times\vec A\), then?
+312. **Q:** If \(\vec F = \vec\nabla\times\vec A\), then?
    **A:** \(\vec F\) is source-free: \(\vec\nabla\cdot(\vec\nabla\times\vec A) = 0\)
    **Why:** Same symmetric × antisymmetric argument.
 
-312. **Q:** Line integral (אינטגרל מסלולי) of \(\vec F\) along \(C\)?
+313. **Q:** Line integral (אינטגרל מסלולי) of \(\vec F\) along \(C\)?
    **A:** \(\displaystyle\int_C\vec F\cdot d\vec r\)
    **Why:** For a force: the work done along the path.
 
-313. **Q:** Computing a line integral with a parameter \(t\)?
+314. **Q:** Computing a line integral with a parameter \(t\)?
    **A:** \(\displaystyle\int_{t_i}^{t_f}\vec F(\vec r(t))\cdot\frac{d\vec r}{dt}\,dt\)
    **Why:** Substitute \(d\vec r = \frac{d\vec r}{dt}\,dt\): it becomes an ordinary integral over \(t\).
 
-314. **Q:** Does the line integral depend on the parametrization?
+315. **Q:** Does the line integral depend on the parametrization?
    **A:** No (as long as the direction along the curve is the same)
    **Why:** \(\frac{d\vec r}{dT}dT = \frac{d\vec r}{dt}dt\).
 
-315. **Q:** Line integral of a conservative field \(\vec F = -\vec\nabla\phi\) from \(\vec r_i\) to \(\vec r_f\)?
+316. **Q:** Line integral of a conservative field \(\vec F = -\vec\nabla\phi\) from \(\vec r_i\) to \(\vec r_f\)?
    **A:** \(-\left(\phi(\vec r_f) - \phi(\vec r_i)\right)\)
    **Why:** Depends only on the end points, not the path.
 
-316. **Q:** Closed-loop integral of a conservative field?
+317. **Q:** Closed-loop integral of a conservative field?
    **A:** 0
    **Why:** The start and end points are the same, so \(\phi(\vec r_f) - \phi(\vec r_i) = 0\).
 
-317. **Q:** Finding \(\phi\) from \(\vec\nabla\phi\), step 1?
+318. **Q:** Finding \(\phi\) from \(\vec\nabla\phi\), step 1?
    **A:** Integrate \(\partial_x\phi\) over \(x\); the "constant" is a function \(C(y,z)\)
 
-318. **Q:** Finding \(\phi\) from \(\vec\nabla\phi\), step 2?
+319. **Q:** Finding \(\phi\) from \(\vec\nabla\phi\), step 2?
    **A:** Differentiate with respect to \(y\), match \(\partial_y\phi\), and solve for \(C(y,z)\) up to \(C(z)\)
 
-319. **Q:** Finding \(\phi\) from \(\vec\nabla\phi\), step 3?
+320. **Q:** Finding \(\phi\) from \(\vec\nabla\phi\), step 3?
    **A:** Match \(\partial_z\phi\) to find \(C(z)\), then check by taking the gradient
 
-320. **Q:** Area element on a surface \(z = f(x,y)\)?
+321. **Q:** Area element on a surface \(z = f(x,y)\)?
    **A:** \(dS = \sqrt{1 + f_x^2 + f_y^2}\;dx\,dy\)
    **Why:** \(dx\,dy\) is the projection: \(dS\cos\alpha\), with \(\cos\alpha = \hat n\cdot\hat z\).
 
-321. **Q:** Unit normal to the surface \(z = f(x,y)\) (pointing up)?
+322. **Q:** Unit normal to the surface \(z = f(x,y)\) (pointing up)?
    **A:** \(\hat n = \dfrac{(-f_x,\ -f_y,\ 1)}{\sqrt{1 + f_x^2 + f_y^2}}\)
    **Why:** It is the gradient of \(z - f(x,y)\), which is perpendicular to the level surface \(z - f = 0\), divided by its length.
 
-322. **Q:** Flux (שטף) of \(\vec F\) through \(S\)?
+323. **Q:** Flux (שטף) of \(\vec F\) through \(S\)?
    **A:** \(\displaystyle\iint_S\vec F\cdot\hat n\,dS\)
    **Why:** You must choose which way \(\hat n\) points (for a closed surface: usually outward).
 
-323. **Q:** Flux through a sphere of radius \(R\) when \(\vec F\cdot\hat n\) is the same everywhere on it?
+324. **Q:** Flux through a sphere of radius \(R\) when \(\vec F\cdot\hat n\) is the same everywhere on it?
    **A:** \((\vec F\cdot\hat n)\times4\pi R^2\)
    **Why:** A constant integrand: multiply by the area.
 
-324. **Q:** Circulation (סירקולציה) of \(\vec F\) around a closed curve \(C\)?
+325. **Q:** Circulation (סירקולציה) of \(\vec F\) around a closed curve \(C\)?
    **A:** \(\Gamma_C = \displaystyle\oint_C\vec F\cdot d\vec r\)
 
-325. **Q:** Curl as a limit?
+326. **Q:** Curl as a limit?
    **A:** \((\vec\nabla\times\vec F)\cdot\hat n = \displaystyle\lim_{A\to0}\frac{\Gamma_C}{A}\)
    **Why:** Circulation per unit area of a tiny loop perpendicular to \(\hat n\).
 
-326. **Q:** Stokes' theorem (משפט סטוקס)?
+327. **Q:** Stokes' theorem (משפט סטוקס)?
    **A:** \(\displaystyle\oint_C\vec F\cdot d\vec r = \iint_S(\vec\nabla\times\vec F)\cdot\hat n\,dS\)
    **Why:** \(S\) is any surface whose boundary is \(C\).
 
-327. **Q:** Stokes: how are the direction of \(C\) and \(\hat n\) related?
+328. **Q:** Stokes: how are the direction of \(C\) and \(\hat n\) related?
    **A:** By the right-hand rule
    **Why:** Fingers along \(C\), thumb along \(\hat n\).
 
-328. **Q:** Stokes: does it matter which surface you pick?
+329. **Q:** Stokes: does it matter which surface you pick?
    **A:** No, any surface bounded by \(C\) gives the same flux of the curl
    **Why:** Example in the notes: a disk and a dome both give \(-2\pi a^2\) for \(\vec F = (y, -x, z)\).
 
-329. **Q:** Green's theorem (משפט גרין)?
+330. **Q:** Green's theorem (משפט גרין)?
    **A:** \(\displaystyle\oint_C\vec F\cdot d\vec r = \iint_S\left(\partial_xF_y - \partial_yF_x\right)dS\), \(C\) counterclockwise
    **Why:** Stokes' theorem in the plane.
 
-330. **Q:** For a smooth field, \(\vec F = -\vec\nabla\phi\) is equivalent to which condition on the curl?
+331. **Q:** For a smooth field, \(\vec F = -\vec\nabla\phi\) is equivalent to which condition on the curl?
    **A:** \(\vec\nabla\times\vec F = \vec 0\)
    **Why:** Curl-free implies conservative via Stokes' theorem.
 
-331. **Q:** For a smooth field, \(\vec F = -\vec\nabla\phi\) is equivalent to which condition on closed loops?
+332. **Q:** For a smooth field, \(\vec F = -\vec\nabla\phi\) is equivalent to which condition on closed loops?
    **A:** \(\oint_C\vec F\cdot d\vec r = 0\) for every closed loop \(C\)
 
-332. **Q:** For a smooth field, \(\vec F = -\vec\nabla\phi\) is equivalent to which condition on paths?
+333. **Q:** For a smooth field, \(\vec F = -\vec\nabla\phi\) is equivalent to which condition on paths?
    **A:** \(\int\vec F\cdot d\vec r\) depends only on the end points, not the path
    **Why:** Two paths with the same ends form a closed loop, whose integral is 0.
 
-333. **Q:** When can "curl = 0" fail to make the field conservative?
+334. **Q:** When can "curl = 0" fail to make the field conservative?
    **A:** When \(\vec F\) isn't smooth somewhere inside the region a loop surrounds
    **Why:** Stokes needs continuous derivatives on the whole surface.
 
-334. **Q:** \(\vec F = \dfrac{(-y, x, 0)}{x^2+y^2}\): curl, and \(\oint\) around the \(z\)-axis?
+335. **Q:** \(\vec F = \dfrac{(-y, x, 0)}{x^2+y^2}\): curl, and \(\oint\) around the \(z\)-axis?
    **A:** Curl 0 (off the axis), but \(\oint = 2\pi\)
    **Why:** The field blows up on the \(z\)-axis, so Stokes doesn't apply there.
 
-335. **Q:** Gauss's (divergence) theorem (משפט גאוס)?
+336. **Q:** Gauss's (divergence) theorem (משפט גאוס)?
    **A:** \(\displaystyle\oint_S\vec F\cdot\hat n\,dS = \iiint_V\vec\nabla\cdot\vec F\,dV\)
    **Why:** \(S\) is the closed surface of \(V\); \(\hat n\) points outward.
 
-336. **Q:** Gauss's theorem: intuitive meaning?
+337. **Q:** Gauss's theorem: intuitive meaning?
    **A:** Sources inside a volume produce the flux that leaves it
 
-337. **Q:** Gravity field and mass density: the divergence equation?
+338. **Q:** Gravity field and mass density: the divergence equation?
    **A:** \(\vec\nabla\cdot\vec g = -4\pi G\rho\)
    **Why:** The minus: gravity points toward the mass, not away.
 
-338. **Q:** Gauss's theorem for a point mass \(M\): \(\vec g = \;?\)
+339. **Q:** Gauss's theorem for a point mass \(M\): \(\vec g = \;?\)
    **A:** \(\vec g = -\dfrac{GM}{r^2}\hat r\)
    **Why:** Sphere of radius \(r\): \(4\pi r^2g(r) = -4\pi GM\).
 
-339. **Q:** Maxwell: which equation says there are no magnetic charges?
+340. **Q:** Maxwell: which equation says there are no magnetic charges?
    **A:** \(\vec\nabla\cdot\vec B = 0\)
    **Why:** No sources of \(\vec B\).
 
-340. **Q:** What does \(\displaystyle\int_C f\,dx + g\,dy + h\,dz\) mean?
+341. **Q:** What does \(\displaystyle\int_C f\,dx + g\,dy + h\,dz\) mean?
    **A:** The line integral \(\displaystyle\int_C\vec A\cdot d\vec r\) with \(\vec A = (f, g, h)\)
    **Why:** \(d\vec r = (dx, dy, dz)\), so \(\vec A\cdot d\vec r = f\,dx + g\,dy + h\,dz\).
 
-341. **Q:** What does \(\displaystyle\iint_S f\,dy\,dz + g\,dz\,dx + h\,dx\,dy\) mean?
+342. **Q:** What does \(\displaystyle\iint_S f\,dy\,dz + g\,dz\,dx + h\,dx\,dy\) mean?
    **A:** The flux \(\displaystyle\iint_S\vec A\cdot\hat n\,dS\) with \(\vec A = (f, g, h)\)
    **Why:** \(\hat n\,dS = (dy\,dz,\ dz\,dx,\ dx\,dy)\): each pair is the area of the surface piece projected on a coordinate plane.
 
-342. **Q:** Surface given by parameters, \(\vec r(u, v)\): \(\hat n\,dS = \;?\)
+343. **Q:** Surface given by parameters, \(\vec r(u, v)\): \(\hat n\,dS = \;?\)
    **A:** \(\dfrac{\partial\vec r}{\partial u}\times\dfrac{\partial\vec r}{\partial v}\,du\,dv\)
    **Why:** The two partial derivatives are the sides of a tiny parallelogram on the surface. Their cross product is its area times its normal (swap \(u, v\) to flip the normal).
 
-343. **Q:** Surface \(F(x, y, z) = 0\) (where \(\partial F/\partial z \neq 0\)): \(\hat n\,dS = \;?\)
+344. **Q:** Surface \(F(x, y, z) = 0\) (where \(\partial F/\partial z \neq 0\)): \(\hat n\,dS = \;?\)
    **A:** \(\dfrac{\vec\nabla F}{\partial F/\partial z}\,dx\,dy\)
    **Why:** \(\vec\nabla F\) is perpendicular to the surface, and dividing by \(\partial F/\partial z\) makes the \(z\)-part 1, so this normal points up. For \(F = z - f(x, y)\) it gives \((-f_x, -f_y, 1)\,dx\,dy\).
 
 ## L11 Rotations and tensors
 
-344. **Q:** Matrix element \(M_{ij}\)?
+345. **Q:** Matrix element \(M_{ij}\)?
    **A:** Row \(i\), column \(j\)
 
-345. **Q:** Transpose (שיחלוף)?
+346. **Q:** Transpose (שיחלוף)?
    **A:** \((M^T)_{ij} = M_{ji}\)
    **Why:** Rows become columns.
 
-346. **Q:** Matrix product in index notation?
+347. **Q:** Matrix product in index notation?
    **A:** \(C_{ik} = A_{ij}B_{jk}\)
    **Why:** An \(m\times n\) times an \(n\times\ell\) gives \(m\times\ell\).
 
-347. **Q:** Is \(AB = BA\) for matrices?
+348. **Q:** Is \(AB = BA\) for matrices?
    **A:** Not in general
    **Why:** Example: rotating about \(x\) and then about \(y\) is not the same as \(y\) and then \(x\).
 
-348. **Q:** \((AB)^T = \;?\)
+349. **Q:** \((AB)^T = \;?\)
    **A:** \(B^TA^T\)
    **Why:** The order reverses.
 
-349. **Q:** Identity matrix in index notation?
+350. **Q:** Identity matrix in index notation?
    **A:** \(\delta_{ij}\)
    **Why:** \(\delta_{ij}v_j = v_i\): it leaves every vector unchanged.
 
-350. **Q:** When does \(M^{-1}\) exist?
+351. **Q:** When does \(M^{-1}\) exist?
    **A:** If and only if \(\det M \ne 0\)
    **Why:** The formula for the inverse divides by \(\det M\).
 
-351. **Q:** \(2\times2\) determinant?
+352. **Q:** \(2\times2\) determinant?
    **A:** \(M_{11}M_{22} - M_{12}M_{21}\)
    **Why:** The product of the main diagonal minus the product of the other diagonal.
 
-352. **Q:** Inverse of a \(2\times2\) matrix?
+353. **Q:** Inverse of a \(2\times2\) matrix?
    **A:** \(\dfrac{1}{\det M}\begin{pmatrix}M_{22} & -M_{12}\\ -M_{21} & M_{11}\end{pmatrix}\)
    **Why:** Swap the diagonal, negate the off-diagonal, divide by det.
 
-353. **Q:** General inverse (cofactors)?
+354. **Q:** General inverse (cofactors)?
    **A:** \((M^{-1})_{ij} = \dfrac{(-1)^{i+j}\det\tilde M_{ji}}{\det M}\)
    **Why:** \(\tilde M_{ji}\): delete row \(j\) and column \(i\). Note the swapped indices.
 
-354. **Q:** Orthogonal matrix (אורתוגונלית)?
+355. **Q:** Orthogonal matrix (אורתוגונלית)?
    **A:** \(M^T = M^{-1}\)
    **Why:** Equivalently \(M^TM = I\): its columns are orthonormal vectors.
 
-355. **Q:** Dot product written with matrices?
+356. **Q:** Dot product written with matrices?
    **A:** \(\vec u\cdot\vec v = \vec u^{\,T}\vec v\)
    **Why:** A row vector times a column vector.
 
-356. **Q:** Matrix times vector in index notation?
+357. **Q:** Matrix times vector in index notation?
    **A:** \(w_i = M_{ij}v_j\)
    **Why:** The repeated \(j\) is summed; the free index \(i\) labels the component of the result.
 
-357. **Q:** Active vs passive rotation?
+358. **Q:** Active vs passive rotation?
    **A:** Active: rotate the contents of space. Passive: rotate the axes.
    **Why:** A passive rotation by \(\theta\) changes the components like an active rotation by \(-\theta\).
 
-358. **Q:** 2D rotation matrix \(R(\theta)\) (active, counterclockwise)?
+359. **Q:** 2D rotation matrix \(R(\theta)\) (active, counterclockwise)?
    **A:** \(\begin{pmatrix}\cos\theta & -\sin\theta\\ \sin\theta & \cos\theta\end{pmatrix}\)
    **Why:** From \(v_x' = v\cos(\alpha + \theta)\), \(v_y' = v\sin(\alpha + \theta)\).
 
-359. **Q:** Clockwise rotation by \(\theta\) in terms of \(R(\theta)\)?
+360. **Q:** Clockwise rotation by \(\theta\) in terms of \(R(\theta)\)?
    **A:** \(R(-\theta) = R^T(\theta)\)
    **Why:** \(\cos\) is even and \(\sin\) is odd, so \(\theta \to -\theta\) just swaps the two off-diagonal entries.
 
-360. **Q:** Rotation matrices: \(R^T = \;?\)
+361. **Q:** Rotation matrices: \(R^T = \;?\)
    **A:** \(R^{-1}\) (they're orthogonal)
    **Why:** Undoing a rotation by \(\theta\) is a rotation by \(-\theta\), and that is \(R^T\).
 
-361. **Q:** Why don't rotations change dot products and lengths?
+362. **Q:** Why don't rotations change dot products and lengths?
    **A:** \(\vec u'\cdot\vec v' = \vec u^{\,T}R^TR\,\vec v = \vec u\cdot\vec v\)
    **Why:** Because \(R^TR = I\).
 
-362. **Q:** Do 2D rotations commute?
+363. **Q:** Do 2D rotations commute?
    **A:** Yes: \(R(\theta_1)R(\theta_2) = R(\theta_1 + \theta_2)\)
    **Why:** Angles about the same axis simply add, in either order.
 
-363. **Q:** Passive rotation of the axes by \(\theta\): new components of a fixed vector?
+364. **Q:** Passive rotation of the axes by \(\theta\): new components of a fixed vector?
    **A:** \(\vec v' = R^T(\theta)\,\vec v\)
    **Why:** Same as actively rotating the vector by \(-\theta\).
 
-364. **Q:** 3D rotation about \(\hat z\), \(R_z(\theta)\)?
+365. **Q:** 3D rotation about \(\hat z\), \(R_z(\theta)\)?
    **A:** \(\begin{pmatrix}\cos\theta & -\sin\theta & 0\\ \sin\theta & \cos\theta & 0\\ 0 & 0 & 1\end{pmatrix}\)
    **Why:** Positive \(\theta\): right-hand rule about the axis.
 
-365. **Q:** 3D rotation about \(\hat x\), \(R_x(\theta)\)?
+366. **Q:** 3D rotation about \(\hat x\), \(R_x(\theta)\)?
    **A:** \(\begin{pmatrix}1 & 0 & 0\\ 0 & \cos\theta & -\sin\theta\\ 0 & \sin\theta & \cos\theta\end{pmatrix}\)
    **Why:** Cyclic: \(x\to y\to z\) becomes \(y\to z\to x\).
 
-366. **Q:** 3D rotation about \(\hat y\), \(R_y(\theta)\)?
+367. **Q:** 3D rotation about \(\hat y\), \(R_y(\theta)\)?
    **A:** \(\begin{pmatrix}\cos\theta & 0 & \sin\theta\\ 0 & 1 & 0\\ -\sin\theta & 0 & \cos\theta\end{pmatrix}\)
    **Why:** The minus is in the bottom-left: it rotates \(\hat z\) toward \(\hat x\).
 
-367. **Q:** Do 3D rotations about different axes commute?
+368. **Q:** Do 3D rotations about different axes commute?
    **A:** Not in general; they do to first order for small angles
    **Why:** Try it with a book: \(90^\circ\) about \(x\) and then \(z\) ends differently from \(z\) and then \(x\).
 
-368. **Q:** Scalar, defined by rotations?
+369. **Q:** Scalar, defined by rotations?
    **A:** Unchanged under rotation of the axes: \(s' = s\)
    **Why:** Examples: the length of a vector, a dot product.
 
-369. **Q:** Vector, defined by rotations?
+370. **Q:** Vector, defined by rotations?
    **A:** Components transform as \(v_i' = R^T_{ij}v_j\)
    **Why:** \(R\) is the rotation of the axes (a passive rotation), as in the notes.
 
-370. **Q:** Rank-2 tensor, defined by rotations?
+371. **Q:** Rank-2 tensor, defined by rotations?
    **A:** \(T_{ij}' = R^T_{i\ell}R^T_{jm}T_{\ell m}\), i.e. \(T' = R^TTR\)
    **Why:** Each index transforms like a vector index.
 
-371. **Q:** Tensor product (מכפלה טנזורית) \(\vec v\otimes\vec w\)?
+372. **Q:** Tensor product (מכפלה טנזורית) \(\vec v\otimes\vec w\)?
    **A:** The rank-2 tensor \(T_{ij} = v_iw_j\)
    **Why:** As a matrix: \(\vec v\,\vec w^{\,T}\).
 
-372. **Q:** Rank of a product of tensors?
+373. **Q:** Rank of a product of tensors?
    **A:** The number of free indices left over
    **Why:** Example: \(I_{ij}\omega_j\) has one free index, so it's a vector.
 
-373. **Q:** Inertia tensor (טנזור האינרציה)?
+374. **Q:** Inertia tensor (טנזור האינרציה)?
    **A:** \(I_{ij} = \displaystyle\iiint\left(\delta_{ij}x_kx_k - x_ix_j\right)\rho\,dV\)
    **Why:** Positions measured from the center of mass or the fixed point.
 
-374. **Q:** Angular momentum and kinetic energy from the inertia tensor?
+375. **Q:** Angular momentum and kinetic energy from the inertia tensor?
    **A:** \(L_i = I_{ij}\omega_j,\quad E_K = \tfrac12 I_{ij}\omega_i\omega_j\)
 
-375. **Q:** Are \(\vec L\) and \(\vec\omega\) always parallel?
+376. **Q:** Are \(\vec L\) and \(\vec\omega\) always parallel?
    **A:** No, only for rotation about a principal axis
    **Why:** \(L_i = I_{ij}\omega_j\) is a matrix acting on \(\vec\omega\); the direction is kept only for an eigenvector.
 
-376. **Q:** Principal axes of a rigid body?
+377. **Q:** Principal axes of a rigid body?
    **A:** The eigenvector directions of the symmetric matrix \(I_{ij}\); the eigenvalues are the principal moments
 
-377. **Q:** Invariant tensor (טנזור אינווריאנטי)?
+378. **Q:** Invariant tensor (טנזור אינווריאנטי)?
    **A:** Its components are the same in every rotated set of axes
 
-378. **Q:** Are there invariant (nonzero) vectors?
+379. **Q:** Are there invariant (nonzero) vectors?
    **A:** No
    **Why:** Any nonzero vector's components change under some rotation. So physics laws have no "vector constants".
 
-379. **Q:** Invariant rank-2 tensors in 2D?
+380. **Q:** Invariant rank-2 tensors in 2D?
    **A:** \(a\,\delta_{ij} + b\,\epsilon_{ij}\)
    **Why:** With \(\epsilon_{12} = 1\), \(\epsilon_{21} = -1\).
 
-380. **Q:** Invariant tensors in 3D of rank 2 and rank 3?
+381. **Q:** Invariant tensors in 3D of rank 2 and rank 3?
    **A:** \(\delta_{ij}\) and \(\epsilon_{ijk}\) (times constants)
    **Why:** Higher ranks only as products of these.
 
-381. **Q:** Why is \(\vec A\times\vec B\) a vector?
+382. **Q:** Why is \(\vec A\times\vec B\) a vector?
    **A:** \(\epsilon_{ijk}\) is an invariant rank-3 tensor, so \(\epsilon_{ijk}A_jB_k\) has one free index
