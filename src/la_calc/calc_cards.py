@@ -252,6 +252,8 @@ import calc_new; calc_new.add(hcard)
 import calc_land; calc_land.add(hcard)
 # ---- Nov 21: proof techniques from homework 1b (sqrt(a_n) -> sqrt(a)), see calc_nov21.py ----
 import calc_nov21; calc_nov21.add(hcard)
+# ---- Nov 22: patterns from homework sheet 1 (telescoping, sums, Cesaro, recursion), see calc_nov22.py ----
+import calc_nov22; calc_nov22.add(hcard)
 
 # ---- Nov 20: not in the course. Neither Landesman's full-semester summary nor Uri Reuven's
 # typed EE summary covers convexity, inflection points or asymptotes (both end at the
