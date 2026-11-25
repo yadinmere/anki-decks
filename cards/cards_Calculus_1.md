@@ -1,6 +1,6 @@
 # Calculus 1 (חדו״א 1), Hebrew: all cards (text copy)
 
-330 cards. Read-only copy of `decks/Calculus_1.apkg`, made by `src/tools/export_cards.py`. Edit the source in `src/`, never this file. Math is in LaTeX; " / " marks a line break on the card.
+333 cards. Read-only copy of `decks/Calculus_1.apkg`, made by `src/tools/export_cards.py`. Edit the source in `src/`, never this file. Math is in LaTeX; " / " marks a line break on the card.
 
 ## 01 Logic, induction and inequalities
 
@@ -1345,3 +1345,15 @@
 330. **Q:** פירוק של \(\dfrac{1}{(an + b)(an + b + d)}\) להפרש של שברים, \(d \ne 0\)?
    **A:** \(\dfrac1d\left(\dfrac{1}{an + b} - \dfrac{1}{an + b + d}\right)\)
    **Why:** במכנה משותף המונה של ההפרש הוא \(d\), ולכן מחלקים ב-\(d\); בודקים בהצבה של \(n = 1\). דוגמה: \(\frac{1}{(5k - 4)(5k + 1)} = \frac15\left(\frac{1}{5k - 4} - \frac{1}{5k + 1}\right)\), וכאן \(d = a = 5\), ולכן הסכום טלסקופי.
+
+331. **Q:** מתי טור \(\sum a_n\) מתבדר?
+   **A:** כשסדרת הסכומים החלקיים \(S_n\) לא מתכנסת לגבול סופי
+   **Why:** זה כולל את המקרה \(S_n \to \infty\), שבו כותבים \(\sum a_n = \infty\), וגם \(S_n\) בלי גבול בכלל. דוגמה: בטור \(\sum (-1)^n\) הסכומים החלקיים הם \(-1, 0, -1, 0, \dots\)
+
+332. **Q:** טור הנדסי שמתחיל מ-\(n = 1\): כמה זה \(\sum_{n=1}^{\infty} q^n\)?
+   **A:** כאשר \(|q| \lt 1\) הסכום הוא \(\dfrac{q}{1-q}\); אחרת הטור מתבדר
+   **Why:** זה \(\frac{1}{1-q}\) של הטור שמתחיל מ-\(n = 0\), פחות האיבר הראשון \(q^0 = 1\). דוגמה: \(\sum_{n=1}^{\infty}\frac{1}{2^n} = 1\).
+
+333. **Q:** איך מוכיחים בעזרת קריטריון קושי שהטור ההרמוני \(\sum\frac1n\) מתבדר?
+   **A:** מראים שהקריטריון נכשל עבור \(\varepsilon = \frac12\): / לכל \(N\) לוקחים \(n = N + 1\) ו-\(p = n\)
+   **Why:** אז \(\frac{1}{n+1} + \dots + \frac{1}{2n} \ge n \cdot \frac{1}{2n} = \frac12\), כי יש \(n\) איברים והקטן שבהם הוא \(\frac{1}{2n}\). זו בדיוק השלילה של הקריטריון: קיים \(\varepsilon\) שעבורו לכל \(N\) יש \(n \gt N\) ו-\(p\) עם סכום שאינו קטן מ-\(\varepsilon\).
