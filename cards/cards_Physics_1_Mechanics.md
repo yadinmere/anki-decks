@@ -1,1973 +1,1973 @@
-# Physics 1 (Mechanics), English: all cards (text copy)
+# Physics 1 (Mechanics), Hebrew: all cards (text copy)
 
 509 cards. Read-only copy of `decks/Physics_1_Mechanics.apkg`, made by `src/tools/export_cards.py`. Edit the source in `src/`, never this file. Math is in LaTeX; " / " marks a line break on the card.
 
 ## 00 How to solve problems (course sheet)
 
-1. **Q:** The 5 steps for solving a physics exercise (course sheet)?
-   **A:** 1 Picture → 2 Data → 3 Equations → 4 Solve → 5 Check
-   **Why:** The sheet says the goal is practicing physics principles and math, not the final number.
+1. **Q:** 5 השלבים לפתרון תרגיל בפיזיקה (דף הקורס)?
+   **A:** לפי הסדר: תמונה, נתונים, משוואות, פתרון, בדיקה
+   **Why:** הדף אומר שהמטרה היא לתרגל עקרונות פיזיקליים ומתמטיקה, לא המספר הסופי.
 
-2. **Q:** Step 1 (mental picture): what does it include?
-   **A:** What's described, which laws apply, a sketch of bodies and forces, a rough guess of the answer
-   **Why:** The rough guess is what lets you catch a wrong final answer in step 5.
+2. **Q:** שלב 1 (תמונה מנטלית): מה הוא כולל?
+   **A:** מה מתואר, אילו חוקים חלים, שרטוט של הגופים והכוחות, הערכה גסה של התשובה
+   **Why:** ההערכה הגסה היא מה שמאפשר לתפוס תשובה סופית שגויה בשלב 5.
 
-3. **Q:** Step 2 (data): besides what's given and what's unknown, what else do you look for?
-   **A:** Data that isn't stated outright but follows from the description
-   **Why:** Example: "starts from rest" means \(v_0 = 0\); "ideal pulley" means the same \(T\) on both sides.
+3. **Q:** שלב 2 (נתונים): מלבד מה שנתון ומה שלא ידוע, מה עוד מחפשים?
+   **A:** נתונים שלא נאמרים במפורש אבל נובעים מהתיאור
+   **Why:** דוגמה: "מתחיל ממנוחה" פירושו \(v_0 = 0\); "גלגלת אידיאלית" פירושה אותה \(T\) משני הצדדים.
 
-4. **Q:** Step 3 (equations): two things to verify after writing them?
-   **A:** Number of equations = number of unknowns, and the units match
-   **Why:** Also: pick coordinates that make the equations as simple as possible. Simpler equations, fewer mistakes.
+4. **Q:** שלב 3 (משוואות): שני דברים לוודא אחרי שכותבים אותן?
+   **A:** מספר המשוואות שווה למספר הנעלמים, והיחידות מתאימות
+   **Why:** בנוסף: לבחור קואורדינטות שהופכות את המשוואות לפשוטות ככל האפשר. משוואות פשוטות יותר, פחות טעויות.
 
-5. **Q:** Step 4 (solve): what if you get more than one solution?
-   **A:** Pick the one that fits the conditions of the problem
-   **Why:** Example: a quadratic for time can give a negative root; it's thrown away.
+5. **Q:** שלב 4 (פתרון): מה אם יוצא יותר מפתרון אחד?
+   **A:** בוחרים את הפתרון שמתאים לתנאי הבעיה
+   **Why:** דוגמה: משוואה ריבועית עבור הזמן יכולה לתת שורש שלילי; זורקים אותו.
 
-6. **Q:** Step 5 (check): the four checks?
-   **A:** Units, makes sense, limiting cases, matches your step-1 estimate
-   **Why:** If it doesn't match the estimate, find out why.
+6. **Q:** שלב 5 (בדיקה): ארבע הבדיקות?
+   **A:** יחידות, הגיוניות, מקרים גבוליים, התאמה להערכה משלב 1
+   **Why:** אם אין התאמה להערכה, בודקים למה.
 
 ## 01 Kinematics basics
 
-7. **Q:** Position vector \(\vec r\)?
-   **A:** The vector from the origin to the body: \(\vec r = x\hat\imath + y\hat\jmath + z\hat k\)
-   **Why:** It depends on where you put the origin.
+7. **Q:** וקטור המיקום \(\vec r\)?
+   **A:** הווקטור מראשית הצירים אל הגוף: \(\vec r = x\hat\imath + y\hat\jmath + z\hat k\)
+   **Why:** הוא תלוי במקום שבו שמים את ראשית הצירים.
 
-8. **Q:** Displacement \(\Delta\vec r\)?
+8. **Q:** העתק \(\Delta\vec r\)?
    **A:** \(\Delta\vec r = \vec r_f - \vec r_i\)
-   **Why:** The vector from the start point to the end point.
+   **Why:** הווקטור מנקודת ההתחלה אל נקודת הסיום.
 
-9. **Q:** Does displacement depend on where you put the origin?
-   **A:** No
-   **Why:** Shift the origin by \(\vec R\): \((\vec r_f-\vec R)-(\vec r_i-\vec R) = \vec r_f-\vec r_i\). The \(\vec R\) cancels.
+9. **Q:** האם ההעתק תלוי במקום שבו שמים את ראשית הצירים?
+   **A:** לא
+   **Why:** מזיזים את הראשית ב-\(\vec R\): \((\vec r_f-\vec R)-(\vec r_i-\vec R) = \vec r_f-\vec r_i\). ה-\(\vec R\) מתבטל.
 
-10. **Q:** Distance (path length) vs displacement?
-   **A:** Distance: total length of the path (scalar, ≥ 0). Displacement: vector from start to end.
-   **Why:** Walk one full lap of a track: the distance is the length of the track, the displacement is zero.
+10. **Q:** דרך (אורך המסלול) לעומת העתק?
+   **A:** דרך: האורך הכולל של המסלול (סקלר, אף פעם לא שלילי). העתק: וקטור מההתחלה לסוף.
+   **Why:** מקיפים מסלול ריצה סיבוב שלם אחד: הדרך היא אורך המסלול, וההעתק הוא אפס.
 
-11. **Q:** Which is bigger: the distance traveled or \(|\Delta\vec r|\)?
-   **A:** Distance ≥ \(|\Delta\vec r|\)
-   **Why:** A straight line is the shortest path between two points. Equal only for straight-line motion without turning back.
+11. **Q:** מה גדול יותר: הדרך שנעברה או \(|\Delta\vec r|\)?
+   **A:** הדרך גדולה מ-\(|\Delta\vec r|\) או שווה לו
+   **Why:** קו ישר הוא המסלול הקצר ביותר בין שתי נקודות. שוויון רק בתנועה בקו ישר בלי לחזור לאחור.
 
-12. **Q:** Velocity (definition)?
+12. **Q:** מהירות (velocity) (הגדרה)?
    **A:** \(\vec v = \dfrac{d\vec r}{dt} = \dot{\vec r}\)
-   **Why:** The rate of change of the position. It always points along the tangent to the path.
+   **Why:** קצב השינוי של המיקום. היא תמיד בכיוון המשיק למסלול.
 
-13. **Q:** Acceleration (definition)?
+13. **Q:** תאוצה (acceleration) (הגדרה)?
    **A:** \(\vec a = \dfrac{d\vec v}{dt} = \ddot{\vec r}\)
-   **Why:** The rate of change of the velocity. It is nonzero when the speed or the direction changes.
+   **Why:** קצב השינוי של המהירות. היא שונה מאפס כשגודל המהירות או הכיוון שלה משתנים.
 
-14. **Q:** Speed vs velocity?
-   **A:** Speed \(= |\vec v|\), a scalar ≥ 0. Velocity is a vector.
-   **Why:** In uniform circular motion the speed is constant, but the velocity keeps changing direction.
+14. **Q:** גודל המהירות (speed) לעומת מהירות?
+   **A:** גודל המהירות \(= |\vec v|\), סקלר שאף פעם אינו שלילי. מהירות היא וקטור.
+   **Why:** בתנועה מעגלית קצובה גודל המהירות קבוע, אבל המהירות משנה כל הזמן את הכיוון שלה.
 
-15. **Q:** \(\vec v(t)\) from \(\vec a(t)\)?
+15. **Q:** \(\vec v(t)\) מתוך \(\vec a(t)\)?
    **A:** \(\vec v(t) = \vec v_0 + \displaystyle\int_0^t \vec a(t')\,dt'\)
-   **Why:** It undoes \(\vec a = d\vec v/dt\). \(\vec v_0\) is the velocity at \(t = 0\).
+   **Why:** זו הפעולה ההפוכה של \(\vec a = d\vec v/dt\). \(\vec v_0\) היא המהירות ברגע \(t = 0\).
 
-16. **Q:** \(\vec r(t)\) from \(\vec v(t)\)?
+16. **Q:** \(\vec r(t)\) מתוך \(\vec v(t)\)?
    **A:** \(\vec r(t) = \vec r_0 + \displaystyle\int_0^t \vec v(t')\,dt'\)
-   **Why:** It undoes \(\vec v = d\vec r/dt\). \(\vec r_0\) is the position at \(t = 0\).
+   **Why:** זו הפעולה ההפוכה של \(\vec v = d\vec r/dt\). \(\vec r_0\) הוא המיקום ברגע \(t = 0\).
 
-17. **Q:** Going from \(\vec a(t)\) to \(\vec r(t)\): how many initial conditions are needed?
-   **A:** Two: position and velocity at some time
-   **Why:** Each of the two integrations adds an unknown constant.
+17. **Q:** מעבר מ-\(\vec a(t)\) ל-\(\vec r(t)\): כמה תנאי התחלה צריך?
+   **A:** שניים: המיקום והמהירות ברגע כלשהו
+   **Why:** כל אחת משתי האינטגרציות מוסיפה קבוע לא ידוע.
 
-18. **Q:** Distance traveled (path length) from the velocity?
+18. **Q:** הדרך שנעברה (אורך המסלול) מתוך המהירות?
    **A:** \(s = \displaystyle\int_{t_1}^{t_2} |\vec v|\,dt\)
-   **Why:** In a tiny time \(dt\) the body covers \(ds = |\vec v|\,dt\). Add up all the pieces.
+   **Why:** בזמן קטנטן \(dt\) הגוף עובר \(ds = |\vec v|\,dt\). מסכמים את כל החלקים.
 
-19. **Q:** Average velocity?
+19. **Q:** מהירות ממוצעת (average velocity)?
    **A:** \(\vec v_{\text{avg}} = \dfrac{\Delta\vec r}{\Delta t}\)
-   **Why:** It uses the displacement, not the distance.
+   **Why:** היא משתמשת בהעתק, לא בדרך.
 
-20. **Q:** In 1D, the velocity is the slope of which graph?
+20. **Q:** בממד אחד, המהירות היא השיפוע של איזה גרף?
    **A:** \(x(t)\)
-   **Why:** Because \(v = dx/dt\).
+   **Why:** כי \(v = dx/dt\).
 
-21. **Q:** In 1D, what does the area under \(v(t)\) give?
-   **A:** The displacement \(\Delta x\)
-   **Why:** Because \(\Delta x = \int_{t_1}^{t_2} v\,dt\) between two times. (Area below the axis counts as negative.)
+21. **Q:** בממד אחד, מה נותן השטח מתחת ל-\(v(t)\)?
+   **A:** את ההעתק \(\Delta x\)
+   **Why:** כי \(\Delta x = \int_{t_1}^{t_2} v\,dt\) בין שני זמנים. (שטח מתחת לציר נספר כשלילי.)
 
-22. **Q:** In 1D, the acceleration is the slope of which graph?
+22. **Q:** בממד אחד, התאוצה היא השיפוע של איזה גרף?
    **A:** \(v(t)\)
-   **Why:** Because \(a = dv/dt\).
+   **Why:** כי \(a = dv/dt\).
 
-23. **Q:** Average acceleration?
+23. **Q:** תאוצה ממוצעת?
    **A:** \(\vec a_{\text{avg}} = \dfrac{\Delta\vec v}{\Delta t}\)
-   **Why:** Same idea as average velocity, one derivative up.
+   **Why:** אותו רעיון כמו מהירות ממוצעת, נגזרת אחת הלאה.
 
-24. **Q:** A body's velocity is zero at some instant. Is its acceleration zero then?
-   **A:** Not necessarily
-   **Why:** A ball at the top of its flight has \(v = 0\) but \(a = g\) downward. Acceleration is the rate of change of \(v\), not \(v\) itself.
+24. **Q:** המהירות של גוף היא אפס ברגע מסוים. האם גם התאוצה שלו אפס באותו רגע?
+   **A:** לא בהכרח
+   **Why:** לכדור בשיא המעוף יש \(v = 0\) אבל \(a = g\) כלפי מטה. תאוצה היא קצב השינוי של \(v\), לא \(v\) עצמו.
 
-25. **Q:** When is a body speeding up, in terms of \(\vec a\) and \(\vec v\)?
-   **A:** When \(\vec a\cdot\vec v \gt 0\): the acceleration has a component along the velocity
-   **Why:** \(\frac{d}{dt}|\vec v|^2 = 2\,\vec a\cdot\vec v\). A negative \(a\) alone doesn't mean slowing down.
+25. **Q:** מתי גודל המהירות של גוף גדל, בעזרת \(\vec a\) ו-\(\vec v\)?
+   **A:** כאשר \(\vec a\cdot\vec v \gt 0\): לתאוצה יש רכיב בכיוון המהירות
+   **Why:** \(\frac{d}{dt}|\vec v|^2 = 2\,\vec a\cdot\vec v\). \(a\) שלילי לבדו לא אומר שהגוף מאט.
 
-26. **Q:** Do physical results depend on your choice of origin and axes?
-   **A:** No: the components change, but the physics doesn't
-   **Why:** So choose axes that make the components simple, for example one axis along the acceleration.
+26. **Q:** האם תוצאות פיזיקליות תלויות בבחירת הראשית והצירים?
+   **A:** לא: הרכיבים משתנים, אבל הפיזיקה לא
+   **Why:** לכן כדאי לבחור צירים שעושים את הרכיבים פשוטים, למשל ציר אחד בכיוון התאוצה.
 
 ## 02 Constant acceleration and projectiles
 
-27. **Q:** Constant \(\vec a\): \(\vec v(t)\)?
+27. **Q:** \(\vec a\) קבועה: \(\vec v(t)\)?
    **A:** \(\vec v = \vec v_0 + \vec a\,t\)
-   **Why:** Integrate the constant \(\vec a\) once: the velocity changes by the same amount every second.
+   **Why:** מבצעים אינטגרציה אחת ל-\(\vec a\) הקבועה: המהירות משתנה באותו שיעור בכל שנייה.
 
-28. **Q:** Constant \(\vec a\): \(\vec r(t)\)?
+28. **Q:** \(\vec a\) קבועה: \(\vec r(t)\)?
    **A:** \(\vec r = \vec r_0 + \vec v_0 t + \tfrac12\vec a t^2\)
-   **Why:** Integrate \(\vec v = \vec v_0 + \vec a\,t\) once more. The \(\tfrac12\) comes from \(\int t\,dt\).
+   **Why:** מבצעים אינטגרציה ל-\(\vec v = \vec v_0 + \vec a\,t\) פעם נוספת. ה-\(\tfrac12\) מגיע מ-\(\int t\,dt\).
 
-29. **Q:** Constant \(a\), 1D, without time: \(v^2 = \;?\)
+29. **Q:** \(a\) קבועה, בממד אחד, בלי זמן: \(v^2 = \;?\)
    **A:** \(v^2 = v_0^2 + 2a\,(x - x_0)\)
-   **Why:** Eliminate \(t\) between \(v(t)\) and \(x(t)\).
+   **Why:** מבטלים את \(t\) בין \(v(t)\) ל-\(x(t)\).
 
-30. **Q:** Constant \(a\): displacement using the start and end velocities?
+30. **Q:** \(a\) קבועה: ההעתק בעזרת המהירות ההתחלתית והסופית?
    **A:** \(\Delta x = \dfrac{v_0 + v}{2}\,t\)
-   **Why:** Only for constant \(a\): then \(v\) changes linearly, so its average is the midpoint.
+   **Why:** רק עבור \(a\) קבועה: אז \(v\) משתנה ליניארית, ולכן הממוצע שלה הוא האמצע בין ההתחלתית לסופית.
 
-31. **Q:** Why can a 2D projectile be solved as two separate 1D problems?
-   **A:** Each component of \(\vec a\) only changes the same component of \(\vec v\)
-   **Why:** A vector equation holds separately for each axis.
+31. **Q:** למה אפשר לפתור זריקה בדו-ממד כשתי בעיות חד-ממדיות נפרדות?
+   **A:** כל רכיב של \(\vec a\) משנה רק את אותו רכיב של \(\vec v\)
+   **Why:** משוואה וקטורית מתקיימת בנפרד לכל ציר.
 
-32. **Q:** Projectile without air resistance (\(y\) up): \(a_x\) and \(a_y\)?
+32. **Q:** זריקה ללא התנגדות אוויר (\(y\) כלפי מעלה): \(a_x\) ו-\(a_y\)?
    **A:** \(a_x = 0,\quad a_y = -g\)
-   **Why:** Gravity is the only force, and it is vertical.
+   **Why:** הכבידה היא הכוח היחיד, והיא אנכית.
 
-33. **Q:** Launched at speed \(v_0\), angle \(\theta\) above the horizontal: \(v_{0x}\) and \(v_{0y}\)?
+33. **Q:** שיגור במהירות \(v_0\), בזווית \(\theta\) מעל האופק: \(v_{0x}\) ו-\(v_{0y}\)?
    **A:** \(v_{0x} = v_0\cos\theta\) / \(v_{0y} = v_0\sin\theta\)
-   **Why:** \(\theta\) is measured from the horizontal, so the horizontal side is adjacent to it: cos.
+   **Why:** \(\theta\) נמדדת מהאופק, ולכן הצלע האופקית צמודה לה: קוסינוס.
 
-34. **Q:** Projectile at the top of its path: which velocity component is zero?
-   **A:** \(v_y = 0\) (\(v_x\) is not zero)
-   **Why:** Nothing pushes horizontally, so \(v_x\) stays \(v_{0x}\) for the whole flight.
+34. **Q:** זריקה בנקודה הגבוהה ביותר של המסלול: איזה רכיב מהירות הוא אפס?
+   **A:** \(v_y = 0\) (\(v_x\) אינו אפס)
+   **Why:** שום דבר לא דוחף בכיוון האופקי, ולכן \(v_x\) נשאר \(v_{0x}\) לאורך כל המעוף.
 
-35. **Q:** Projectile (no air): how do you find the time to reach the top?
-   **A:** Set \(v_y = v_{0y} - gt = 0\) and solve for \(t\)
-   **Why:** At the top it stops rising for an instant, so only \(v_y\) is zero.
+35. **Q:** זריקה (בלי אוויר): איך מוצאים את הזמן עד השיא?
+   **A:** דורשים \(v_y = v_{0y} - gt = 0\) ופותרים עבור \(t\)
+   **Why:** בשיא הגוף מפסיק לעלות לרגע, ולכן רק \(v_y\) הוא אפס.
 
-36. **Q:** Projectile (no air): how do you find the max height?
-   **A:** Put the time to the top into \(y(t)\)
-   **Why:** Or use \(v_y^2 = v_{0y}^2 - 2g\,\Delta y\) with \(v_y = 0\): no time needed.
+36. **Q:** זריקה (בלי אוויר): איך מוצאים את הגובה המקסימלי?
+   **A:** מציבים את הזמן עד השיא ב-\(y(t)\)
+   **Why:** או משתמשים ב-\(v_y^2 = v_{0y}^2 - 2g\,\Delta y\) עם \(v_y = 0\): לא צריך את הזמן.
 
-37. **Q:** Projectile (no air): how do you find the time of flight?
-   **A:** Set \(y(t)\) equal to the landing height and solve for \(t\)
-   **Why:** Keep the root that makes sense (\(t \gt 0\), after launch). On level ground it's twice the time to the top.
+37. **Q:** זריקה (בלי אוויר): איך מוצאים את זמן המעוף?
+   **A:** משווים את \(y(t)\) לגובה הנחיתה ופותרים עבור \(t\)
+   **Why:** שומרים את השורש שהגיוני, כלומר \(t \gt 0\) אחרי השיגור. על קרקע מישורית זה פי שניים מהזמן עד השיא.
 
-38. **Q:** Projectile (no air): how do you find where it lands?
-   **A:** Get the flight time from \(y(t)\), then put it into \(x(t)\)
-   **Why:** \(x\) and \(y\) share the same \(t\): \(y\) tells you WHEN it lands, \(x\) tells you WHERE.
+38. **Q:** זריקה (בלי אוויר): איך מוצאים איפה הגוף נוחת?
+   **A:** מוצאים את זמן המעוף מ-\(y(t)\), ואז מציבים אותו ב-\(x(t)\)
+   **Why:** ל-\(x\) ול-\(y\) יש אותו \(t\): \(y\) אומר מתי הגוף נוחת, \(x\) אומר איפה.
 
-39. **Q:** Why is \(45^\circ\) the best launch angle on level ground (no air)?
-   **A:** The distance is proportional to \(\sin\theta\cos\theta = \tfrac12\sin 2\theta\), largest at \(45^\circ\)
-   **Why:** A steeper launch gives more flight time but less horizontal speed; \(45^\circ\) balances the two.
+39. **Q:** למה \(45^\circ\) היא זווית השיגור הטובה ביותר על קרקע מישורית (בלי אוויר)?
+   **A:** המרחק פרופורציוני ל-\(\sin\theta\cos\theta = \tfrac12\sin 2\theta\), שהוא הגדול ביותר ב-\(45^\circ\)
+   **Why:** שיגור תלול יותר נותן יותר זמן מעוף אבל פחות מהירות אופקית; \(45^\circ\) מאזנת בין השניים.
 
-40. **Q:** Projectile landing higher or lower than it started: what changes in the method?
-   **A:** Only the landing condition: set \(y(t)\) equal to the new height
-   **Why:** There's no shortcut formula for this case, so always working from \(x(t)\) and \(y(t)\) is the safe habit.
+40. **Q:** זריקה שנוחתת גבוה או נמוך יותר מנקודת ההתחלה: מה משתנה בשיטה?
+   **A:** רק תנאי הנחיתה: משווים את \(y(t)\) לגובה החדש
+   **Why:** אין נוסחת קיצור למקרה הזה, ולכן ההרגל הבטוח הוא תמיד לעבוד מ-\(x(t)\) ומ-\(y(t)\).
 
-41. **Q:** Shape of a projectile's path (no air)?
-   **A:** A parabola (a vertical line if \(v_{0x} = 0\))
-   **Why:** \(x\) is linear in \(t\) and \(y\) is quadratic in \(t\), so \(y\) is quadratic in \(x\).
+41. **Q:** צורת המסלול של זריקה (בלי אוויר)?
+   **A:** פרבולה; קו אנכי אם \(v_{0x} = 0\)
+   **Why:** \(x\) ליניארי ב-\(t\) ו-\(y\) ריבועי ב-\(t\), ולכן \(y\) ריבועי ב-\(x\).
 
-42. **Q:** Two bodies moving under gravity only (no air): how does their relative velocity change?
-   **A:** It stays constant
-   **Why:** Both have the same acceleration \(\vec g\), so \(\frac{d}{dt}(\vec v_1 - \vec v_2) = 0\).
+42. **Q:** שני גופים שנעים תחת כבידה בלבד (בלי אוויר): איך משתנה המהירות היחסית שלהם?
+   **A:** היא נשארת קבועה
+   **Why:** לשניהם אותה תאוצה \(\vec g\), ולכן \(\frac{d}{dt}(\vec v_1 - \vec v_2) = 0\).
 
-43. **Q:** Linear drag \(a = -g - kv\) (\(y\) up): terminal velocity?
+43. **Q:** גרר ליניארי \(a = -g - kv\) (ציר \(y\) כלפי מעלה): המהירות הסופית?
    **A:** \(v_t = -\dfrac{g}{k}\)
-   **Why:** Terminal velocity means \(a = 0\). Negative because the body moves down.
+   **Why:** מהירות סופית פירושה \(a = 0\). היא שלילית כי הגוף נע כלפי מטה.
 
-44. **Q:** Linear drag, released from rest: how does \(v\) approach the terminal velocity?
-   **A:** Exponentially, with time constant \(1/k\)
-   **Why:** The gap \(v - v_t\) shrinks like \(e^{-kt}\): it never quite reaches \(v_t\).
+44. **Q:** גרר ליניארי, שחרור ממנוחה: איך \(v\) מתקרבת למהירות הסופית?
+   **A:** באופן מעריכי, עם קבוע זמן \(1/k\)
+   **Why:** הפער \(v - v_t\) קטן כמו \(e^{-kt}\): המהירות אף פעם לא מגיעה ממש ל-\(v_t\).
 
-45. **Q:** Units of \(k\) in \(a = -g - kv\)?
+45. **Q:** היחידות של \(k\) ב-\(a = -g - kv\)?
    **A:** \(\mathrm{s^{-1}}\)
-   **Why:** \(kv\) must be an acceleration.
+   **Why:** \(kv\) חייב להיות תאוצה.
 
-46. **Q:** When may you use \(v = v_0 + at\) and \(x = x_0 + v_0t + \frac12at^2\)?
-   **A:** Only when the acceleration is constant
-   **Why:** They come from integrating a constant \(a\). If \(a\) depends on \(t\), \(v\) or \(x\), integrate or solve the differential equation.
+46. **Q:** מתי מותר להשתמש ב-\(v = v_0 + at\) וב-\(x = x_0 + v_0t + \frac12at^2\)?
+   **A:** רק כשהתאוצה קבועה
+   **Why:** הן נובעות מאינטגרציה של \(a\) קבוע. אם \(a\) תלוי ב-\(t\), ב-\(v\) או ב-\(x\), מבצעים אינטגרציה או פותרים את המשוואה הדיפרנציאלית.
 
-47. **Q:** The acceleration is given as a function of velocity, \(a(v)\): how do you find \(v(t)\)?
-   **A:** Separate variables: \(\dfrac{dv}{a(v)} = dt\), then integrate both sides
-   **Why:** \(a = dv/dt\) is a differential equation for \(v\). Example: linear drag.
+47. **Q:** התאוצה נתונה כפונקציה של המהירות, \(a(v)\): איך מוצאים את \(v(t)\)?
+   **A:** מפרידים משתנים: \(\dfrac{dv}{a(v)} = dt\), ואז מבצעים אינטגרציה לשני האגפים
+   **Why:** \(a = dv/dt\) היא משוואה דיפרנציאלית עבור \(v\). דוגמה: גרר ליניארי.
 
-48. **Q:** The acceleration is given as a function of position, \(a(x)\): how do you find \(v(x)\)?
-   **A:** Use \(a = v\,\dfrac{dv}{dx}\), so \(v\,dv = a(x)\,dx\)
-   **Why:** Chain rule: \(\frac{dv}{dt} = \frac{dv}{dx}\frac{dx}{dt}\). Then integrate both sides between two positions.
+48. **Q:** התאוצה נתונה כפונקציה של המיקום, \(a(x)\): איך מוצאים את \(v(x)\)?
+   **A:** משתמשים ב-\(a = v\,\dfrac{dv}{dx}\), ולכן \(v\,dv = a(x)\,dx\)
+   **Why:** כלל השרשרת: \(\frac{dv}{dt} = \frac{dv}{dx}\frac{dx}{dt}\). אחר כך מבצעים אינטגרציה לשני האגפים בין שני מיקומים.
 
 ## 03 Polar coordinates
 
-49. **Q:** \(x, y\) from polar \(r, \theta\)?
+49. **Q:** \(x, y\) מתוך הקואורדינטות הקוטביות \(r, \theta\)?
    **A:** \(x = r\cos\theta,\quad y = r\sin\theta\)
-   **Why:** A right triangle with hypotenuse \(r\): \(x\) is the side next to \(\theta\), \(y\) is the side opposite it.
+   **Why:** משולש ישר-זווית עם יתר \(r\): \(x\) הוא הניצב הצמוד ל-\(\theta\), ו-\(y\) הוא הניצב שמולה.
 
-50. **Q:** \(r\) from \(x, y\)?
+50. **Q:** \(r\) מתוך \(x, y\)?
    **A:** \(r = \sqrt{x^2 + y^2}\)
-   **Why:** Pythagoras on the triangle with sides \(x\), \(y\) and hypotenuse \(r\).
+   **Why:** פיתגורס במשולש עם הניצבים \(x\) ו-\(y\) והיתר \(r\).
 
-51. **Q:** \(\theta\) from \(x, y\)?
-   **A:** \(\tan\theta = y/x\), then pick the quadrant from the signs of \(x, y\)
-   **Why:** \(\arctan(y/x)\) alone only gives angles between \(-\frac{\pi}{2}\) and \(\frac{\pi}{2}\); it can't tell \((x,y)\) from \((-x,-y)\).
+51. **Q:** \(\theta\) מתוך \(x, y\)?
+   **A:** \(\tan\theta = y/x\), ואז בוחרים את הרביע לפי הסימנים של \(x, y\)
+   **Why:** \(\arctan(y/x)\) לבדו נותן רק זוויות בין \(-\frac{\pi}{2}\) ל-\(\frac{\pi}{2}\); הוא לא מבחין בין \((x,y)\) ל-\((-x,-y)\).
 
-52. **Q:** \(\hat r\) in Cartesian components?
+52. **Q:** \(\hat r\) ברכיבים קרטזיים?
    **A:** \(\hat r = \cos\theta\,\hat\imath + \sin\theta\,\hat\jmath\)
-   **Why:** A unit vector pointing from the origin toward the body.
+   **Why:** וקטור יחידה שמצביע מהראשית לכיוון הגוף.
 
-53. **Q:** \(\hat\theta\) in Cartesian components?
+53. **Q:** \(\hat\theta\) ברכיבים קרטזיים?
    **A:** \(\hat\theta = -\sin\theta\,\hat\imath + \cos\theta\,\hat\jmath\)
-   **Why:** \(\hat r\) rotated by \(+90^\circ\) (direction of increasing \(\theta\)).
+   **Why:** \(\hat r\) מסובב ב-\(+90^\circ\), בכיוון שבו \(\theta\) גדלה.
 
-54. **Q:** \(\hat\imath\) in terms of \(\hat r, \hat\theta\)?
+54. **Q:** \(\hat\imath\) בעזרת \(\hat r, \hat\theta\)?
    **A:** \(\hat\imath = \cos\theta\,\hat r - \sin\theta\,\hat\theta\)
-   **Why:** Check: put in the Cartesian forms of \(\hat r, \hat\theta\). The \(\hat\jmath\) parts cancel and \(\cos^2\theta + \sin^2\theta = 1\).
+   **Why:** בדיקה: מציבים את הצורות הקרטזיות של \(\hat r, \hat\theta\). החלקים של \(\hat\jmath\) מתבטלים, ו-\(\cos^2\theta + \sin^2\theta = 1\).
 
-55. **Q:** \(\hat\jmath\) in terms of \(\hat r, \hat\theta\)?
+55. **Q:** \(\hat\jmath\) בעזרת \(\hat r, \hat\theta\)?
    **A:** \(\hat\jmath = \sin\theta\,\hat r + \cos\theta\,\hat\theta\)
-   **Why:** Same check: the \(\hat\imath\) parts cancel, and the \(\hat\jmath\) parts add up to 1.
+   **Why:** אותה בדיקה: החלקים של \(\hat\imath\) מתבטלים, והחלקים של \(\hat\jmath\) מסתכמים ל-1.
 
-56. **Q:** Why do \(\hat r, \hat\theta\) change with time while \(\hat\imath, \hat\jmath\) don't?
-   **A:** Their directions depend on \(\theta\), which changes as the body moves
-   **Why:** \(\hat\imath, \hat\jmath\) are fixed in space, so their time derivatives are zero.
+56. **Q:** למה \(\hat r, \hat\theta\) משתנים עם הזמן, ו-\(\hat\imath, \hat\jmath\) לא?
+   **A:** הכיוונים שלהם תלויים ב-\(\theta\), שמשתנה כשהגוף זז
+   **Why:** \(\hat\imath, \hat\jmath\) קבועים במרחב, ולכן הנגזרות שלהם לפי הזמן הן אפס.
 
 57. **Q:** \(\dfrac{d\hat r}{dt} = \;?\)
    **A:** \(\dot\theta\,\hat\theta\)
-   **Why:** Chain rule on \(\hat r = \cos\theta\,\hat\imath + \sin\theta\,\hat\jmath\): you get \(\dot\theta\,(-\sin\theta\,\hat\imath + \cos\theta\,\hat\jmath)\).
+   **Why:** כלל השרשרת על \(\hat r = \cos\theta\,\hat\imath + \sin\theta\,\hat\jmath\): מקבלים \(\dot\theta\,(-\sin\theta\,\hat\imath + \cos\theta\,\hat\jmath)\).
 
 58. **Q:** \(\dfrac{d\hat\theta}{dt} = \;?\)
    **A:** \(-\dot\theta\,\hat r\)
-   **Why:** Chain rule on \(\hat\theta = -\sin\theta\,\hat\imath + \cos\theta\,\hat\jmath\): you get \(-\dot\theta\,(\cos\theta\,\hat\imath + \sin\theta\,\hat\jmath)\).
+   **Why:** כלל השרשרת על \(\hat\theta = -\sin\theta\,\hat\imath + \cos\theta\,\hat\jmath\): מקבלים \(-\dot\theta\,(\cos\theta\,\hat\imath + \sin\theta\,\hat\jmath)\).
 
-59. **Q:** Derivative of a vector whose length stays constant: direction?
-   **A:** Perpendicular to the vector
-   **Why:** \(\frac{d}{dt}(\vec A\cdot\vec A) = 2\vec A\cdot\frac{d\vec A}{dt} = 0\), since \(|\vec A|^2\) is constant.
+59. **Q:** נגזרת של וקטור שאורכו נשאר קבוע: מה הכיוון שלה?
+   **A:** ניצבת לווקטור
+   **Why:** \(\frac{d}{dt}(\vec A\cdot\vec A) = 2\vec A\cdot\frac{d\vec A}{dt} = 0\), כי \(|\vec A|^2\) קבוע.
 
-60. **Q:** Time derivative of \(\vec A = A\hat A\): the two parts?
+60. **Q:** הנגזרת לפי הזמן של \(\vec A = A\hat A\): שני החלקים?
    **A:** \(\dfrac{dA}{dt}\hat A + A\dfrac{d\hat A}{dt}\)
-   **Why:** First part: change in length. Second part: change in direction (rotation).
+   **Why:** החלק הראשון: שינוי באורך. החלק השני: שינוי בכיוון (סיבוב).
 
-61. **Q:** Position vector in polar coordinates?
-   **A:** \(\vec r = r\,\hat r\) (no \(\hat\theta\) term)
-   **Why:** \(\hat r\) already points at the body.
+61. **Q:** וקטור המיקום בקואורדינטות קוטביות?
+   **A:** \(\vec r = r\,\hat r\), בלי איבר \(\hat\theta\)
+   **Why:** \(\hat r\) כבר מצביע אל הגוף.
 
-62. **Q:** Velocity in polar coordinates?
+62. **Q:** המהירות בקואורדינטות קוטביות?
    **A:** \(\vec v = \dot r\,\hat r + r\dot\theta\,\hat\theta\)
-   **Why:** Differentiate \(r\hat r\) and use \(\dot{\hat r} = \dot\theta\hat\theta\).
+   **Why:** גוזרים את \(r\hat r\) ומשתמשים ב-\(\dot{\hat r} = \dot\theta\hat\theta\).
 
-63. **Q:** Radial component of acceleration, \(a_r\)?
+63. **Q:** הרכיב הרדיאלי של התאוצה, \(a_r\)?
    **A:** \(a_r = \ddot r - r\dot\theta^2\)
-   **Why:** \(\ddot r\): the radial speed changing. \(-r\dot\theta^2\): the inward (centripetal) part that comes from going around.
+   **Why:** \(\ddot r\): השינוי של המהירות הרדיאלית. \(-r\dot\theta^2\): החלק שפונה פנימה (הצנטריפטלי), שנובע מהתנועה סביב הראשית.
 
-64. **Q:** Tangential component of acceleration, \(a_\theta\)?
+64. **Q:** הרכיב המשיקי של התאוצה, \(a_\theta\)?
    **A:** \(a_\theta = r\ddot\theta + 2\dot r\dot\theta\)
-   **Why:** \(r\ddot\theta\): the rotation speeding up. \(2\dot r\dot\theta\): the Coriolis term.
+   **Why:** \(r\ddot\theta\): הסיבוב מואץ. \(2\dot r\dot\theta\): איבר קוריוליס.
 
-65. **Q:** Acceleration vector in polar coordinates?
+65. **Q:** וקטור התאוצה בקואורדינטות קוטביות?
    **A:** \(\vec a = (\ddot r - r\dot\theta^2)\,\hat r\) / \(+\ (r\ddot\theta + 2\dot r\dot\theta)\,\hat\theta\)
-   **Why:** Differentiate \(\vec v = \dot r\hat r + r\dot\theta\hat\theta\), using \(\dot{\hat r} = \dot\theta\hat\theta\) and \(\dot{\hat\theta} = -\dot\theta\hat r\). Each component goes with its own unit vector.
+   **Why:** גוזרים את \(\vec v = \dot r\hat r + r\dot\theta\hat\theta\), בעזרת \(\dot{\hat r} = \dot\theta\hat\theta\) ו-\(\dot{\hat\theta} = -\dot\theta\hat r\). כל רכיב הולך עם וקטור היחידה שלו.
 
-66. **Q:** The \(-r\dot\theta^2\) term in \(a_r\) is called?
-   **A:** The centripetal acceleration (points inward)
-   **Why:** It is negative, so it points toward the origin. (Centrifugal would point outward; that's a different idea.)
+66. **Q:** איך נקרא האיבר \(-r\dot\theta^2\) ב-\(a_r\)?
+   **A:** התאוצה הצנטריפטלית (centripetal acceleration), שמכוונת פנימה
+   **Why:** הוא שלילי, ולכן מכוון אל הראשית. (צנטריפוגלי היה מכוון החוצה; זה רעיון אחר.)
 
-67. **Q:** The \(2\dot r\dot\theta\) term in \(a_\theta\) is called?
-   **A:** The Coriolis term
-   **Why:** It appears when \(r\) and \(\theta\) change at the same time.
+67. **Q:** איך נקרא האיבר \(2\dot r\dot\theta\) ב-\(a_\theta\)?
+   **A:** איבר קוריוליס (Coriolis term)
+   **Why:** הוא מופיע כש-\(r\) ו-\(\theta\) משתנים באותו זמן.
 
-68. **Q:** Constant \(\dot r\) and constant \(\dot\theta\): is the acceleration zero?
-   **A:** No: \(a_r = -r\dot\theta^2,\ a_\theta = 2\dot r\dot\theta\)
-   **Why:** Constant rates in polar coordinates are not constant velocity, because \(\hat r, \hat\theta\) rotate.
+68. **Q:** \(\dot r\) קבוע ו-\(\dot\theta\) קבוע: האם התאוצה אפס?
+   **A:** לא: \(a_r = -r\dot\theta^2,\ a_\theta = 2\dot r\dot\theta\)
+   **Why:** קצבים קבועים בקואורדינטות קוטביות אינם מהירות קבועה, כי \(\hat r, \hat\theta\) מסתובבים.
 
-69. **Q:** Angular velocity \(\omega\) and frequency \(f\)?
+69. **Q:** מהירות זוויתית (angular velocity) \(\omega\) ותדירות \(f\)?
    **A:** \(\omega = 2\pi f\)
-   **Why:** One full turn is \(2\pi\) radians.
+   **Why:** סיבוב שלם אחד הוא \(2\pi\) רדיאנים.
 
-70. **Q:** Are radians a unit with dimensions?
-   **A:** No, radians are dimensionless
-   **Why:** An angle in radians is arc length ÷ radius, a ratio of two lengths.
+70. **Q:** האם רדיאן הוא יחידה בעלת ממדים?
+   **A:** לא, רדיאנים הם חסרי ממדים
+   **Why:** זווית ברדיאנים היא אורך קשת חלקי רדיוס, יחס בין שני אורכים.
 
 ## 04 Relative velocity
 
-71. **Q:** Body's velocity relative to the observer, via a moving system?
+71. **Q:** מהירות הגוף ביחס לצופה, דרך מערכת נעה (\(b\) הגוף, \(s\) המערכת, \(o\) הצופה)?
    **A:** \(\vec v_{b\text{-}o} = \vec v_{b\text{-}s} + \vec v_{s\text{-}o}\)
-   **Why:** Positions add (\(\vec r_{b\text{-}o} = \vec r_{b\text{-}s} + \vec r_{s\text{-}o}\)); differentiate.
+   **Why:** המיקומים מתחברים: \(\vec r_{b\text{-}o} = \vec r_{b\text{-}s} + \vec r_{s\text{-}o}\). גוזרים.
 
-72. **Q:** Velocity of B as seen by A?
+72. **Q:** המהירות של \(B\) כפי שהיא נראית מ-\(A\)?
    **A:** \(\vec v_{B/A} = \vec v_B - \vec v_A\)
-   **Why:** Same rule: \(\vec v_B = \vec v_{B/A} + \vec v_A\).
+   **Why:** אותו כלל: \(\vec v_B = \vec v_{B/A} + \vec v_A\).
 
-73. **Q:** Do two frames moving at constant velocity relative to each other measure the same acceleration?
-   **A:** Yes
-   **Why:** They differ by a constant velocity, and its derivative is 0.
+73. **Q:** האם שתי מערכות שנעות במהירות קבועה זו ביחס לזו מודדות אותה תאוצה?
+   **A:** כן
+   **Why:** הן נבדלות במהירות קבועה, והנגזרת שלה היא אפס.
 
-74. **Q:** Crossing a river: which part of the velocity sets the crossing time?
-   **A:** The component perpendicular to the banks
-   **Why:** A current along the banks only shifts where you land, not how long it takes.
+74. **Q:** חציית נהר: איזה חלק של המהירות קובע את זמן החצייה?
+   **A:** הרכיב הניצב לגדות
+   **Why:** זרם לאורך הגדות רק מזיז את נקודת ההגעה, לא את משך החצייה.
 
-75. **Q:** Position in frame S, from the position \(\vec r\,'\) in a frame S′ whose origin is at \(\vec R\)?
+75. **Q:** המיקום במערכת \(S\), מתוך המיקום \(\vec r\,'\) במערכת \(S'\) שהראשית שלה נמצאת ב-\(\vec R\)?
    **A:** \(\vec r = \vec R + \vec r\,'\)
-   **Why:** Vector addition (the triangle rule). Differentiating it gives the relative-velocity rule.
+   **Why:** חיבור וקטורים (כלל המשולש). גזירה שלו נותנת את כלל המהירות היחסית.
 
-76. **Q:** \(\vec v_{AB}\) in terms of \(\vec v_{BA}\)?
+76. **Q:** \(\vec v_{AB}\) בעזרת \(\vec v_{BA}\)?
    **A:** \(\vec v_{AB} = -\vec v_{BA}\)
-   **Why:** \(\vec v_{AB}\) is the velocity of A as seen by B. If B sees A moving east, A sees B moving west at the same speed.
+   **Why:** \(\vec v_{AB}\) היא המהירות של \(A\) כפי ש-\(B\) רואה אותה. אם \(B\) רואה את \(A\) נע מזרחה, \(A\) רואה את \(B\) נע מערבה באותו גודל מהירות.
 
-77. **Q:** Two moving bodies: a trick that often simplifies the problem?
-   **A:** Work in the frame where one of the bodies is at rest
-   **Why:** Then only one body moves, with the relative velocity. Valid as is when that frame is inertial.
+77. **Q:** שני גופים נעים: טריק שמפשט לעתים קרובות את הבעיה?
+   **A:** עובדים במערכת שבה אחד הגופים נמצא במנוחה
+   **Why:** אז רק גוף אחד נע, עם המהירות היחסית. תקף כמו שהוא כשהמערכת הזאת אינרציאלית.
 
 ## 05 Newton's laws
 
-78. **Q:** Newton's 1st law?
-   **A:** In an inertial frame, a body with zero net force keeps a constant velocity (or stays at rest)
-   **Why:** In symbols: \(\sum\vec F = 0 \iff \vec a = 0\). It is what defines an inertial frame.
+78. **Q:** החוק הראשון של ניוטון (Newton's first law)?
+   **A:** במערכת ייחוס אינרציאלית, גוף שהכוח השקול עליו אפס שומר על מהירות קבועה (או נשאר במנוחה)
+   **Why:** בסימנים: \(\sum\vec F = 0 \iff \vec a = 0\). החוק הזה הוא מה שמגדיר מערכת ייחוס אינרציאלית.
 
-79. **Q:** Newton's 2nd law?
-   **A:** \(\sum\vec F = m\vec a\) (body of constant mass)
-   **Why:** It holds in an inertial frame. \(\sum\vec F\) is the net force on that one body.
+79. **Q:** החוק השני של ניוטון (Newton's second law)?
+   **A:** \(\sum\vec F = m\vec a\) (לגוף בעל מסה קבועה)
+   **Why:** החוק תקף במערכת ייחוס אינרציאלית. \(\sum\vec F\) הוא הכוח השקול על הגוף האחד הזה.
 
-80. **Q:** Newton's 3rd law?
-   **A:** \(\vec F_{ab} = -\vec F_{ba}\): equal size, opposite direction, acting on different bodies
-   **Why:** One is the force of \(b\) on \(a\), the other of \(a\) on \(b\). Both are the same type of force (e.g. both gravity).
+80. **Q:** החוק השלישי של ניוטון (Newton's third law)?
+   **A:** \(\vec F_{ab} = -\vec F_{ba}\): גודל שווה, כיוון הפוך, ופועלים על גופים שונים
+   **Why:** אחד הוא הכוח של \(b\) על \(a\), והשני של \(a\) על \(b\). שניהם מאותו סוג כוח (למשל, שניהם כבידה).
 
-81. **Q:** Inertial frame (מערכת ייחוס אינרציאלית)?
-   **A:** A frame where Newton's 1st law holds: a body with no net force moves at constant velocity
-   **Why:** The ground is (nearly) one. A frame moving at constant velocity relative to an inertial frame is inertial too.
+81. **Q:** מערכת ייחוס אינרציאלית (inertial frame)?
+   **A:** מערכת שבה החוק הראשון של ניוטון מתקיים: גוף שאין עליו כוח שקול נע במהירות קבועה
+   **Why:** הקרקע היא (כמעט) מערכת כזו. מערכת שנעה במהירות קבועה ביחס למערכת אינרציאלית היא גם אינרציאלית.
 
-82. **Q:** Why don't a 3rd-law pair of forces cancel each other?
-   **A:** They act on different bodies
-   **Why:** Only forces on the same body add up in that body's \(\sum\vec F\).
+82. **Q:** למה שני הכוחות של זוג לפי החוק השלישי לא מבטלים זה את זה?
+   **A:** הם פועלים על גופים שונים
+   **Why:** רק כוחות שפועלים על אותו גוף נסכמים ב-\(\sum\vec F\) של אותו גוף.
 
-83. **Q:** Is the normal force the 3rd-law partner of a body's weight?
-   **A:** No
-   **Why:** Weight's partner is the body pulling the Earth up. The normal force's partner is the body pushing on the surface.
+83. **Q:** האם הכוח הנורמלי הוא בן הזוג של משקל הגוף לפי החוק השלישי?
+   **A:** לא
+   **Why:** בן הזוג של המשקל הוא הכוח שבו הגוף מושך את כדור הארץ כלפי מעלה. בן הזוג של הכוח הנורמלי הוא הכוח שבו הגוף דוחף את המשטח.
 
-84. **Q:** Constant velocity means there are no forces?
-   **A:** No: it means the net force is zero
-   **Why:** Example: a car at a steady speed. The engine's push and the drag cancel.
+84. **Q:** מהירות קבועה פירושה שאין כוחות?
+   **A:** לא: פירושה שהכוח השקול הוא אפס
+   **Why:** דוגמה: מכונית שנוסעת במהירות קבועה. הדחיפה של המנוע והגרר מבטלים זה את זה.
 
-85. **Q:** Newton's 2nd law is a vector equation, so in practice?
-   **A:** Write it separately for each axis
-   **Why:** Example: on a slope, one equation along the slope and one perpendicular to it.
+85. **Q:** החוק השני של ניוטון הוא משוואה וקטורית, אז מה עושים בפועל?
+   **A:** כותבים אותו בנפרד לכל ציר
+   **Why:** דוגמה: על מדרון, משוואה אחת לאורך המדרון ואחת בניצב לו.
 
-86. **Q:** Which forces go in a body's free-body diagram?
-   **A:** Only forces acting ON that body
-   **Why:** \(\sum\vec F = m\vec a\) is about one body. Forces it exerts on other bodies belong in their diagrams.
+86. **Q:** אילו כוחות נכנסים לתרשים הכוחות (free-body diagram) של גוף?
+   **A:** רק כוחות שפועלים על הגוף הזה
+   **Why:** \(\sum\vec F = m\vec a\) עוסק בגוף אחד. כוחות שהגוף מפעיל על גופים אחרים שייכים לתרשימים שלהם.
 
 87. **Q:** \(1\ \mathrm{N} = \;?\)
    **A:** \(1\ \mathrm{kg\cdot m/s^2}\)
-   **Why:** From \(F = ma\): mass times acceleration.
+   **Why:** מתוך \(F = ma\): מסה כפול תאוצה.
 
-88. **Q:** Weight (gravitational force near Earth)?
-   **A:** \(\vec F_g = m\vec g\): size \(mg\), pointing down
+88. **Q:** משקל (weight) (כוח הכבידה ליד כדור הארץ)?
+   **A:** \(\vec F_g = m\vec g\): בגודל \(mg\), כלפי מטה
 
-89. **Q:** Mass vs weight?
-   **A:** Mass (kg) is a property of the body. Weight \(mg\) (N) is a force.
-   **Why:** On the Moon the mass is the same, but the weight is smaller because \(g\) is smaller there.
+89. **Q:** מסה לעומת משקל?
+   **A:** מסה (בקילוגרמים) היא תכונה של הגוף. משקל \(mg\) (בניוטונים) הוא כוח.
+   **Why:** על הירח המסה זהה, אבל המשקל קטן יותר כי \(g\) קטן יותר שם.
 
-90. **Q:** What does a bathroom scale actually measure?
-   **A:** The normal force \(N\) (it shows \(N/g\) as "mass")
-   **Why:** The scale only feels how hard you press on it, and by Newton's 3rd law that equals \(N\).
+90. **Q:** מה מודדים בפועל מאזני אמבטיה?
+   **A:** את הכוח הנורמלי \(N\); הם מציגים את \(N/g\) בתור "מסה"
+   **Why:** המאזניים מרגישים רק כמה חזק לוחצים עליהם, ולפי החוק השלישי של ניוטון זה שווה ל-\(N\).
 
-91. **Q:** Elevator accelerating UP at \(a\): normal force on a person?
+91. **Q:** מעלית שהתאוצה שלה \(a\) מכוונת כלפי מעלה: הכוח הנורמלי על אדם בתוכה?
    **A:** \(N = m(g + a)\)
-   **Why:** \(N - mg = ma\). The person feels heavier.
+   **Why:** \(N - mg = ma\). האדם מרגיש כבד יותר.
 
-92. **Q:** Elevator accelerating DOWN at \(a\): normal force?
+92. **Q:** מעלית שהתאוצה שלה \(a\) מכוונת כלפי מטה: הכוח הנורמלי?
    **A:** \(N = m(g - a)\)
-   **Why:** \(mg - N = ma\). The person feels lighter.
+   **Why:** \(mg - N = ma\). האדם מרגיש קל יותר.
 
-93. **Q:** Elevator moving at constant velocity (up or down): normal force?
+93. **Q:** מעלית שנעה במהירות קבועה (למעלה או למטה): הכוח הנורמלי?
    **A:** \(N = mg\)
-   **Why:** \(a = 0\), so the forces balance. Velocity doesn't matter, only acceleration.
+   **Why:** \(a = 0\), ולכן הכוחות מאוזנים. המהירות לא משנה, רק התאוצה.
 
-94. **Q:** Elevator in free fall: what does the scale read?
-   **A:** 0 (weightless)
-   **Why:** \(a = g\) downward gives \(N = m(g - g) = 0\).
+94. **Q:** מעלית בנפילה חופשית: מה מראים המאזניים?
+   **A:** 0 (חוסר משקל)
+   **Why:** תאוצה \(a = g\) כלפי מטה נותנת \(N = m(g - g) = 0\).
 
-95. **Q:** Which of \(x, v, a\) can change suddenly (jump)?
-   **A:** Only \(a\)
-   **Why:** Forces can switch on instantly. \(v\) and \(x\) are integrals of \(a\), so they change continuously.
+95. **Q:** מי מבין \(x, v, a\) יכול להשתנות בבת אחת (לקפוץ)?
+   **A:** רק \(a\)
+   **Why:** כוחות יכולים להופיע ברגע. \(v\) ו-\(x\) הם אינטגרלים של \(a\), ולכן הם משתנים ברציפות.
 
-96. **Q:** A pendulum hangs in a vehicle accelerating forward. Which way does it tilt, and why?
-   **A:** Backward, so the rope can pull the bob forward
-   **Why:** In the ground frame the bob accelerates with the vehicle. Only the rope's horizontal component can supply that \(ma\).
+96. **Q:** מטוטלת תלויה ברכב שמאיץ קדימה. לאיזה כיוון היא נוטה, ולמה?
+   **A:** אחורה, כדי שהחבל יוכל למשוך את המשקולת קדימה
+   **Why:** במערכת הקרקע המשקולת מואצת יחד עם הרכב. רק הרכיב האופקי של החבל יכול לספק את ה-\(ma\) הזה.
 
-97. **Q:** Elevator and passenger accelerate together: quickest way to find the cable tension?
-   **A:** Treat them as one body of mass \(M + m\)
-   **Why:** The normal force between them is internal and drops out.
+97. **Q:** מעלית ונוסע מואצים יחד: הדרך המהירה ביותר למצוא את המתיחות בכבל?
+   **A:** מתייחסים אליהם כאל גוף אחד בעל מסה \(M + m\)
+   **Why:** הכוח הנורמלי ביניהם הוא כוח פנימי ונעלם מהחישוב.
 
-98. **Q:** General recipe for a Newton's-laws problem?
-   **A:** Per body: free-body diagram, axes, \(\sum F = ma\) on each axis; then add the constraints and count unknowns
-   **Why:** The constraints (ropes, surfaces) supply the missing equations.
+98. **Q:** מתכון כללי לבעיה בחוקי ניוטון?
+   **A:** לכל גוף: תרשים כוחות, צירים, \(\sum F = ma\) בכל ציר; אחר כך מוסיפים את האילוצים וסופרים נעלמים
+   **Why:** האילוצים (חבלים, משטחים) נותנים את המשוואות החסרות.
 
-99. **Q:** Net force on a massless object (ideal rope, ideal pulley, a junction)?
-   **A:** Zero, whatever its acceleration
-   **Why:** \(\sum\vec F = m\vec a\) with \(m = 0\). That's why the tension is the same along a massless rope.
+99. **Q:** הכוח השקול על עצם חסר מסה (חבל אידיאלי, גלגלת אידיאלית, נקודת חיבור)?
+   **A:** אפס, תהיה התאוצה שלו אשר תהיה
+   **Why:** \(\sum\vec F = m\vec a\) עם \(m = 0\). לכן המתיחות זהה לאורך חבל חסר מסה.
 
-100. **Q:** Two blocks pushed together: how do you find the contact force between them?
-   **A:** Treat both as one body to get \(a\), then apply Newton's 2nd law to one block alone
-   **Why:** The contact force is internal to the pair, so it only shows up when you isolate one block.
+100. **Q:** שני גושים נדחפים יחד: איך מוצאים את כוח המגע ביניהם?
+   **A:** מתייחסים לשניהם כגוף אחד כדי למצוא את \(a\), ואז מפעילים את החוק השני של ניוטון על גוש אחד לבדו
+   **Why:** כוח המגע הוא פנימי לזוג, ולכן הוא מופיע רק כשמבודדים גוש אחד.
 
-101. **Q:** Newton's 2nd law in polar coordinates (any motion in a plane)?
+101. **Q:** החוק השני של ניוטון בקואורדינטות קוטביות (כל תנועה במישור)?
    **A:** \(F_r = m(\ddot r - r\dot\theta^2)\) / \(F_\theta = m(r\ddot\theta + 2\dot r\dot\theta)\)
-   **Why:** \(F_r\), \(F_\theta\) are the net force's components along \(\hat r\), \(\hat\theta\). Each one is \(m\) times the matching polar component of \(\vec a\).
+   **Why:** \(F_r\), \(F_\theta\) הם הרכיבים של הכוח השקול בכיוונים \(\hat r\), \(\hat\theta\). כל אחד מהם הוא \(m\) כפול הרכיב הקוטבי המתאים של \(\vec a\).
 
-102. **Q:** Bead on a frictionless straight rod spinning at constant \(\omega\) in a horizontal plane: the two equations?
-   **A:** Radial: \(\ddot r = \omega^2 r\) / Tangential: \(N = 2m\omega\dot r\)
-   **Why:** The rod can only push perpendicular to itself (along \(\hat\theta\)), so \(F_r = 0\). Put \(\dot\theta = \omega\), \(\ddot\theta = 0\) into the polar equations.
+102. **Q:** חרוז על מוט ישר ללא חיכוך שמסתובב במהירות זוויתית קבועה \(\omega\) במישור אופקי: שתי המשוואות?
+   **A:** רדיאלית: \(\ddot r = \omega^2 r\) / משיקית: \(N = 2m\omega\dot r\)
+   **Why:** המוט יכול לדחוף רק בניצב לעצמו, כלומר בכיוון \(\hat\theta\), ולכן \(F_r = 0\). מציבים \(\dot\theta = \omega\), \(\ddot\theta = 0\) במשוואות הקוטביות.
 
 ## 06 Forces
 
-103. **Q:** Normal force: direction?
-   **A:** Perpendicular to the surface, pushing away from it
-   **Why:** It is the perpendicular part of the contact force. The parallel part is friction.
+103. **Q:** הכוח הנורמלי (normal force): כיוון?
+   **A:** ניצב למשטח, ודוחף הרחק ממנו
+   **Why:** זה הרכיב הניצב של כוח המגע. הרכיב המקביל הוא החיכוך.
 
-104. **Q:** Normal force: size?
-   **A:** Whatever keeps the body from going into the surface (not always \(mg\))
-   **Why:** You find it from Newton's 2nd law on the perpendicular axis.
+104. **Q:** הכוח הנורמלי: גודל?
+   **A:** מה שנדרש כדי שהגוף לא ייכנס לתוך המשטח; לא תמיד \(mg\)
+   **Why:** מוצאים אותו מהחוק השני של ניוטון על הציר הניצב.
 
-105. **Q:** Block on a slope of angle \(\alpha\) (no acceleration perpendicular to it): \(N\)?
+105. **Q:** גוש על מדרון בזווית \(\alpha\) (בלי תאוצה בניצב למדרון): \(N\)?
    **A:** \(N = mg\cos\alpha\)
-   **Why:** Perpendicular to the slope: \(N - mg\cos\alpha = 0\) (when no other force has a perpendicular part).
+   **Why:** בניצב למדרון: \(N - mg\cos\alpha = 0\) (כשלאף כוח אחר אין רכיב ניצב).
 
-106. **Q:** Gravity's components on a slope of angle \(\alpha\)?
-   **A:** Along the slope: \(mg\sin\alpha\). Perpendicular: \(mg\cos\alpha\).
-   **Why:** Check \(\alpha = 0\) (flat): nothing along the slope, all \(mg\) into it.
+106. **Q:** רכיבי כוח הכבידה על מדרון בזווית \(\alpha\)?
+   **A:** לאורך המדרון: \(mg\sin\alpha\). בניצב: \(mg\cos\alpha\).
+   **Why:** בדיקה עבור \(\alpha = 0\) (משטח אופקי): אין כלום לאורך המדרון, וכל ה-\(mg\) לתוך המשטח.
 
-107. **Q:** Acceleration down a frictionless slope?
+107. **Q:** התאוצה במורד מדרון ללא חיכוך?
    **A:** \(a = g\sin\alpha\)
-   **Why:** Only \(mg\sin\alpha\) acts along the slope; divide by \(m\).
+   **Why:** רק \(mg\sin\alpha\) פועל לאורך המדרון; מחלקים ב-\(m\).
 
-108. **Q:** Tension in a massless rope: same everywhere along it?
-   **A:** Yes, if nothing with friction touches it
-   **Why:** Any piece of the rope has zero mass, so the net force on it must be 0.
+108. **Q:** המתיחות בחבל חסר מסה: האם היא זהה לאורך כל החבל?
+   **A:** כן, אם שום דבר עם חיכוך לא נוגע בו
+   **Why:** לכל קטע של החבל יש מסה אפס, ולכן הכוח השקול עליו חייב להיות אפס.
 
-109. **Q:** Can a rope push?
-   **A:** No, a rope can only pull (tension ≥ 0)
-   **Why:** Pushed from its ends, a rope just goes slack. \(T = 0\) is the sign that it did.
+109. **Q:** האם חבל יכול לדחוף?
+   **A:** לא, חבל יכול רק למשוך (המתיחות אף פעם לא שלילית)
+   **Why:** חבל שדוחפים אותו מהקצוות פשוט מתרפה. \(T = 0\) הוא הסימן שזה קרה.
 
-110. **Q:** Hooke's law (spring force)?
+110. **Q:** חוק הוק (Hooke's law) (כוח הקפיץ)?
    **A:** \(F = -k\,\Delta l\)
-   **Why:** Valid for small deformations. The minus sign: the force opposes the deformation.
+   **Why:** תקף לעיוותים קטנים. סימן המינוס: הכוח מתנגד לעיוות.
 
-111. **Q:** In \(F = -k\Delta l\), what is \(\Delta l\)?
-   **A:** The change in length from the spring's rest (natural) length
-   **Why:** Not the spring's length itself.
+111. **Q:** ב-\(F = -k\Delta l\), מהו \(\Delta l\)?
+   **A:** השינוי באורך ביחס לאורך הרפוי (הטבעי) של הקפיץ
+   **Why:** לא אורך הקפיץ עצמו.
 
-112. **Q:** Units of the spring constant \(k\)?
-   **A:** N/m
-   **Why:** \(k = F/\Delta l\): force per length.
+112. **Q:** היחידות של קבוע הקפיץ \(k\)?
+   **A:** ניוטון למטר
+   **Why:** \(k = F/\Delta l\): כוח ליחידת אורך.
 
-113. **Q:** Two springs in SERIES: \(k_{\text{eff}}\)?
+113. **Q:** שני קפיצים בטור: \(k_{\text{eff}}\)?
    **A:** \(k_{\text{eff}} = \dfrac{k_1k_2}{k_1 + k_2}\)
-   **Why:** Same force through both, so the stretches add: \(\frac{1}{k_{\text{eff}}} = \frac{1}{k_1} + \frac{1}{k_2}\).
+   **Why:** אותו כוח עובר דרך שניהם, ולכן ההתארכויות מתחברות: \(\frac{1}{k_{\text{eff}}} = \frac{1}{k_1} + \frac{1}{k_2}\).
 
-114. **Q:** Two springs in PARALLEL: \(k_{\text{eff}}\)?
+114. **Q:** שני קפיצים במקביל: \(k_{\text{eff}}\)?
    **A:** \(k_{\text{eff}} = k_1 + k_2\)
-   **Why:** Same stretch for both, so the forces add.
+   **Why:** אותה התארכות לשניהם, ולכן הכוחות מתחברים.
 
-115. **Q:** Springs in series: is \(k_{\text{eff}}\) bigger or smaller than each \(k\)?
-   **A:** Smaller than both
-   **Why:** Two springs in a row stretch more for the same force: softer.
+115. **Q:** קפיצים בטור: האם \(k_{\text{eff}}\) גדול או קטן מכל \(k\) בנפרד?
+   **A:** קטן משניהם
+   **Why:** שני קפיצים זה אחרי זה מתארכים יותר תחת אותו כוח: רכים יותר.
 
-116. **Q:** Mass on a spring: angular frequency?
+116. **Q:** מסה על קפיץ: התדירות הזוויתית?
    **A:** \(\omega = \sqrt{k/m}\)
-   **Why:** From \(m\ddot x = -kx\).
+   **Why:** מתוך \(m\ddot x = -kx\).
 
-117. **Q:** Vertical spring with a hanging mass: equilibrium stretch?
+117. **Q:** קפיץ אנכי עם מסה תלויה: ההתארכות בשיווי משקל?
    **A:** \(\Delta l = mg/k\)
-   **Why:** At equilibrium \(k\Delta l = mg\).
+   **Why:** בשיווי משקל \(k\Delta l = mg\).
 
-118. **Q:** Does gravity change \(\omega\) of a vertical spring-mass?
-   **A:** No, it only shifts the equilibrium point
-   **Why:** Measured from the new equilibrium, the \(mg\) term cancels and \(m\ddot y = -ky\) is left.
+118. **Q:** האם הכבידה משנה את \(\omega\) של מערכת קפיץ-מסה אנכית?
+   **A:** לא, היא רק מזיזה את נקודת שיווי המשקל
+   **Why:** כשמודדים מנקודת שיווי המשקל החדשה, האיבר \(mg\) מתבטל ונשאר \(m\ddot y = -ky\).
 
-119. **Q:** Period from angular frequency?
+119. **Q:** זמן המחזור מתוך התדירות הזוויתית?
    **A:** \(T = \dfrac{2\pi}{\omega}\)
-   **Why:** \(\omega\) is in rad/s and one cycle is \(2\pi\) rad.
+   **Why:** \(\omega\) נמדדת ברדיאנים לשנייה, ומחזור אחד הוא \(2\pi\) רדיאנים.
 
-120. **Q:** Static friction?
+120. **Q:** חיכוך סטטי (static friction)?
    **A:** \(f_s \le \mu_s N\)
-   **Why:** It takes whatever value prevents sliding, up to a maximum.
+   **Why:** הוא מקבל בדיוק את הערך שנדרש כדי למנוע החלקה, עד ערך מקסימלי.
 
-121. **Q:** When does static friction equal \(\mu_s N\)?
-   **A:** Only at the verge of slipping
-   **Why:** Below that, it equals whatever is needed to prevent sliding; you find it from Newton's 2nd law.
+121. **Q:** מתי החיכוך הסטטי שווה ל-\(\mu_s N\)?
+   **A:** רק כשהגוף על סף החלקה
+   **Why:** מתחת לזה הוא שווה למה שנדרש כדי למנוע החלקה; מוצאים אותו מהחוק השני של ניוטון.
 
-122. **Q:** Kinetic friction?
+122. **Q:** חיכוך קינטי (kinetic friction)?
    **A:** \(f_k = \mu_k N\)
-   **Why:** For surfaces sliding on each other.
+   **Why:** למשטחים שמחליקים זה על זה.
 
-123. **Q:** Usually, which is bigger: \(\mu_s\) or \(\mu_k\)?
-   **A:** \(\mu_s\) (typically \(\mu_k \lt  \mu_s\))
-   **Why:** It's harder to start sliding than to keep sliding.
+123. **Q:** בדרך כלל, מה גדול יותר: \(\mu_s\) או \(\mu_k\)?
+   **A:** \(\mu_s\); בדרך כלל \(\mu_k \lt  \mu_s\)
+   **Why:** קשה יותר להתחיל להחליק מאשר להמשיך להחליק.
 
-124. **Q:** Direction of friction?
-   **A:** Opposite to the relative motion (or the tendency to move) between the surfaces
+124. **Q:** כיוון החיכוך?
+   **A:** מנוגד לתנועה היחסית (או לנטייה לנוע) בין המשטחים
 
-125. **Q:** Block resting on a slope (no other forces): static friction?
-   **A:** \(f_s = mg\sin\alpha\), up the slope
-   **Why:** It must cancel the gravity component along the slope.
+125. **Q:** גוש נח על מדרון (בלי כוחות נוספים): החיכוך הסטטי?
+   **A:** \(f_s = mg\sin\alpha\), במעלה המדרון
+   **Why:** הוא חייב לבטל את רכיב הכבידה לאורך המדרון.
 
-126. **Q:** Steepest slope a block can rest on without sliding?
+126. **Q:** המדרון התלול ביותר שגוש יכול לנוח עליו בלי להחליק?
    **A:** \(\tan\alpha_{\max} = \mu_s\)
-   **Why:** At the limit \(mg\sin\alpha = \mu_s mg\cos\alpha\).
+   **Why:** בגבול \(mg\sin\alpha = \mu_s mg\cos\alpha\).
 
-127. **Q:** Block sliding DOWN a slope with kinetic friction: the two equations?
-   **A:** Along: \(mg\sin\alpha - \mu_k N = ma\). Perpendicular: \(N = mg\cos\alpha\)
-   **Why:** Friction points up the slope because the block moves down. Solve the second one for \(N\) first.
+127. **Q:** גוש מחליק במורד מדרון עם חיכוך קינטי: שתי המשוואות?
+   **A:** לאורך המדרון: \(mg\sin\alpha - \mu_k N = ma\). בניצב: \(N = mg\cos\alpha\)
+   **Why:** החיכוך מכוון במעלה המדרון כי הגוש נע למטה. פותרים קודם את השנייה עבור \(N\).
 
-128. **Q:** Linear drag (viscous) force?
+128. **Q:** כוח גרר ליניארי (צמיגי) (linear drag)?
    **A:** \(\vec f = -\beta\vec v\)
-   **Why:** Opposes the velocity and grows with speed.
+   **Why:** מתנגד למהירות וגדל עם גודל המהירות.
 
-129. **Q:** Terminal velocity: what condition defines it?
-   **A:** Net force = 0, so \(a = 0\)
-   **Why:** Drag has grown until it balances the other forces.
+129. **Q:** מהירות סופית (terminal velocity): איזה תנאי מגדיר אותה?
+   **A:** הכוח השקול הוא אפס, ולכן \(a = 0\)
+   **Why:** הגרר גדל עד שהוא מאזן את הכוחות האחרים.
 
-130. **Q:** Buoyancy force?
-   **A:** \(F_B = \rho V g\), upward
-   **Why:** \(\rho\) = density of the FLUID, \(V\) = submerged volume of the body.
+130. **Q:** כוח הציפה (buoyancy)?
+   **A:** \(F_B = \rho V g\), כלפי מעלה
+   **Why:** \(\rho\) היא הצפיפות של הזורם (נוזל או גז) ולא של הגוף; \(V\) הוא נפח החלק השקוע של הגוף.
 
-131. **Q:** How do you decide whether a block will start to slide?
-   **A:** Assume it doesn't, compute the static friction needed, and compare it with \(\mu_s N\)
-   **Why:** If the needed friction is larger than \(\mu_s N\), it slides, and the friction becomes \(\mu_k N\).
+131. **Q:** איך מחליטים אם גוש יתחיל להחליק?
+   **A:** מניחים שלא, מחשבים את החיכוך הסטטי הדרוש ומשווים אותו ל-\(\mu_s N\)
+   **Why:** אם החיכוך הדרוש גדול מ-\(\mu_s N\), הגוש מחליק, והחיכוך הופך ל-\(\mu_k N\).
 
-132. **Q:** The direction of static friction is unknown: what do you do?
-   **A:** Pick a direction; a negative result means it points the other way
-   **Why:** Static friction adjusts itself, so its direction comes out of the equations.
+132. **Q:** הכיוון של החיכוך הסטטי לא ידוע: מה עושים?
+   **A:** בוחרים כיוון; תוצאה שלילית אומרת שהוא בכיוון ההפוך
+   **Why:** החיכוך הסטטי מתאים את עצמו, ולכן הכיוון שלו יוצא מהמשוואות.
 
-133. **Q:** Rope wrapped around a fixed post (friction coefficient \(\mu\)) by a total angle \(\theta\), about to slip: ratio of the two tensions?
-   **A:** \(\dfrac{T_{\text{big}}}{T_{\text{small}}} = e^{\mu\theta}\), \(\theta\) in radians
-   **Why:** A short piece \(d\theta\) is pressed onto the post by \(N = T\,d\theta\), so friction lets the tension grow by \(dT = \mu T\,d\theta\). That's why a few turns of rope hold a ship.
+133. **Q:** חבל כרוך סביב עמוד קבוע עם מקדם חיכוך \(\mu\), בזווית כוללת \(\theta\), והוא על סף החלקה: היחס בין שתי המתיחויות?
+   **A:** \(\dfrac{T_{\text{big}}}{T_{\text{small}}} = e^{\mu\theta}\), כאשר \(\theta\) ברדיאנים
+   **Why:** קטע קצר \(d\theta\) נלחץ אל העמוד בכוח \(N = T\,d\theta\), ולכן החיכוך מאפשר למתיחות לגדול ב-\(dT = \mu T\,d\theta\). זו הסיבה שכמה ליפופים של חבל מחזיקים ספינה.
 
-134. **Q:** Uniform rope (mass \(M\), length \(L\)) hanging at rest from its top: tension at height \(y\) above the bottom end?
+134. **Q:** חבל אחיד במסה \(M\) ובאורך \(L\) תלוי במנוחה מהקצה העליון שלו: המתיחות בגובה \(y\) מעל הקצה התחתון?
    **A:** \(T = Mg\,\dfrac{y}{L}\)
-   **Why:** That point holds up the rope below it, of mass \(M\frac{y}{L}\). So a rope with mass does NOT have the same tension everywhere.
+   **Why:** הנקודה הזאת מחזיקה את החבל שמתחתיה, שמסתו \(M\frac{y}{L}\). לכן בחבל בעל מסה המתיחות אינה שווה בכל מקום.
 
-135. **Q:** Newton's law of gravitation: force on \(m_2\) from \(m_1\)?
-   **A:** \(\vec F = -\dfrac{Gm_1m_2}{r^2}\,\hat r\), with \(\hat r\) pointing from \(m_1\) to \(m_2\)
-   **Why:** The minus sign makes it attractive. \(G \approx 6.67\times10^{-11}\,\mathrm{N\,m^2/kg^2}\).
+135. **Q:** חוק הכבידה של ניוטון (Newton's law of gravitation): הכוח על \(m_2\) מצד \(m_1\)?
+   **A:** \(\vec F = -\dfrac{Gm_1m_2}{r^2}\,\hat r\), כאשר \(\hat r\) מצביע מ-\(m_1\) אל \(m_2\)
+   **Why:** סימן המינוס הופך את הכוח למושך. \(G \approx 6.67\times10^{-11}\,\mathrm{N\,m^2/kg^2}\).
 
-136. **Q:** Surface gravity \(g\) of a planet of mass \(M\) and radius \(R\)?
+136. **Q:** תאוצת הכובד \(g\) על פני כוכב לכת במסה \(M\) וברדיוס \(R\)?
    **A:** \(g = \dfrac{GM}{R^2}\)
-   **Why:** The weight \(mg\) is the gravitational force \(\frac{GMm}{R^2}\), so \(m\) cancels. Earth's numbers give about \(9.8\,\mathrm{m/s^2}\).
+   **Why:** המשקל \(mg\) הוא כוח הכבידה \(\frac{GMm}{R^2}\), ולכן \(m\) מתבטלת. המספרים של כדור הארץ נותנים בערך \(9.8\,\mathrm{m/s^2}\).
 
-137. **Q:** Gravity of a uniform spherical shell (or uniform sphere) on a mass OUTSIDE it?
-   **A:** As if all its mass were a point at the center
-   **Why:** Newton's shell theorem. It also holds for a sphere whose density depends only on the distance from the center.
+137. **Q:** כוח הכבידה של קליפה כדורית אחידה (או של כדור אחיד) על מסה מחוץ לה?
+   **A:** כאילו כל המסה שלה מרוכזת בנקודה במרכז
+   **Why:** משפט הקליפה (shell theorem) של ניוטון. הוא נכון גם לכדור שהצפיפות שלו תלויה רק במרחק מהמרכז.
 
-138. **Q:** Gravity of a uniform spherical shell on a mass INSIDE it?
-   **A:** Zero, anywhere inside
-   **Why:** The near part of the shell is closer but smaller; the far part is farther but bigger. The pulls cancel exactly.
+138. **Q:** כוח הכבידה של קליפה כדורית אחידה על מסה בתוכה?
+   **A:** אפס, בכל מקום בתוכה
+   **Why:** החלק הקרוב של הקליפה קרוב יותר אבל קטן יותר; החלק הרחוק רחוק יותר אבל גדול יותר. המשיכות מתבטלות בדיוק.
 
-139. **Q:** Inside a uniform solid sphere (mass \(M\), radius \(R\)), at distance \(r\) from the center: gravitational force on \(m\)?
-   **A:** \(F = \dfrac{GMm}{R^3}\,r\), toward the center
-   **Why:** Only the mass inside radius \(r\), \(M\frac{r^3}{R^3}\), pulls; the shells outside give zero. The force grows linearly with \(r\), like a spring.
+139. **Q:** בתוך כדור מלא אחיד במסה \(M\) וברדיוס \(R\), במרחק \(r\) מהמרכז: כוח הכבידה על \(m\)?
+   **A:** \(F = \dfrac{GMm}{R^3}\,r\), כלפי המרכז
+   **Why:** רק המסה שבתוך הרדיוס \(r\), כלומר \(M\frac{r^3}{R^3}\), מושכת; הקליפות שבחוץ נותנות אפס. הכוח גדל ליניארית עם \(r\), כמו בקפיץ.
 
-140. **Q:** Gravity at a small height \(h\) above the surface (\(h \ll R\))?
+140. **Q:** תאוצת הכובד בגובה קטן \(h\) מעל פני השטח, כאשר \(h \ll R\)?
    **A:** \(g(h) \approx g\left(1 - \dfrac{2h}{R}\right)\)
-   **Why:** \(\frac{GM}{(R+h)^2} = \frac{g}{(1 + h/R)^2}\), and \((1+x)^{-2} \approx 1 - 2x\) for small \(x\).
+   **Why:** \(\frac{GM}{(R+h)^2} = \frac{g}{(1 + h/R)^2}\), ו-\((1+x)^{-2} \approx 1 - 2x\) עבור \(x\) קטן.
 
-141. **Q:** Quadratic drag \(f = Cv^2\) (fast motion through air): terminal speed when falling?
+141. **Q:** גרר ריבועי \(f = Cv^2\) (תנועה מהירה באוויר): המהירות הסופית בנפילה?
    **A:** \(v_t = \sqrt{\dfrac{mg}{C}}\)
-   **Why:** At terminal speed the drag balances the weight: \(Cv_t^2 = mg\). Linear drag fits slow, small bodies; \(v^2\) drag fits most everyday objects in air.
+   **Why:** במהירות הסופית הגרר מאזן את המשקל: \(Cv_t^2 = mg\). גרר ליניארי מתאים לגופים קטנים ואיטיים; גרר \(v^2\) מתאים לרוב החפצים היומיומיים באוויר.
 
 ## 07 Pulleys and constraints
 
-142. **Q:** "Ideal pulley" means?
-   **A:** Massless and frictionless
-   **Why:** Then it only redirects the rope: the tension is the same on both sides.
+142. **Q:** מה פירוש "גלגלת אידיאלית" (ideal pulley)?
+   **A:** חסרת מסה וללא חיכוך
+   **Why:** אז היא רק משנה את כיוון החבל: המתיחות זהה משני הצדדים.
 
-143. **Q:** Ideal pulley: tension on its two sides?
-   **A:** Equal
-   **Why:** Rope massless and pulley ideal, so the pulley only changes the rope's direction.
+143. **Q:** גלגלת אידיאלית: המתיחות משני צדיה?
+   **A:** שווה
+   **Why:** החבל חסר מסה והגלגלת אידיאלית, ולכן הגלגלת רק משנה את כיוון החבל.
 
-144. **Q:** Massless movable pulley with a rope of tension \(T\) wrapped under it (both segments parallel): force needed to hold it?
+144. **Q:** גלגלת נעה חסרת מסה, וחבל במתיחות \(T\) כרוך מתחתיה (שני קטעי החבל מקבילים): הכוח הדרוש כדי להחזיק אותה?
    **A:** \(2T\)
-   **Why:** Two rope segments pull on it; a massless body must have zero net force.
+   **Why:** שני קטעי חבל מושכים אותה; לגוף חסר מסה חייב להיות כוח שקול אפס.
 
-145. **Q:** In a pulley problem, you have fewer equations than unknowns. What's usually missing?
-   **A:** The rope-length constraint
-   **Why:** Rope length is constant; differentiate it twice to relate the accelerations.
+145. **Q:** בבעיית גלגלות יש פחות משוואות מנעלמים. מה בדרך כלל חסר?
+   **A:** אילוץ אורך החבל
+   **Why:** אורך החבל קבוע; גוזרים אותו פעמיים כדי לקשר בין התאוצות.
 
-146. **Q:** Inextensible rope: what does it give you?
-   **A:** A relation between the accelerations of the bodies it connects
-   **Why:** Its total length is fixed, so the displacements of the bodies are tied together.
+146. **Q:** חבל שאינו מתארך: מה הוא נותן?
+   **A:** קשר בין התאוצות של הגופים שהוא מחבר
+   **Why:** האורך הכולל שלו קבוע, ולכן ההעתקים של הגופים קשורים זה לזה.
 
-147. **Q:** Atwood machine (\(m_1 \gt m_2\), ideal pulley): the two equations?
-   **A:** \(m_1g - T = m_1a\) and \(T - m_2g = m_2a\)
-   **Why:** Same \(T\) and same \(a\) for both (one rope). Add the equations and \(T\) cancels.
+147. **Q:** מכונת אטווד (Atwood machine) (\(m_1 \gt m_2\), גלגלת אידיאלית): שתי המשוואות?
+   **A:** \(m_1g - T = m_1a\) וגם \(T - m_2g = m_2a\)
+   **Why:** אותה \(T\) ואותה \(a\) לשתי המסות (חבל אחד). מחברים את המשוואות, ו-\(T\) מתבטלת.
 
-148. **Q:** Atwood machine: once you have \(a\), how do you get \(T\)?
-   **A:** Put \(a\) back into either mass's equation
-   **Why:** Both give the same \(T\), so using the other one is a free check.
+148. **Q:** מכונת אטווד: אחרי שמצאנו את \(a\), איך מקבלים את \(T\)?
+   **A:** מציבים את \(a\) בחזרה במשוואה של אחת משתי המסות
+   **Why:** שתיהן נותנות אותה \(T\), ולכן השימוש בשנייה הוא בדיקה בחינם.
 
-149. **Q:** Atwood with \(m_1 \gt  m_2\): how does \(T\) compare to \(m_1g\) and \(m_2g\)?
+149. **Q:** מכונת אטווד עם \(m_1 \gt  m_2\): איך \(T\) בהשוואה ל-\(m_1g\) ול-\(m_2g\)?
    **A:** \(m_2 g \lt  T \lt  m_1 g\)
-   **Why:** \(m_1\) accelerates down, so \(T \lt  m_1g\). \(m_2\) accelerates up, so \(T \gt  m_2g\).
+   **Why:** \(m_1\) מואצת כלפי מטה, ולכן \(T \lt  m_1g\). \(m_2\) מואצת כלפי מעלה, ולכן \(T \gt  m_2g\).
 
-150. **Q:** Block \(m_1\) on a frictionless table pulled by hanging \(m_2\): the two equations?
-   **A:** Table block: \(T = m_1a\). Hanging block: \(m_2g - T = m_2a\)
-   **Why:** Same \(T\) and \(a\) (one rope). On the table, \(N\) and \(m_1g\) cancel, so only \(T\) is left horizontally.
+150. **Q:** גוש \(m_1\) על שולחן ללא חיכוך, נמשך על ידי גוש תלוי \(m_2\): שתי המשוואות?
+   **A:** הגוש שעל השולחן: \(T = m_1a\). הגוש התלוי: \(m_2g - T = m_2a\)
+   **Why:** אותה \(T\) ואותה \(a\) (חבל אחד). על השולחן \(N\) ו-\(m_1g\) מבטלים זה את זה, כך שבכיוון האופקי נשאר רק \(T\).
 
-151. **Q:** Trick for one rope connecting several bodies?
-   **A:** Choose each body's positive direction along the rope's motion, so all share the same \(a\)
-   **Why:** Otherwise one body gets \(+a\) and another \(-a\), an easy place for a sign mistake.
+151. **Q:** טריק לחבל אחד שמחבר כמה גופים?
+   **A:** בוחרים לכל גוף כיוון חיובי בכיוון תנועת החבל, כך שלכולם אותה \(a\)
+   **Why:** אחרת גוף אחד מקבל \(+a\) וגוף אחר מקבל \(-a\), מקום קל לטעות בסימן.
 
-152. **Q:** Movable pulley: how do you get the relation between the accelerations?
-   **A:** Write the rope's length in terms of the positions, then differentiate twice
-   **Why:** The length is constant, so its second derivative is zero. The signs come out automatically.
+152. **Q:** גלגלת נעה: איך מקבלים את הקשר בין התאוצות?
+   **A:** כותבים את אורך החבל בעזרת המיקומים, ואז גוזרים פעמיים
+   **Why:** האורך קבוע, ולכן הנגזרת השנייה שלו אפס. הסימנים יוצאים מעצמם.
 
-153. **Q:** Block on a frictionless wedge that can itself slide on a frictionless floor: which equation is easy to forget?
-   **A:** The constraint: relative to the wedge, the block moves along the wedge's surface
-   **Why:** \(\vec a_{\text{block}} = \vec A_{\text{wedge}} + \vec a_{\text{rel}}\), with \(\vec a_{\text{rel}}\) along the slope. The block's normal force pushes the wedge, so the wedge does not stay put.
+153. **Q:** גוש על טריז ללא חיכוך, כשהטריז עצמו יכול להחליק על רצפה ללא חיכוך: איזו משוואה קל לשכוח?
+   **A:** האילוץ: ביחס לטריז, הגוש נע לאורך פני הטריז
+   **Why:** \(\vec a_{\text{block}} = \vec A_{\text{wedge}} + \vec a_{\text{rel}}\), כאשר \(\vec a_{\text{rel}}\) בכיוון השיפוע. הכוח הנורמלי של הגוש דוחף את הטריז, ולכן הטריז לא נשאר במקומו.
 
 ## 08 Circular motion
 
-154. **Q:** Uniform circular motion: acceleration size and direction?
-   **A:** \(a = \dfrac{v^2}{r} = \omega^2 r\), toward the center
-   **Why:** The speed is constant, but the direction of the velocity keeps turning toward the center.
+154. **Q:** תנועה מעגלית קצובה (uniform circular motion): גודל התאוצה וכיוונה?
+   **A:** \(a = \dfrac{v^2}{r} = \omega^2 r\), לכיוון המרכז
+   **Why:** גודל המהירות קבוע, אבל כיוון המהירות מסתובב כל הזמן לכיוון המרכז.
 
-155. **Q:** Speed on a circle from angular velocity?
+155. **Q:** גודל המהירות במעגל מתוך המהירות הזוויתית?
    **A:** \(v = \omega r\)
-   **Why:** Arc length is \(r\varphi\); differentiate.
+   **Why:** אורך הקשת הוא \(r\varphi\); גוזרים.
 
-156. **Q:** Circular motion (\(r\) constant): velocity vector with unit vectors?
+156. **Q:** תנועה מעגלית (\(r\) קבוע): וקטור המהירות בעזרת וקטורי יחידה?
    **A:** \(\vec v = r\dot\theta\,\hat\theta = r\omega\,\hat\theta\)
-   **Why:** Set \(\dot r = 0\) in \(\vec v = \dot r\hat r + r\dot\theta\hat\theta\). The velocity has no \(\hat r\) part: it is always tangent to the circle.
+   **Why:** מציבים \(\dot r = 0\) ב-\(\vec v = \dot r\hat r + r\dot\theta\hat\theta\). למהירות אין רכיב \(\hat r\): היא תמיד משיקה למעגל.
 
-157. **Q:** Circular motion (\(r\) constant): acceleration vector with unit vectors?
+157. **Q:** תנועה מעגלית (\(r\) קבוע): וקטור התאוצה בעזרת וקטורי יחידה?
    **A:** \(\vec a = -r\dot\theta^2\,\hat r + r\ddot\theta\,\hat\theta\)
-   **Why:** Set \(\dot r = \ddot r = 0\) in the general polar \(\vec a\). The \(\hat r\) part turns the velocity; the \(\hat\theta\) part changes the speed.
+   **Why:** מציבים \(\dot r = \ddot r = 0\) בביטוי הקוטבי הכללי של \(\vec a\). החלק בכיוון \(\hat r\) מסובב את המהירות; החלק בכיוון \(\hat\theta\) משנה את גודל המהירות.
 
-158. **Q:** Uniform circular motion: acceleration vector with unit vectors?
+158. **Q:** תנועה מעגלית קצובה: וקטור התאוצה בעזרת וקטורי יחידה?
    **A:** \(\vec a = -\omega^2 r\,\hat r\)
-   **Why:** Constant speed means \(\ddot\theta = 0\), so only the \(\hat r\) part is left. The minus sign is how "toward the center" shows up in the math.
+   **Why:** גודל מהירות קבוע פירושו \(\ddot\theta = 0\), ולכן נשאר רק החלק בכיוון \(\hat r\). סימן המינוס הוא האופן שבו "כלפי המרכז" מופיע במתמטיקה.
 
-159. **Q:** Uniform circular motion, origin at the center: \(\vec a\) in terms of the position \(\vec r\)?
+159. **Q:** תנועה מעגלית קצובה, ראשית הצירים במרכז: \(\vec a\) כפונקציה של המיקום \(\vec r\)?
    **A:** \(\vec a = -\omega^2\,\vec r\)
-   **Why:** \(\vec r = r\hat r\), so \(-\omega^2 r\hat r = -\omega^2\vec r\). Each of \(x\) and \(y\) obeys \(\ddot x = -\omega^2 x\), like SHM.
+   **Why:** \(\vec r = r\hat r\), ולכן \(-\omega^2 r\hat r = -\omega^2\vec r\). כל אחד מ-\(x\) ומ-\(y\) מקיים \(\ddot x = -\omega^2 x\), כמו בתנועה הרמונית פשוטה.
 
-160. **Q:** Counterclockwise circular motion: unit vector of \(\vec v\) in \(\hat\imath, \hat\jmath\)?
+160. **Q:** תנועה מעגלית נגד כיוון השעון: וקטור היחידה של \(\vec v\) בעזרת \(\hat\imath, \hat\jmath\)?
    **A:** \(\hat v = \hat\theta = -\sin\theta\,\hat\imath + \cos\theta\,\hat\jmath\)
-   **Why:** The velocity is tangent to the circle, along \(\hat\theta\). Clockwise (\(\dot\theta \lt 0\)) flips it: \(\hat v = -\hat\theta\).
+   **Why:** המהירות משיקה למעגל, בכיוון \(\hat\theta\). בתנועה עם כיוון השעון, כלומר \(\dot\theta \lt 0\), הכיוון מתהפך: \(\hat v = -\hat\theta\).
 
-161. **Q:** Uniform circular motion: unit vector of \(\vec a\) in \(\hat\imath, \hat\jmath\)?
+161. **Q:** תנועה מעגלית קצובה: וקטור היחידה של \(\vec a\) בעזרת \(\hat\imath, \hat\jmath\)?
    **A:** \(\hat a = -\hat r = -\cos\theta\,\hat\imath - \sin\theta\,\hat\jmath\)
-   **Why:** The acceleration points to the center, opposite \(\hat r\), in either direction of motion. If the speed changes, \(\vec a\) tilts and this no longer holds.
+   **Why:** התאוצה מכוונת למרכז, הפוך ל-\(\hat r\), בכל אחד משני כיווני התנועה. אם גודל המהירות משתנה, \(\vec a\) נוטה, וזה כבר לא מתקיים.
 
-162. **Q:** Is the "centripetal force" a new kind of force?
-   **A:** No: it's the net inward part of the real forces
-   **Why:** Tension, normal force, friction or gravity supply it. Never add it as an extra arrow.
+162. **Q:** האם "הכוח הצנטריפטלי" הוא סוג חדש של כוח?
+   **A:** לא: זה הרכיב כלפי פנים של שקול הכוחות האמיתיים
+   **Why:** מתיחות, כוח נורמלי, חיכוך או כבידה מספקים אותו. אף פעם לא מוסיפים אותו כחץ נוסף.
 
-163. **Q:** Bead on a hoop of radius \(R\) spinning about its vertical diameter: radius of the bead's circle?
-   **A:** \(R\sin\theta\) (not \(R\))
-   **Why:** The bead circles the vertical axis; its distance from that axis is \(R\sin\theta\).
+163. **Q:** חרוז על חישוק ברדיוס \(R\) שמסתובב סביב הקוטר האנכי שלו: מה הרדיוס של המעגל של החרוז?
+   **A:** \(R\sin\theta\), ולא \(R\)
+   **Why:** החרוז מקיף את הציר האנכי; המרחק שלו מהציר הזה הוא \(R\sin\theta\).
 
-164. **Q:** Car on a flat curve: how do you find the max speed without skidding?
-   **A:** Set the needed \(mv^2/r\) equal to the most static friction can give, \(\mu_s mg\)
-   **Why:** Any faster and friction can't supply enough inward force, so the car slides outward.
+164. **Q:** מכונית בעקומה מישורית (לא משופעת): איך מוצאים את המהירות המרבית בלי החלקה?
+   **A:** משווים את ה-\(mv^2/r\) הדרוש למקסימום שהחיכוך הסטטי יכול לתת, \(\mu_s mg\)
+   **Why:** מהר יותר מזה החיכוך לא יכול לספק מספיק כוח כלפי פנים, והמכונית מחליקה החוצה.
 
-165. **Q:** Mass on a string in a vertical circle: how do you find the minimum speed at the top?
-   **A:** Set \(T = 0\) at the top, so gravity alone supplies \(mv^2/R\)
-   **Why:** Any slower and gravity pulls it in more than the circle needs, so the string goes slack.
+165. **Q:** מסה על חוט במעגל אנכי: איך מוצאים את המהירות המינימלית בנקודה העליונה?
+   **A:** מציבים \(T = 0\) בנקודה העליונה, כך שהכבידה לבדה מספקת את \(mv^2/R\)
+   **Why:** לאט יותר מזה הכבידה מושכת פנימה יותר ממה שהמעגל צריך, והחוט מתרופף.
 
-166. **Q:** Circular motion problem: which axis do you choose first?
-   **A:** The radial one, pointing toward the center
-   **Why:** Then the net inward force is \(+mv^2/r\), with no sign mistakes.
+166. **Q:** בעיה של תנועה מעגלית: איזה ציר בוחרים קודם?
+   **A:** את הציר הרדיאלי, שמכוון אל המרכז
+   **Why:** אז הכוח השקול כלפי פנים הוא \(+mv^2/r\), בלי טעויות סימן.
 
-167. **Q:** Radial equation of motion (Newton's 2nd law along the radius)?
+167. **Q:** משוואת התנועה הרדיאלית (החוק השני של ניוטון לאורך הרדיוס)?
    **A:** \(\sum F_{\text{inward}} = \dfrac{mv^2}{r} = m\omega^2 r\)
-   **Why:** Inward forces count positive, outward ones negative.
+   **Why:** כוחות כלפי פנים נספרים כחיוביים, וכוחות כלפי חוץ כשליליים.
 
-168. **Q:** Tangential equation of motion?
+168. **Q:** משוואת התנועה המשיקית?
    **A:** \(\sum F_{\text{tangential}} = ma_t = m\dfrac{dv}{dt}\)
-   **Why:** It changes the speed; the radial equation changes the direction.
+   **Why:** היא משנה את גודל המהירות; המשוואה הרדיאלית משנה את הכיוון.
 
-169. **Q:** Non-uniform circular motion: does the total acceleration point to the center?
-   **A:** No: it's tilted forward (speeding up) or backward (slowing down)
-   **Why:** \(a_r\) points inward and \(a_t\) along the velocity; the total is their vector sum.
+169. **Q:** תנועה מעגלית לא קצובה: האם התאוצה הכוללת מכוונת למרכז?
+   **A:** לא: היא נוטה קדימה (כשהגוף מאיץ) או אחורה (כשהוא מאט)
+   **Why:** \(a_r\) מכוונת פנימה ו-\(a_t\) לאורך המהירות; התאוצה הכוללת היא הסכום הווקטורי שלהן.
 
-170. **Q:** Splitting \(\vec a\) along a curved path: the two parts?
+170. **Q:** פירוק \(\vec a\) לאורך מסלול מעוקל: שני החלקים?
    **A:** \(\vec a = a_t\,\hat t + a_n\,\hat n\)
-   **Why:** \(a_t\): tangential (תאוצה משיקית), along the velocity. \(a_n\): normal (תאוצה נורמלית), perpendicular to it, toward the inside of the curve.
+   **Why:** \(a_t\): תאוצה משיקית (tangential acceleration), לאורך המהירות. \(a_n\): תאוצה נורמלית (normal acceleration), מאונכת למהירות, כלפי פנים העקומה.
 
-171. **Q:** The unit vector \(\hat t\) in \(\vec a = a_t\hat t + a_n\hat n\)?
+171. **Q:** וקטור היחידה \(\hat t\) שמופיע ב-\(\vec a = a_t\hat t + a_n\hat n\)?
    **A:** \(\hat t = \dfrac{\vec v}{|\vec v|}\)
-   **Why:** It points along the velocity, so it is tangent to the path.
+   **Why:** הוא בכיוון המהירות, ולכן משיק למסלול.
 
-172. **Q:** In \(\vec a = a_t\hat t + a_n\hat n\), what does each part do?
-   **A:** \(a_t\) changes the speed; \(a_n\) changes the direction
-   **Why:** \(a_n\) is the centripetal part. On a straight line \(a_n = 0\); at constant speed \(a_t = 0\).
+172. **Q:** ב-\(\vec a = a_t\hat t + a_n\hat n\), מה עושה כל חלק?
+   **A:** \(a_t\) משנה את גודל המהירות; \(a_n\) משנה את הכיוון
+   **Why:** \(a_n\) הוא החלק הצנטריפטלי. בקו ישר \(a_n = 0\); בגודל מהירות קבוע \(a_t = 0\).
 
-173. **Q:** Where does \(\vec a = a_t\hat t + a_n\hat n\) come from?
-   **A:** Write \(\vec v = v\,\hat t\) and differentiate: \(\vec a = \dot v\,\hat t + v\,\dot{\hat t}\)
-   **Why:** \(\hat t\) has constant length 1, so \(\dot{\hat t}\) is perpendicular to it. That second term is the \(a_n\hat n\) part.
+173. **Q:** מאיפה מגיע \(\vec a = a_t\hat t + a_n\hat n\)?
+   **A:** כותבים \(\vec v = v\,\hat t\) וגוזרים: \(\vec a = \dot v\,\hat t + v\,\dot{\hat t}\)
+   **Why:** ל-\(\hat t\) יש אורך קבוע 1, ולכן \(\dot{\hat t}\) מאונך לו. האיבר השני הזה הוא החלק \(a_n\hat n\).
 
-174. **Q:** Tangential acceleration \(a_t\) from \(\vec a\) and \(\vec v\)?
+174. **Q:** התאוצה המשיקית \(a_t\) מתוך \(\vec a\) ו-\(\vec v\)?
    **A:** \(a_t = \dfrac{\vec a\cdot\vec v}{|\vec v|}\)
-   **Why:** It is the projection of \(\vec a\) on the direction of motion. Negative means the body is slowing down.
+   **Why:** זהו ההיטל של \(\vec a\) על כיוון התנועה. ערך שלילי פירושו שהגוף מאט.
 
-175. **Q:** Tangential acceleration \(a_t\) in terms of the speed?
+175. **Q:** התאוצה המשיקית \(a_t\) בעזרת גודל המהירות?
    **A:** \(a_t = \dfrac{d|\vec v|}{dt}\)
-   **Why:** Differentiate \(|\vec v|^2 = \vec v\cdot\vec v\): \(2|\vec v|\frac{d|\vec v|}{dt} = 2\,\vec a\cdot\vec v\).
+   **Why:** גוזרים את \(|\vec v|^2 = \vec v\cdot\vec v\): \(2|\vec v|\frac{d|\vec v|}{dt} = 2\,\vec a\cdot\vec v\).
 
-176. **Q:** Normal acceleration \(a_n\) from \(\vec a\) and \(\vec v\)?
+176. **Q:** התאוצה הנורמלית \(a_n\) מתוך \(\vec a\) ו-\(\vec v\)?
    **A:** \(a_n = \dfrac{|\vec a\times\vec v|}{|\vec v|}\)
-   **Why:** \(|\vec a\times\vec v| = |\vec a||\vec v|\sin\varphi\), and \(|\vec a|\sin\varphi\) is the part of \(\vec a\) perpendicular to \(\vec v\).
+   **Why:** \(|\vec a\times\vec v| = |\vec a||\vec v|\sin\varphi\), ו-\(|\vec a|\sin\varphi\) הוא החלק של \(\vec a\) שמאונך ל-\(\vec v\).
 
-177. **Q:** Normal acceleration \(a_n\) from \(|\vec a|\) and \(a_t\)?
+177. **Q:** התאוצה הנורמלית \(a_n\) מתוך \(|\vec a|\) ו-\(a_t\)?
    **A:** \(a_n = \sqrt{a^2 - a_t^2}\)
-   **Why:** \(a_t\) and \(a_n\) are perpendicular, so \(a^2 = a_t^2 + a_n^2\).
+   **Why:** \(a_t\) ו-\(a_n\) מאונכות זו לזו, ולכן \(a^2 = a_t^2 + a_n^2\).
 
-178. **Q:** Normal acceleration \(a_n\) from the speed and the radius of curvature \(\rho\)?
+178. **Q:** התאוצה הנורמלית \(a_n\) מתוך גודל המהירות ורדיוס העקמומיות \(\rho\)?
    **A:** \(a_n = \dfrac{v^2}{\rho}\)
-   **Why:** \(\rho\) (רדיוס עקמומיות) is the radius of the circle that best fits the path at that point. On a circle \(\rho = r\), giving \(v^2/r\).
+   **Why:** \(\rho\) (רדיוס עקמומיות (radius of curvature)) הוא הרדיוס של המעגל שמתאים הכי טוב למסלול באותה נקודה. על מעגל \(\rho = r\), וזה נותן \(v^2/r\).
 
-179. **Q:** Moving in a circle at constant speed: can the net force be zero?
-   **A:** No: it must be \(mv^2/r\), toward the center
-   **Why:** The velocity keeps changing direction, so there is acceleration.
+179. **Q:** תנועה במעגל בגודל מהירות קבוע: האם הכוח השקול יכול להיות אפס?
+   **A:** לא: הוא חייב להיות \(mv^2/r\), כלפי המרכז
+   **Why:** כיוון המהירות משתנה כל הזמן, ולכן יש תאוצה.
 
-180. **Q:** A ball on a string moves in a circle and the string breaks. Which way does it go?
-   **A:** Along the tangent (straight, in the direction of its velocity at that moment)
-   **Why:** No more inward force, so by Newton's 1st law it keeps its velocity.
+180. **Q:** כדור על חוט נע במעגל והחוט נקרע. לאן הוא ממשיך?
+   **A:** לאורך המשיק (בקו ישר, בכיוון המהירות שהייתה לו באותו רגע)
+   **Why:** אין יותר כוח כלפי פנים, ולכן לפי החוק הראשון של ניוטון הוא שומר על המהירות שלו.
 
-181. **Q:** Period of uniform circular motion?
+181. **Q:** זמן המחזור של תנועה מעגלית קצובה?
    **A:** \(T = \dfrac{2\pi r}{v} = \dfrac{2\pi}{\omega}\)
-   **Why:** One lap is \(2\pi r\) at speed \(v\).
+   **Why:** סיבוב אחד הוא דרך של \(2\pi r\) בגודל מהירות \(v\).
 
-182. **Q:** Mass on a string, horizontal circle on a frictionless table: what supplies the centripetal force?
-   **A:** The tension
-   **Why:** \(N\) and \(mg\) are vertical and cancel.
+182. **Q:** מסה על חוט, מעגל אופקי על שולחן ללא חיכוך: מה מספק את הכוח הצנטריפטלי?
+   **A:** המתיחות
+   **Why:** \(N\) ו-\(mg\) אנכיים ומבטלים זה את זה.
 
-183. **Q:** Bead on a hoop spinning about a vertical axis: what supplies the centripetal force?
-   **A:** The horizontal component of the normal force
-   **Why:** \(\vec N\) lies along the hoop's radius; its horizontal part points toward the rotation axis.
+183. **Q:** חרוז על חישוק שמסתובב סביב ציר אנכי: מה מספק את הכוח הצנטריפטלי?
+   **A:** הרכיב האופקי של הכוח הנורמלי
+   **Why:** \(\vec N\) מכוון לאורך הרדיוס של החישוק; החלק האופקי שלו מכוון אל ציר הסיבוב.
 
-184. **Q:** Car turning on a flat road: what supplies the centripetal force?
-   **A:** Static friction from the road
-   **Why:** It is the only horizontal force on the car; \(N\) and \(mg\) are vertical.
+184. **Q:** מכונית פונה בכביש מישורי: מה מספק את הכוח הצנטריפטלי?
+   **A:** החיכוך הסטטי מהכביש
+   **Why:** זה הכוח האופקי היחיד על המכונית; \(N\) ו-\(mg\) אנכיים.
 
-185. **Q:** Why is it STATIC friction for a turning car (not kinetic)?
-   **A:** The tires don't slide sideways on the road
-   **Why:** If they do slide (skid), it becomes kinetic friction and the car can't hold the curve.
+185. **Q:** למה זה חיכוך סטטי (ולא קינטי) במכונית שפונה?
+   **A:** הצמיגים לא מחליקים הצידה על הכביש
+   **Why:** אם הם כן מחליקים, החיכוך הופך לקינטי והמכונית לא מצליחה להישאר בעקומה.
 
-186. **Q:** Banked curve without friction: what supplies the centripetal force?
-   **A:** The horizontal component of the normal force, \(N\sin\theta\)
-   **Why:** \(\vec N\) is perpendicular to the tilted road, so it leans toward the center of the turn.
+186. **Q:** עקומה משופעת ללא חיכוך: מה מספק את הכוח הצנטריפטלי?
+   **A:** הרכיב האופקי של הכוח הנורמלי, \(N\sin\theta\)
+   **Why:** \(\vec N\) מאונך לכביש הנטוי, ולכן הוא נוטה לכיוון מרכז הפנייה.
 
-187. **Q:** Banked curve without friction: how do you link the angle and the speed?
-   **A:** Vertical: \(N\cos\theta = mg\). Horizontal: \(N\sin\theta = mv^2/r\). Divide them
-   **Why:** Dividing cancels \(N\) and \(m\). At that speed no friction is needed.
+187. **Q:** עקומה משופעת ללא חיכוך: איך מקשרים בין הזווית לגודל המהירות?
+   **A:** אנכית: \(N\cos\theta = mg\). אופקית: \(N\sin\theta = mv^2/r\). מחלקים את שתי המשוואות
+   **Why:** החלוקה מבטלת את \(N\) ואת \(m\). בגודל המהירות הזה לא צריך חיכוך.
 
-188. **Q:** Banked curve without friction: is \(N\) bigger or smaller than \(mg\)?
-   **A:** Bigger: \(N = mg/\cos\theta\)
-   **Why:** Only its vertical part \(N\cos\theta\) balances \(mg\).
+188. **Q:** עקומה משופעת ללא חיכוך: האם \(N\) גדול מ-\(mg\) או קטן ממנו?
+   **A:** גדול: \(N = mg/\cos\theta\)
+   **Why:** רק הרכיב האנכי שלו, \(N\cos\theta\), מאזן את \(mg\).
 
-189. **Q:** Conical pendulum (bob on a string circling below the pivot): what does each part of \(T\) do?
-   **A:** Vertical part balances \(mg\); horizontal part supplies \(mv^2/r\)
-   **Why:** Vertically there is no acceleration; horizontally the bob moves in a circle.
+189. **Q:** מטוטלת קונית (משקולת על חוט שמקיפה מעגל מתחת לנקודת התלייה): מה עושה כל חלק של \(T\)?
+   **A:** החלק האנכי מאזן את \(mg\); החלק האופקי מספק את \(mv^2/r\)
+   **Why:** בכיוון האנכי אין תאוצה; בכיוון האופקי המשקולת נעה במעגל.
 
-190. **Q:** Conical pendulum with string length \(L\) at angle \(\theta\) from the vertical: radius of the circle?
-   **A:** \(r = L\sin\theta\) (not \(L\))
-   **Why:** The radius is the distance from the rotation axis.
+190. **Q:** מטוטלת קונית עם חוט באורך \(L\) בזווית \(\theta\) מהאנך: מה הרדיוס של המעגל?
+   **A:** \(r = L\sin\theta\), ולא \(L\)
+   **Why:** הרדיוס הוא המרחק מציר הסיבוב.
 
-191. **Q:** Conical pendulum and banked curve: what do they have in common?
-   **A:** Same setup: one tilted force (\(T\) or \(N\)), vertical part cancels \(mg\), horizontal part gives \(mv^2/r\)
-   **Why:** So once you've solved one, you've solved the other. Here \(\theta\) is the force's angle from the vertical.
+191. **Q:** מטוטלת קונית ועקומה משופעת: מה משותף להן?
+   **A:** אותו מבנה: כוח נטוי אחד, \(T\) או \(N\); החלק האנכי שלו מבטל את \(mg\), והחלק האופקי נותן \(mv^2/r\)
+   **Why:** לכן מי שפתר אחת, פתר גם את השנייה. כאן \(\theta\) היא הזווית של הכוח מהאנך.
 
-192. **Q:** Vertical circle on a string: tension at the BOTTOM?
+192. **Q:** מעגל אנכי על חוט: המתיחות בנקודה התחתונה?
    **A:** \(T = mg + \dfrac{mv^2}{r}\)
-   **Why:** Inward is up: \(T - mg = mv^2/r\). The tension is largest here.
+   **Why:** כלפי פנים זה כלפי מעלה: \(T - mg = mv^2/r\). המתיחות הגדולה ביותר היא כאן.
 
-193. **Q:** Vertical circle on a string: tension at the TOP?
+193. **Q:** מעגל אנכי על חוט: המתיחות בנקודה העליונה?
    **A:** \(T = \dfrac{mv^2}{r} - mg\)
-   **Why:** Inward is down: \(T + mg = mv^2/r\).
+   **Why:** כלפי פנים זה כלפי מטה: \(T + mg = mv^2/r\).
 
-194. **Q:** Mass on a light ROD in a vertical circle: minimum speed at the top?
-   **A:** Anything above 0
-   **Why:** A rod can push as well as pull. A string can only pull, so it needs \(v \ge \sqrt{gR}\).
+194. **Q:** מסה על מוט קל במעגל אנכי: המהירות המינימלית בנקודה העליונה?
+   **A:** כל מהירות גדולה מאפס
+   **Why:** מוט יכול גם לדחוף וגם למשוך. חוט יכול רק למשוך, ולכן הוא צריך \(v \ge \sqrt{gR}\).
 
-195. **Q:** Car over the top of a hill of radius \(r\): normal force?
-   **A:** \(N = mg - \dfrac{mv^2}{r}\) (feels lighter)
-   **Why:** Inward is down: \(mg - N = mv^2/r\). At \(v^2 = gr\) the car loses contact.
+195. **Q:** מכונית בראש גבעה ברדיוס \(r\): הכוח הנורמלי?
+   **A:** \(N = mg - \dfrac{mv^2}{r}\) (המכונית "מרגישה" קלה יותר)
+   **Why:** כלפי פנים זה כלפי מטה: \(mg - N = mv^2/r\). כאשר \(v^2 = gr\) המכונית מאבדת מגע עם הכביש.
 
-196. **Q:** Car at the bottom of a dip of radius \(r\): normal force?
-   **A:** \(N = mg + \dfrac{mv^2}{r}\) (feels heavier)
-   **Why:** Inward is up: \(N - mg = mv^2/r\).
+196. **Q:** מכונית בתחתית שקע ברדיוס \(r\): הכוח הנורמלי?
+   **A:** \(N = mg + \dfrac{mv^2}{r}\) (המכונית "מרגישה" כבדה יותר)
+   **Why:** כלפי פנים זה כלפי מעלה: \(N - mg = mv^2/r\).
 
-197. **Q:** Should you draw a "centrifugal force" in a free-body diagram?
-   **A:** No, not in an inertial (ground) frame
-   **Why:** Only real forces go in the diagram. The outward "push" you feel in a turning car is your body tending to go straight.
+197. **Q:** האם משרטטים "כוח צנטריפוגלי" בתרשים כוחות?
+   **A:** לא, לא במערכת ייחוס אינרציאלית (הקרקע)
+   **Why:** בתרשים יש רק כוחות אמיתיים. ה"דחיפה" החוצה שמרגישים במכונית שפונה היא הנטייה של הגוף להמשיך ישר.
 
 ## 09 Common mistakes
 
-198. **Q:** On a slope of angle \(\alpha\), what angle does \(\vec N\) make with the vertical?
+198. **Q:** על מדרון בזווית \(\alpha\), איזו זווית יוצר \(\vec N\) עם האנך?
    **A:** \(\alpha\)
-   **Why:** \(\vec N\) ⟂ slope and vertical ⟂ horizontal. Rotating both lines by \(90^\circ\) keeps the angle between them.
+   **Why:** \(\vec N\) מאונך למדרון, והאנך מאונך לאופק. סיבוב של שני הקווים ב-\(90^\circ\) שומר על הזווית ביניהם.
 
-199. **Q:** On a slope of angle \(\alpha\), what angle does \(\vec N\) make with the horizontal?
+199. **Q:** על מדרון בזווית \(\alpha\), איזו זווית יוצר \(\vec N\) עם האופק?
    **A:** \(90^\circ - \alpha\)
-   **Why:** It is \(\alpha\) away from the vertical, and the vertical is \(90^\circ\) from the horizontal.
+   **Why:** הוא סוטה ב-\(\alpha\) מהאנך, והאנך נמצא ב-\(90^\circ\) מהאופק.
 
-200. **Q:** Components of \(\vec N\) on a slope of angle \(\alpha\) (horizontal/vertical axes)?
-   **A:** Vertical: \(N\cos\alpha\). Horizontal: \(N\sin\alpha\).
-   **Why:** Quick test: at \(\alpha = 0\) (flat ground), \(\vec N\) must be fully vertical.
+200. **Q:** הרכיבים של \(\vec N\) על מדרון בזווית \(\alpha\) (צירים אופקי ואנכי)?
+   **A:** אנכי: \(N\cos\alpha\). אופקי: \(N\sin\alpha\).
+   **Why:** בדיקה מהירה: כאשר \(\alpha = 0\) (קרקע מישורית), \(\vec N\) חייב להיות אנכי לגמרי.
 
-201. **Q:** Which component gets \(\cos\)?
-   **A:** The one along the axis the angle is measured FROM
-   **Why:** cos = adjacent side ÷ hypotenuse.
+201. **Q:** איזה רכיב מקבל \(\cos\)?
+   **A:** הרכיב לאורך הציר שממנו מודדים את הזווית
+   **Why:** קוסינוס הוא הניצב שליד הזווית חלקי היתר.
 
-202. **Q:** Fast check that components are right?
-   **A:** Plug in an extreme angle (0 or \(90^\circ\)) and see if the result makes sense
-   **Why:** At angle 0 the component along the reference axis must be the whole vector, and the other one must vanish.
+202. **Q:** בדיקה מהירה שהרכיבים נכונים?
+   **A:** מציבים זווית קיצונית, 0 או \(90^\circ\), ובודקים שהתוצאה הגיונית
+   **Why:** בזווית 0 הרכיב לאורך ציר הייחוס חייב להיות הווקטור כולו, והרכיב השני חייב להתאפס.
 
-203. **Q:** Why tilt the axes along a slope?
-   **A:** \(\vec N\) lies on one axis and \(\vec a\) on the other, so \(N\) drops out of the along-slope equation
-   **Why:** With horizontal and vertical axes, both \(N\) and \(a\) show up in both equations.
+203. **Q:** למה מטים את הצירים לאורך המדרון?
+   **A:** \(\vec N\) נמצא על ציר אחד ו-\(\vec a\) על השני, כך ש-\(N\) נעלם מהמשוואה שלאורך המדרון
+   **Why:** עם צירים אופקי ואנכי, גם \(N\) וגם \(a\) מופיעים בשתי המשוואות.
 
-204. **Q:** Rope over an ideal pulley: is the tension doubled anywhere?
-   **A:** No. Same \(T\) on both sides; \(2T\) only where two segments pull one body
-   **Why:** Example: a movable pulley hanging from two rope segments is pulled up by \(2T\).
+204. **Q:** חבל מעל גלגלת אידיאלית: האם המתיחות מוכפלת במקום כלשהו?
+   **A:** לא. אותה \(T\) משני הצדדים; \(2T\) רק במקום שבו שני קטעי חבל מושכים גוף אחד
+   **Why:** דוגמה: גלגלת נעה שתלויה על שני קטעי חבל נמשכת כלפי מעלה בכוח \(2T\).
 
-205. **Q:** Is the normal force always \(mg\)?
-   **A:** No
-   **Why:** Only if nothing else acts vertically and \(a_y = 0\) (flat ground, no extra forces).
+205. **Q:** האם הכוח הנורמלי תמיד שווה ל-\(mg\)?
+   **A:** לא
+   **Why:** רק אם שום כוח אחר לא פועל בכיוון האנכי וגם \(a_y = 0\) (קרקע מישורית, בלי כוחות נוספים).
 
-206. **Q:** Is static friction always \(\mu_s N\)?
-   **A:** No, only at the verge of slipping; otherwise it's less
-   **Why:** Example: a block resting on a flat table with nothing pushing it has zero friction, not \(\mu_s N\).
+206. **Q:** האם החיכוך הסטטי תמיד שווה ל-\(\mu_s N\)?
+   **A:** לא, רק על סף ההחלקה; אחרת הוא קטן יותר
+   **Why:** דוגמה: לגוש שמונח על שולחן מישורי ושום דבר לא דוחף אותו יש חיכוך אפס, ולא \(\mu_s N\).
 
-207. **Q:** "Find the tension": vector or magnitude?
-   **A:** Plain \(T\) usually means the size; \(\vec T\) means size and direction. If unsure, give both
-   **Why:** The direction is always along the rope, so giving it costs one line.
+207. **Q:** "מצא את המתיחות": וקטור או גודל?
+   **A:** \(T\) לבד בדרך כלל פירושו הגודל; \(\vec T\) פירושו גודל וכיוון. אם לא בטוחים, נותנים את שניהם
+   **Why:** הכיוון תמיד לאורך החבל, אז לציין אותו עולה שורה אחת.
 
-208. **Q:** Is \(\omega\) the same as the frequency \(f\)?
-   **A:** No: \(\omega = 2\pi f\)
-   **Why:** \(\omega\) is in rad/s; \(f\) is in cycles per second (Hz).
+208. **Q:** האם \(\omega\) זהה לתדירות \(f\)?
+   **A:** לא: \(\omega = 2\pi f\)
+   **Why:** \(\omega\) נמדדת ברדיאנים לשנייה; \(f\) נמדדת במחזורים לשנייה (הרץ).
 
-209. **Q:** Does \(\sin\theta \approx \theta\) work in degrees?
-   **A:** No, only in radians
-   **Why:** \(\sin 1^\circ \approx 0.0175\), which is \(1^\circ\) written in radians. It is nowhere near 1.
+209. **Q:** האם \(\sin\theta \approx \theta\) עובד במעלות?
+   **A:** לא, רק ברדיאנים
+   **Why:** \(\sin 1^\circ \approx 0.0175\), וזה בקירוב הערך של \(1^\circ\) ברדיאנים. זה רחוק מאוד מ-1.
 
-210. **Q:** Equal force sizes in a 3rd-law pair even if the bodies' masses differ?
-   **A:** Yes, always
-   **Why:** Their accelerations differ, not their forces.
+210. **Q:** האם גודלי הכוחות בזוג כוחות לפי החוק השלישי שווים גם כשהמסות של הגופים שונות?
+   **A:** כן, תמיד
+   **Why:** התאוצות שלהם שונות, לא הכוחות.
 
-211. **Q:** Is \(a_t\) the same as \(\left|\dfrac{d\vec v}{dt}\right|\)?
-   **A:** No: \(a_t = \dfrac{d|\vec v|}{dt}\) (change of speed); \(\left|\dfrac{d\vec v}{dt}\right|\) is the whole \(|\vec a|\)
-   **Why:** At constant speed on a circle, \(a_t = 0\) but \(|\vec a| = v^2/r\).
+211. **Q:** האם \(a_t\) זהה ל-\(\left|\dfrac{d\vec v}{dt}\right|\)?
+   **A:** לא: \(a_t = \dfrac{d|\vec v|}{dt}\) (השינוי בגודל המהירות); \(\left|\dfrac{d\vec v}{dt}\right|\) הוא כל \(|\vec a|\)
+   **Why:** בתנועה במעגל בגודל מהירות קבוע, \(a_t = 0\) אבל \(|\vec a| = v^2/r\).
 
-212. **Q:** Does friction always oppose a body's motion?
-   **A:** No: it opposes the relative sliding between the two surfaces
-   **Why:** Static friction is what pushes a walking person, or an accelerating car, forward.
+212. **Q:** האם חיכוך תמיד מתנגד לתנועה של הגוף?
+   **A:** לא: הוא מתנגד להחלקה היחסית בין שני המשטחים
+   **Why:** החיכוך הסטטי הוא מה שדוחף קדימה אדם שהולך, או מכונית שמאיצה.
 
-213. **Q:** Two uniform spheres attract with \(F = \dfrac{Gm_1m_2}{r^2}\). What is \(r\)?
-   **A:** The distance between their CENTERS (not between their surfaces)
-   **Why:** By the shell theorem each sphere acts like a point at its center.
+213. **Q:** שני כדורים אחידים נמשכים זה לזה בכוח \(F = \dfrac{Gm_1m_2}{r^2}\). מהו \(r\)?
+   **A:** המרחק בין המרכזים שלהם (לא בין פני השטח שלהם)
+   **Why:** לפי משפט הקליפה כל כדור מתנהג כמו נקודה שנמצאת במרכזו.
 
 ## 10 Momentum and systems (ahead of lectures)
 
-214. **Q:** Momentum?
+214. **Q:** תנע (momentum)?
    **A:** \(\vec p = m\vec v\)
 
-215. **Q:** Impulse (course sheet)?
+215. **Q:** מתקף (impulse) (דף הקורס)?
    **A:** \(\Delta\vec p = \displaystyle\int\vec F\,dt\)
-   **Why:** Integrate \(\vec F = d\vec p/dt\) over time.
+   **Why:** עושים אינטגרל בזמן על \(\vec F = d\vec p/dt\).
 
-216. **Q:** Units of impulse?
+216. **Q:** היחידות של מתקף?
    **A:** \(\mathrm{N\cdot s} = \mathrm{kg\cdot m/s}\)
 
-217. **Q:** Total momentum of a system?
+217. **Q:** התנע הכולל של מערכת?
    **A:** \(\vec P = \sum_i m_i\vec v_i\)
 
-218. **Q:** Newton's 2nd law for a system?
+218. **Q:** החוק השני של ניוטון למערכת?
    **A:** \(\dfrac{d\vec P}{dt} = \sum\vec F_{\text{ext}}\)
-   **Why:** Internal forces cancel in pairs by Newton's 3rd law.
+   **Why:** הכוחות הפנימיים מבטלים זה את זה בזוגות לפי החוק השלישי של ניוטון.
 
-219. **Q:** When is a system's momentum conserved?
-   **A:** When the net EXTERNAL force is zero
-   **Why:** Also per component: no external force along \(x\) means \(P_x\) is conserved.
+219. **Q:** מתי התנע של מערכת נשמר?
+   **A:** כאשר הכוח החיצוני השקול הוא אפס
+   **Why:** גם לפי רכיבים: אם אין כוח חיצוני לאורך \(x\), אז \(P_x\) נשמר.
 
-220. **Q:** Center of mass position?
+220. **Q:** מיקום מרכז המסה (center of mass)?
    **A:** \(\vec R_{cm} = \dfrac{\sum_i m_i\vec r_i}{\sum_i m_i}\)
-   **Why:** A weighted average of the positions: heavier parts count more.
+   **Why:** ממוצע משוקלל של המיקומים: חלקים כבדים יותר נספרים יותר.
 
-221. **Q:** Two masses on a line: center of mass?
-   **A:** \(x_{cm} = \dfrac{m_1x_1 + m_2x_2}{m_1 + m_2}\), closer to the heavier one
-   **Why:** Check: equal masses give the midpoint, \(\frac{x_1 + x_2}{2}\).
+221. **Q:** שתי מסות על קו ישר: מרכז המסה?
+   **A:** \(x_{cm} = \dfrac{m_1x_1 + m_2x_2}{m_1 + m_2}\), קרוב יותר למסה הכבדה
+   **Why:** בדיקה: מסות שוות נותנות את נקודת האמצע, \(\frac{x_1 + x_2}{2}\).
 
-222. **Q:** Velocity of the center of mass?
+222. **Q:** המהירות של מרכז המסה?
    **A:** \(\vec V_{cm} = \dfrac{\vec P}{M}\)
-   **Why:** Differentiate \(\vec R_{cm}\): the numerator becomes \(\sum m_i\vec v_i = \vec P\).
+   **Why:** גוזרים את \(\vec R_{cm}\): המונה הופך ל-\(\sum m_i\vec v_i = \vec P\).
 
-223. **Q:** How does the center of mass move?
+223. **Q:** איך מרכז המסה נע?
    **A:** \(M\vec a_{cm} = \sum\vec F_{\text{ext}}\)
-   **Why:** Like one particle with all the mass and all the external force.
+   **Why:** כמו חלקיק אחד שיש לו את כל המסה וכל הכוח החיצוני.
 
-224. **Q:** A projectile explodes in midair (no air). The center of mass?
-   **A:** Keeps following the original parabola (until a piece hits something)
-   **Why:** The explosion's forces are internal.
+224. **Q:** קליע מתפוצץ באוויר (בלי התנגדות אוויר). מה קורה למרכז המסה?
+   **A:** ממשיך לנוע על הפרבולה המקורית (עד שחלק כלשהו פוגע במשהו)
+   **Why:** הכוחות של הפיצוץ הם כוחות פנימיים.
 
 ## 11 Momentum, center of mass, impulse (K&K 4.1-4.6)
 
-225. **Q:** \(\vec F_{jk}\) in a system of particles?
-   **A:** The force on particle \(j\) exerted by particle \(k\) (an internal force)
-   **Why:** By the 3rd law \(\vec F_{kj} = -\vec F_{jk}\). So when you add the forces on all the particles, the internal ones cancel in pairs.
+225. **Q:** \(\vec F_{jk}\) במערכת של חלקיקים?
+   **A:** הכוח על חלקיק \(j\), שמפעיל עליו חלקיק \(k\) (כוח פנימי)
+   **Why:** לפי החוק השלישי \(\vec F_{kj} = -\vec F_{jk}\). לכן כשמחברים את הכוחות על כל החלקיקים, הכוחות הפנימיים מתבטלים בזוגות.
 
-226. **Q:** What decides whether a force is internal or external?
-   **A:** Which bodies you chose to include in the system
-   **Why:** The rope between two blocks is internal if both blocks are in the system, external if you take one block alone.
+226. **Q:** מה קובע אם כוח הוא פנימי (internal force) או חיצוני (external force)?
+   **A:** אילו גופים בחרנו לכלול במערכת
+   **Why:** החבל בין שני גושים הוא פנימי אם שני הגושים במערכת, וחיצוני אם לוקחים גוש אחד לבד.
 
-227. **Q:** Total momentum is conserved. Is each body's momentum constant?
-   **A:** No, only the sum
-   **Why:** Internal forces move momentum from one body to another; what one gains, the other loses.
+227. **Q:** התנע הכולל נשמר. האם התנע של כל גוף קבוע?
+   **A:** לא, רק הסכום
+   **Why:** כוחות פנימיים מעבירים תנע מגוף לגוף; מה שאחד מרוויח, השני מפסיד.
 
-228. **Q:** Center of mass of a continuous body?
+228. **Q:** מרכז המסה של גוף רציף?
    **A:** \(\vec R_{cm} = \dfrac{1}{M}\displaystyle\int\vec r\,dm\)
-   **Why:** The sum \(\sum m_j\vec r_j\) becomes an integral when the mass is spread out. \(M = \int dm\) is the total mass.
+   **Why:** הסכום \(\sum m_j\vec r_j\) הופך לאינטגרל כשהמסה מפוזרת. \(M = \int dm\) היא המסה הכוללת.
 
-229. **Q:** \(dm\) for a thin rod, a thin sheet, a solid?
-   **A:** Rod: \(dm = \lambda\,dx\) / Sheet: \(dm = \sigma\,dA\) / Solid: \(dm = \rho\,dV\)
-   **Why:** \(\lambda\), \(\sigma\), \(\rho\) are the mass per unit length, per unit area and per unit volume.
+229. **Q:** \(dm\) עבור מוט דק, יריעה דקה, גוף מלא?
+   **A:** מוט: \(dm = \lambda\,dx\) / יריעה: \(dm = \sigma\,dA\) / גוף מלא: \(dm = \rho\,dV\)
+   **Why:** \(\lambda\), \(\sigma\) ו-\(\rho\) הם המסה ליחידת אורך, ליחידת שטח וליחידת נפח, בהתאמה.
 
-230. **Q:** Uniform body of mass \(M\) (length \(L\), area \(A\) or volume \(V\)): \(\lambda\), \(\sigma\) and \(\rho\)?
+230. **Q:** גוף אחיד בעל מסה \(M\), ואורך \(L\), שטח \(A\) או נפח \(V\): מהם \(\lambda\), \(\sigma\) ו-\(\rho\)?
    **A:** \(\lambda = \dfrac{M}{L}\), \(\sigma = \dfrac{M}{A}\), \(\rho = \dfrac{M}{V}\)
-   **Why:** Uniform means the same mass in every piece of the same size, so divide the mass by the length, area or volume.
+   **Why:** אחיד פירושו אותה מסה בכל חתיכה באותו גודל, ולכן מחלקים את המסה באורך, בשטח או בנפח.
 
-231. **Q:** Center-of-mass integral: the key step?
-   **A:** Write \(dm\) in terms of one variable (e.g. \(dm = \lambda\,dx\)) with limits that cover the whole body
-   **Why:** Then \(\int\vec r\,dm\) is an ordinary integral. Find \(M = \int dm\) the same way, or from the density.
+231. **Q:** אינטגרל מרכז המסה: הצעד המרכזי?
+   **A:** כותבים את \(dm\) בעזרת משתנה אחד, למשל \(dm = \lambda\,dx\), עם גבולות שמכסים את כל הגוף
+   **Why:** אז \(\int\vec r\,dm\) הוא אינטגרל רגיל. את \(M = \int dm\) מוצאים באותה דרך, או מהצפיפות.
 
-232. **Q:** How do you compute the vector \(\vec R_{cm}\) in practice?
-   **A:** One component at a time: \(X = \dfrac1M\displaystyle\int x\,dm\), and the same for \(Y\), \(Z\)
-   **Why:** Use symmetry first: often some components are zero without any integral.
+232. **Q:** איך מחשבים בפועל את הווקטור \(\vec R_{cm}\)?
+   **A:** רכיב אחד בכל פעם: \(X = \dfrac1M\displaystyle\int x\,dm\), וכך גם עבור \(Y\) ו-\(Z\)
+   **Why:** קודם משתמשים בסימטריה: לעתים קרובות חלק מהרכיבים הם אפס בלי שום אינטגרל.
 
-233. **Q:** Symmetry shortcut for the center of mass?
-   **A:** If the body AND its density are symmetric about a plane or an axis, the CM lies on it
-   **Why:** Each piece on one side has a mirror piece on the other side, so their contributions across it cancel.
+233. **Q:** קיצור דרך של סימטריה למרכז המסה?
+   **A:** אם הגוף וגם הצפיפות שלו סימטריים ביחס למישור או לציר, מרכז המסה נמצא עליו
+   **Why:** לכל חתיכה בצד אחד יש חתיכת מראה בצד השני, ולכן התרומות שלהן בכיוון הניצב לו מתבטלות.
 
-234. **Q:** Must the center of mass be inside the body?
-   **A:** No: a ring's CM is at its empty center
-   **Why:** The CM is a mass-weighted average position, not a point of material.
+234. **Q:** האם מרכז המסה חייב להיות בתוך הגוף?
+   **A:** לא: מרכז המסה של טבעת נמצא במרכז הריק שלה
+   **Why:** מרכז המסה הוא מיקום ממוצע משוקלל לפי מסה, לא נקודה של חומר.
 
-235. **Q:** Center of mass of a body made of several parts?
-   **A:** Treat each part as a point mass at its own CM: \(\vec R_{cm} = \dfrac{\sum M_i\vec R_i}{\sum M_i}\)
-   **Why:** \(M_i\), \(\vec R_i\): mass and CM of part \(i\). The integral over the whole body splits into one integral per part.
+235. **Q:** מרכז המסה של גוף שבנוי מכמה חלקים?
+   **A:** מתייחסים לכל חלק כמסה נקודתית במרכז המסה שלו: \(\vec R_{cm} = \dfrac{\sum M_i\vec R_i}{\sum M_i}\)
+   **Why:** \(M_i\), \(\vec R_i\): המסה ומרכז המסה של חלק \(i\). האינטגרל על כל הגוף מתפרק לאינטגרל אחד לכל חלק.
 
-236. **Q:** Center of mass of a body with a piece cut out?
-   **A:** Treat the hole as a NEGATIVE mass: \(\vec R_{cm} = \dfrac{M\vec R_M - m\vec R_m}{M - m}\)
-   **Why:** \(M\), \(\vec R_M\): the full body before cutting; \(m\), \(\vec R_m\): the removed piece. Full body = what's left + the piece, so subtract the piece.
+236. **Q:** מרכז המסה של גוף שנחתכה ממנו חתיכה?
+   **A:** מתייחסים לחור כאל מסה שלילית: \(\vec R_{cm} = \dfrac{M\vec R_M - m\vec R_m}{M - m}\)
+   **Why:** \(M\), \(\vec R_M\): הגוף השלם לפני החיתוך; \(m\), \(\vec R_m\): החתיכה שהוסרה. הגוף השלם הוא מה שנשאר ועוד החתיכה, ולכן מחסירים את החתיכה.
 
-237. **Q:** Non-uniform rod from \(x = 0\) to \(L\), density \(\lambda(x)\): center of mass?
+237. **Q:** מוט לא אחיד מ-\(x = 0\) עד \(L\), צפיפות \(\lambda(x)\): מרכז המסה?
    **A:** \(X = \dfrac{\int_0^L x\,\lambda(x)\,dx}{\int_0^L \lambda(x)\,dx}\)
-   **Why:** The denominator is the mass \(M\). Where \(\lambda\) is larger, \(X\) is pulled toward that end.
+   **Why:** המכנה הוא המסה \(M\). איפה ש-\(\lambda\) גדול יותר, \(X\) נמשך לכיוון הקצה הזה.
 
-238. **Q:** Area element \(dA\) in polar coordinates (for a 2D center-of-mass integral)?
+238. **Q:** אלמנט השטח \(dA\) בקואורדינטות קוטביות (לאינטגרל מרכז מסה בדו-ממד)?
    **A:** \(dA = r\,dr\,d\theta\)
-   **Why:** A small patch has sides \(dr\) and \(r\,d\theta\) (a piece of arc). Forgetting the \(r\) is a common mistake.
+   **Why:** לחתיכה קטנה יש צלעות \(dr\) ו-\(r\,d\theta\) (חתיכת קשת). שכחה של ה-\(r\) היא טעות נפוצה.
 
-239. **Q:** Thin wire arc (circle of radius \(R\)): how do you write \(dm\) and the position of the piece?
-   **A:** \(dm = \lambda R\,d\theta\), at \((R\cos\theta,\ R\sin\theta)\)
-   **Why:** An arc of angle \(d\theta\) has length \(R\,d\theta\). Then integrate over \(\theta\).
+239. **Q:** קשת של תיל דק, על מעגל ברדיוס \(R\): איך כותבים את \(dm\) ואת המיקום של החתיכה?
+   **A:** \(dm = \lambda R\,d\theta\), בנקודה \((R\cos\theta,\ R\sin\theta)\)
+   **Why:** לקשת בזווית \(d\theta\) יש אורך \(R\,d\theta\). אחר כך מבצעים אינטגרל על \(\theta\).
 
-240. **Q:** Uniform thin semicircular wire of radius \(R\): center of mass?
-   **A:** On the symmetry axis, \(\dfrac{2R}{\pi}\) from the circle's center
-   **Why:** \(\frac{1}{\pi R}\int_0^\pi R\sin\theta\,R\,d\theta = \frac{2R}{\pi}\). It is outside the wire, in the empty middle.
+240. **Q:** תיל דק ואחיד בצורת חצי מעגל ברדיוס \(R\): מרכז המסה?
+   **A:** על ציר הסימטריה, במרחק \(\dfrac{2R}{\pi}\) ממרכז המעגל
+   **Why:** \(\frac{1}{\pi R}\int_0^\pi R\sin\theta\,R\,d\theta = \frac{2R}{\pi}\). הוא מחוץ לתיל, באמצע הריק.
 
-241. **Q:** Uniform semicircular disk (half a flat disk) of radius \(R\): center of mass?
-   **A:** On the symmetry axis, \(\dfrac{4R}{3\pi}\) from the center
-   **Why:** Smaller than the wire's \(\frac{2R}{\pi}\): the disk also has mass near the center.
+241. **Q:** חצי דיסקה אחידה (חצי מדיסקה שטוחה) ברדיוס \(R\): מרכז המסה?
+   **A:** על ציר הסימטריה, במרחק \(\dfrac{4R}{3\pi}\) מהמרכז
+   **Why:** קטן מהמרחק \(\frac{2R}{\pi}\) של התיל: לדיסקה יש מסה גם ליד המרכז.
 
-242. **Q:** Uniform flat triangle with corners \(\vec r_1, \vec r_2, \vec r_3\): center of mass?
-   **A:** \(\vec R_{cm} = \dfrac{\vec r_1 + \vec r_2 + \vec r_3}{3}\), where the medians meet
-   **Why:** It lies \(\tfrac23\) of the way from each corner to the middle of the opposite side.
+242. **Q:** משולש שטוח ואחיד עם קודקודים \(\vec r_1, \vec r_2, \vec r_3\): מרכז המסה?
+   **A:** \(\vec R_{cm} = \dfrac{\vec r_1 + \vec r_2 + \vec r_3}{3}\), בנקודת המפגש של התיכונים
+   **Why:** הוא נמצא ב-\(\tfrac23\) מהדרך מכל קודקוד אל אמצע הצלע שמולו.
 
-243. **Q:** Uniform solid hemisphere: which slices make the CM integral easy?
-   **A:** Thin disks parallel to the flat face: \(dm = \rho\,\pi(R^2 - z^2)\,dz\)
-   **Why:** Every point of a slice has the same height \(z\) above the flat face, so \(\int z\,dm\) is a 1D integral. The slice's radius comes from \(r^2 + z^2 = R^2\).
+243. **Q:** חצי כדור מלא ואחיד: אילו פרוסות הופכות את אינטגרל מרכז המסה לקל?
+   **A:** דיסקות דקות שמקבילות לפאה השטוחה: \(dm = \rho\,\pi(R^2 - z^2)\,dz\)
+   **Why:** לכל נקודה בפרוסה יש אותו גובה \(z\) מעל הפאה השטוחה, ולכן \(\int z\,dm\) הוא אינטגרל חד-ממדי. הרדיוס של הפרוסה נובע מ-\(r^2 + z^2 = R^2\).
 
-244. **Q:** Uniform solid hemisphere of radius \(R\): center of mass?
-   **A:** On the axis, \(\dfrac{3R}{8}\) from the flat face
-   **Why:** Slices near the flat face are bigger, so the CM sits below \(\frac{R}{2}\).
+244. **Q:** חצי כדור מלא ואחיד ברדיוס \(R\): מרכז המסה?
+   **A:** על הציר, במרחק \(\dfrac{3R}{8}\) מהפאה השטוחה
+   **Why:** הפרוסות ליד הפאה השטוחה גדולות יותר, ולכן מרכז המסה נמצא מתחת ל-\(\frac{R}{2}\).
 
-245. **Q:** Uniform thin hemispherical shell (a bowl) of radius \(R\): center of mass?
-   **A:** On the axis, \(\dfrac{R}{2}\) from the rim's plane
-   **Why:** Higher than the solid hemisphere's \(\frac{3R}{8}\): the shell has no mass near the flat face's center.
+245. **Q:** קליפה חצי-כדורית דקה ואחידה (קערה) ברדיוס \(R\): מרכז המסה?
+   **A:** על הציר, במרחק \(\dfrac{R}{2}\) ממישור השפה
+   **Why:** גבוה יותר מאשר \(\frac{3R}{8}\) בחצי הכדור המלא: לקליפה אין מסה ליד מרכז הפאה השטוחה.
 
-246. **Q:** Uniform solid cone of height \(h\): center of mass?
-   **A:** On the axis, \(\dfrac{h}{4}\) above the base
-   **Why:** Most of the volume is near the wide base. Slice it into disks whose radius shrinks linearly toward the tip.
+246. **Q:** חרוט מלא ואחיד בגובה \(h\): מרכז המסה?
+   **A:** על הציר, בגובה \(\dfrac{h}{4}\) מעל הבסיס
+   **Why:** רוב הנפח נמצא ליד הבסיס הרחב. חותכים לדיסקות שהרדיוס שלהן קטן ליניארית לכיוון הקודקוד.
 
-247. **Q:** No external force on a system: how does its center of mass move?
-   **A:** In a straight line at constant velocity (it stays put if it starts at rest)
-   **Why:** \(M\ddot{\vec R}_{cm} = \sum\vec F_{\text{ext}} = 0\). The parts can move in any way.
+247. **Q:** אין כוח חיצוני על מערכת: איך נע מרכז המסה שלה?
+   **A:** בקו ישר במהירות קבועה (ונשאר במקום אם התחיל במנוחה)
+   **Why:** \(M\ddot{\vec R}_{cm} = \sum\vec F_{\text{ext}} = 0\). החלקים יכולים לנוע בכל צורה.
 
-248. **Q:** Person walks along a boat on frictionless water: how do you find how far the boat moves?
-   **A:** The CM doesn't move: \(m\,\Delta x_{\text{person}} + M\,\Delta x_{\text{boat}} = 0\)
-   **Why:** \(m\): person, \(M\): boat; both \(\Delta x\) are measured relative to the water, not to the boat. Water friction is ignored, so nothing external acts horizontally.
+248. **Q:** אדם הולך לאורך סירה על מים ללא חיכוך: איך מוצאים כמה הסירה זזה?
+   **A:** מרכז המסה לא זז: \(m\,\Delta x_{\text{person}} + M\,\Delta x_{\text{boat}} = 0\)
+   **Why:** \(m\): האדם, \(M\): הסירה; שני ה-\(\Delta x\) נמדדים ביחס למים, לא ביחס לסירה. מזניחים את החיכוך עם המים, ולכן שום כוח חיצוני לא פועל בכיוון האופקי.
 
-249. **Q:** Person walks a distance \(L\) along the boat. Is the person's displacement relative to the water \(L\)?
-   **A:** No: it's \(L + \Delta x_{\text{boat}}\) (with signs)
-   **Why:** \(L\) is measured relative to the boat, which moves the other way. Mixing frames is the classic mistake here.
+249. **Q:** אדם הולך מרחק \(L\) לאורך הסירה. האם ההעתק של האדם ביחס למים הוא \(L\)?
+   **A:** לא: הוא \(L + \Delta x_{\text{boat}}\) (עם סימנים)
+   **Why:** \(L\) נמדד ביחס לסירה, שנעה לכיוון השני. ערבוב בין מערכות ייחוס הוא הטעות הקלאסית כאן.
 
-250. **Q:** A shell splits in two in midair, and both pieces land at the same time on level ground. Where are they?
-   **A:** Their CM lands where the whole shell would have: \(m_1x_1 + m_2x_2 = (m_1 + m_2)X\)
-   **Why:** \(X\): the landing point with no explosion. The split is internal, and until the landing only gravity acts.
+250. **Q:** פגז מתפצל לשניים באוויר, ושני החלקים נוחתים באותו זמן על קרקע מישורית. איפה הם?
+   **A:** מרכז המסה שלהם נוחת היכן שהפגז השלם היה נוחת: \(m_1x_1 + m_2x_2 = (m_1 + m_2)X\)
+   **Why:** \(X\): נקודת הנחיתה בלי פיצוץ. הפיצול הוא פנימי, ועד הנחיתה פועלת רק הכבידה.
 
-251. **Q:** A baton is thrown spinning through the air (no air drag): how does its center of mass move?
-   **A:** Along a parabola, like a point mass; the rest of the baton spins around it
-   **Why:** The only external force is gravity: \(M\ddot{\vec R}_{cm} = M\vec g\).
+251. **Q:** מקל נזרק באוויר כשהוא מסתובב (בלי התנגדות אוויר): איך נע מרכז המסה שלו?
+   **A:** לאורך פרבולה, כמו מסה נקודתית; שאר המקל מסתובב סביבו
+   **Why:** הכוח החיצוני היחיד הוא הכבידה: \(M\ddot{\vec R}_{cm} = M\vec g\).
 
-252. **Q:** Center-of-mass coordinates: \(\vec r_j\,'\)?
-   **A:** \(\vec r_j\,' = \vec r_j - \vec R_{cm}\): position of particle \(j\) measured from the CM
-   **Why:** So \(\vec r_j = \vec R_{cm} + \vec r_j\,'\): the motion splits into the CM's motion plus motion around the CM.
+252. **Q:** קואורדינטות מרכז המסה: \(\vec r_j\,'\)?
+   **A:** \(\vec r_j\,' = \vec r_j - \vec R_{cm}\): המיקום של חלקיק \(j\) כשמודדים אותו ממרכז המסה
+   **Why:** לכן \(\vec r_j = \vec R_{cm} + \vec r_j\,'\): התנועה מתפרקת לתנועה של מרכז המסה ועוד תנועה סביב מרכז המסה.
 
 253. **Q:** \(\sum_j m_j\vec r_j\,' = \;?\)
    **A:** \(\vec 0\)
-   **Why:** \(\sum m_j(\vec r_j - \vec R_{cm}) = M\vec R_{cm} - M\vec R_{cm}\). The CM is at the origin of its own coordinates.
+   **Why:** \(\sum m_j(\vec r_j - \vec R_{cm}) = M\vec R_{cm} - M\vec R_{cm}\). מרכז המסה נמצא בראשית של הקואורדינטות של עצמו.
 
-254. **Q:** Total momentum measured in the CM frame?
-   **A:** Zero: \(\sum_j m_j\vec v_j\,' = 0\)
-   **Why:** Differentiate \(\sum m_j\vec r_j\,' = 0\). That's why collisions look simplest in the CM frame.
+254. **Q:** התנע הכולל, כשמודדים אותו במערכת מרכז המסה (center-of-mass frame)?
+   **A:** אפס: \(\sum_j m_j\vec v_j\,' = 0\)
+   **Why:** גוזרים את \(\sum m_j\vec r_j\,' = 0\). לכן התנגשויות נראות הכי פשוטות במערכת מרכז המסה.
 
-255. **Q:** Two bodies, \(\vec r = \vec r_1 - \vec r_2\): their positions \(\vec r_1\,'\), \(\vec r_2\,'\) from the CM?
+255. **Q:** שני גופים, \(\vec r = \vec r_1 - \vec r_2\): המיקומים שלהם \(\vec r_1\,'\), \(\vec r_2\,'\) ממרכז המסה?
    **A:** \(\vec r_1\,' = \dfrac{m_2}{m_1 + m_2}\,\vec r\) / \(\vec r_2\,' = -\dfrac{m_1}{m_1 + m_2}\,\vec r\)
-   **Why:** They point in opposite directions, and the LIGHTER body is farther from the CM.
+   **Why:** הם מצביעים בכיוונים מנוגדים, והגוף הקל יותר הוא הרחוק יותר ממרכז המסה.
 
-256. **Q:** Two bodies orbit each other, no external force: what does each one do?
-   **A:** Each moves around their common CM, always on opposite sides of it
-   **Why:** \(m_1\vec r_1\,' = -m_2\vec r_2\,'\) at every moment. A star wobbles around its CM with a planet, which is how some planets are found.
+256. **Q:** שני גופים מקיפים זה את זה, בלי כוח חיצוני: מה כל אחד מהם עושה?
+   **A:** כל אחד נע סביב מרכז המסה המשותף שלהם, והם תמיד בצדדים מנוגדים שלו
+   **Why:** \(m_1\vec r_1\,' = -m_2\vec r_2\,'\) בכל רגע. כוכב מתנודד סביב מרכז המסה המשותף שלו ושל כוכב לכת, וכך מגלים חלק מכוכבי הלכת.
 
-257. **Q:** Before writing momentum conservation, what do you decide?
-   **A:** The system, and the two moments (before and after) you compare
-   **Why:** Then check that no net external force (or impulse) acts on that system between the two moments, in an inertial frame.
+257. **Q:** לפני שכותבים שימור תנע, מה מחליטים?
+   **A:** את המערכת, ואת שני הרגעים (לפני ואחרי) שמשווים ביניהם
+   **Why:** אחר כך בודקים שאין כוח חיצוני שקול (או מתקף) על המערכת הזאת בין שני הרגעים, במערכת ייחוס אינרציאלית.
 
-258. **Q:** Short collision or explosion: which external forces may you ignore?
-   **A:** Ordinary-sized ones like gravity. NOT forces from a wall, floor or pivot that takes part in the collision
-   **Why:** Impulse = force \(\times\) time, so an ordinary force over a tiny time gives a tiny impulse. A surface that takes part in the collision pushes (and rubs) very hard during that time.
+258. **Q:** התנגשות או פיצוץ קצרים: אילו כוחות חיצוניים מותר להזניח?
+   **A:** כוחות בגודל רגיל, כמו הכבידה. לא כוחות של קיר, רצפה או ציר שמשתתפים בהתנגשות
+   **Why:** מתקף הוא כוח \(\times\) זמן, ולכן כוח רגיל לאורך זמן קצרצר נותן מתקף זעיר. משטח שמשתתף בהתנגשות דוחף (ומשפשף) חזק מאוד באותו זמן.
 
-259. **Q:** A ball falls toward the Earth. Is momentum conserved for the ball? For ball + Earth?
-   **A:** Ball alone: no / Ball + Earth: yes
-   **Why:** Gravity is external to the ball but internal to ball + Earth. The Earth gets the opposite momentum, but its huge mass makes its velocity tiny.
+259. **Q:** כדור נופל לכיוון כדור הארץ. האם התנע נשמר עבור הכדור? עבור הכדור וכדור הארץ יחד?
+   **A:** הכדור לבדו: לא / הכדור וכדור הארץ יחד: כן
+   **Why:** הכבידה חיצונית לכדור, אבל פנימית למערכת של הכדור וכדור הארץ. כדור הארץ מקבל תנע הפוך, אבל המסה העצומה שלו הופכת את המהירות שלו לזעירה.
 
-260. **Q:** A gun on a frictionless floor fires a shell upward at an angle. Which momentum component is conserved?
-   **A:** Only the horizontal one
-   **Why:** During the firing the floor pushes up hard (a big vertical external impulse); nothing pushes horizontally.
+260. **Q:** תותח על רצפה ללא חיכוך יורה פגז באלכסון כלפי מעלה. איזה רכיב של התנע נשמר?
+   **A:** רק הרכיב האופקי
+   **Why:** בזמן הירי הרצפה דוחפת כלפי מעלה בחוזקה (מתקף חיצוני אנכי גדול); שום דבר לא דוחף אופקית.
 
-261. **Q:** Horizontal recoil: a shell \(m\) leaves at speed \(v_0\) RELATIVE TO the gun \(M\), all at rest at first. The gun's velocity?
+261. **Q:** רתע אופקי: פגז \(m\) יוצא במהירות \(v_0\) ביחס לתותח \(M\), וכולם במנוחה בהתחלה. מהירות התותח?
    **A:** \(V = -\dfrac{m v_0}{M + m}\)
-   **Why:** The shell's ground velocity is \(v_0 + V\), so \(m(v_0 + V) + MV = 0\). Using \(v_0\) as the ground speed would give the wrong \(-mv_0/M\).
+   **Why:** מהירות הפגז ביחס לקרקע היא \(v_0 + V\), ולכן \(m(v_0 + V) + MV = 0\). שימוש ב-\(v_0\) כמהירות ביחס לקרקע היה נותן את התוצאה השגויה \(-mv_0/M\).
 
-262. **Q:** Speeds given RELATIVE to another moving body: what must you do before using momentum conservation?
-   **A:** Convert them all to velocities in one inertial frame (e.g. the ground)
-   **Why:** \(\vec P = \sum m_j\vec v_j\) needs every velocity measured in the same inertial frame.
+262. **Q:** גודלי מהירויות נתונים ביחס לגוף נע אחר: מה חייבים לעשות לפני שמשתמשים בשימור תנע?
+   **A:** להמיר את כולם למהירויות במערכת ייחוס אינרציאלית אחת (למשל הקרקע)
+   **Why:** \(\vec P = \sum m_j\vec v_j\) דורש שכל המהירויות יימדדו באותה מערכת ייחוס אינרציאלית.
 
-263. **Q:** Two bodies at rest push apart (no external force): ratio of their speeds?
-   **A:** \(\dfrac{v_1}{v_2} = \dfrac{m_2}{m_1}\), in opposite directions
-   **Why:** \(m_1\vec v_1 + m_2\vec v_2 = 0\): equal momenta, so the lighter body moves faster.
+263. **Q:** שני גופים במנוחה נדחפים זה מזה (בלי כוח חיצוני): היחס בין גודלי המהירויות שלהם?
+   **A:** \(\dfrac{v_1}{v_2} = \dfrac{m_2}{m_1}\), בכיוונים מנוגדים
+   **Why:** \(m_1\vec v_1 + m_2\vec v_2 = 0\): תנעים שווים בגודלם, ולכן הגוף הקל יותר נע מהר יותר.
 
-264. **Q:** Impulse on a body is the area under which graph?
-   **A:** \(F(t)\), between the start and end times
-   **Why:** \(\vec I = \int_{t_1}^{t_2}\vec F\,dt\). For a vector, each component has its own graph and area.
+264. **Q:** המתקף על גוף הוא השטח מתחת לאיזה גרף?
+   **A:** הגרף של \(F(t)\), בין זמן ההתחלה לזמן הסיום
+   **Why:** \(\vec I = \int_{t_1}^{t_2}\vec F\,dt\). לווקטור, לכל רכיב יש גרף ושטח משלו.
 
-265. **Q:** Average force during a collision?
+265. **Q:** הכוח הממוצע בזמן התנגשות?
    **A:** \(\vec F_{\text{avg}} = \dfrac{\Delta\vec p}{\Delta t}\)
-   **Why:** It's the constant force that would give the same impulse in the same time.
+   **Why:** זה הכוח הקבוע שהיה נותן את אותו מתקף באותו זמן.
 
-266. **Q:** Same change of momentum spread over a longer time: what happens to the force?
-   **A:** The average force gets smaller
-   **Why:** \(F_{\text{avg}} = \Delta p/\Delta t\). That's why you bend your knees when you land, and why airbags work.
+266. **Q:** אותו שינוי בתנע, מפוזר על פני זמן ארוך יותר: מה קורה לכוח?
+   **A:** הכוח הממוצע נעשה קטן יותר
+   **Why:** \(F_{\text{avg}} = \Delta p/\Delta t\). לכן מכופפים את הברכיים בנחיתה, וזו גם הסיבה שכריות אוויר עובדות.
 
-267. **Q:** Direction of the impulse (and of the average force) on a body?
-   **A:** Along \(\Delta\vec p = \vec p_f - \vec p_i\)
-   **Why:** Not along \(\vec p_i\) or \(\vec p_f\). A ball bouncing off a wall gets an impulse pointing away from the wall.
+267. **Q:** הכיוון של המתקף (ושל הכוח הממוצע) על גוף?
+   **A:** בכיוון \(\Delta\vec p = \vec p_f - \vec p_i\)
+   **Why:** לא בכיוון \(\vec p_i\) או \(\vec p_f\). כדור שניתז מקיר מקבל מתקף שמצביע החוצה מהקיר.
 
-268. **Q:** A ball hits a wall head-on at speed \(v\) and bounces back at speed \(v\): \(|\Delta\vec p|\)?
-   **A:** \(2mv\) (not 0)
-   **Why:** The velocity goes from \(+v\) to \(-v\): momentum is a vector, so the change is \(-v - (+v)\) times \(m\).
+268. **Q:** כדור פוגע בקיר חזיתית במהירות שגודלה \(v\) וניתז חזרה במהירות שגודלה \(v\): \(|\Delta\vec p|\)?
+   **A:** \(2mv\) (ולא 0)
+   **Why:** המהירות משתנה מ-\(+v\) אל \(-v\): התנע הוא וקטור, ולכן השינוי הוא \(-v - (+v)\) כפול \(m\).
 
-269. **Q:** A ball sticks to a wall vs bounces back from it: which gives the wall a bigger impulse?
-   **A:** Bouncing back (up to twice as much)
-   **Why:** Sticking: \(\Delta p = mv\). Bouncing at the same speed: \(2mv\), because the wall also has to send it back.
+269. **Q:** כדור שנדבק לקיר לעומת כדור שניתז ממנו חזרה: מה נותן לקיר מתקף גדול יותר?
+   **A:** הניתוז חזרה (עד פי שניים)
+   **Why:** נדבק: \(\Delta p = mv\). ניתז באותו גודל מהירות: \(2mv\), כי הקיר צריך גם לשלוח אותו בחזרה.
 
-270. **Q:** A ball hits a smooth wall at angle \(\theta\) from the wall's normal and bounces elastically: \(|\Delta\vec p|\)?
-   **A:** \(2mv\cos\theta\), pointing straight out of the wall
-   **Why:** A smooth wall only pushes perpendicular to itself, so only the perpendicular component (\(v\cos\theta\)) reverses.
+270. **Q:** כדור פוגע בקיר חלק בזווית \(\theta\) מהנורמל לקיר וניתז באופן אלסטי: \(|\Delta\vec p|\)?
+   **A:** \(2mv\cos\theta\), בכיוון ישר החוצה מהקיר
+   **Why:** קיר חלק דוחף רק בניצב לעצמו, ולכן רק הרכיב הניצב, \(v\cos\theta\), מתהפך.
 
-271. **Q:** Impulse of gravity on a body during a time \(t\)?
+271. **Q:** המתקף של הכבידה על גוף במשך זמן \(t\)?
    **A:** \(m\vec g\,t\)
-   **Why:** A constant force gives \(\int\vec F\,dt = \vec F\,t\). So a projectile's momentum changes only vertically.
+   **Why:** כוח קבוע נותן \(\int\vec F\,dt = \vec F\,t\). לכן התנע של קליע משתנה רק בכיוון האנכי.
 
-272. **Q:** Two bodies collide: how do the impulses they give each other compare?
-   **A:** Equal in size, opposite in direction
-   **Why:** By the 3rd law the forces are opposite at every instant, and they act for the same time.
+272. **Q:** שני גופים מתנגשים: איך משתווים המתקפים שהם נותנים זה לזה?
+   **A:** שווים בגודלם, הפוכים בכיוונם
+   **Why:** לפי החוק השלישי הכוחות הפוכים בכל רגע, והם פועלים במשך אותו זמן.
 
-273. **Q:** Do you need the force at every instant to find a collision's impulse?
-   **A:** No: the impulse equals \(\Delta\vec p\), from the velocities before and after
-   **Why:** The details of \(F(t)\) during the collision are usually unknown. \(\Delta\vec p\) gives the total anyway.
+273. **Q:** האם צריך לדעת את הכוח בכל רגע כדי למצוא את המתקף בהתנגשות?
+   **A:** לא: המתקף שווה ל-\(\Delta\vec p\), מהמהירויות לפני ואחרי
+   **Why:** הפרטים של \(F(t)\) במהלך ההתנגשות בדרך כלל לא ידועים. \(\Delta\vec p\) נותן את הסך הכול בכל זאת.
 
-274. **Q:** A very short collision in the middle of a longer motion (e.g. an acrobat grabs a clown in midair): how do you split the problem?
-   **A:** Before and after the grab: ordinary kinematics. During the grab: momentum conservation only
-   **Why:** The grab is so short that gravity's impulse during it is negligible. During the long flights gravity does act, so momentum isn't conserved there.
+274. **Q:** התנגשות קצרה מאוד באמצע תנועה ארוכה יותר (למשל לוליין שתופס ליצן באוויר): איך מחלקים את הבעיה?
+   **A:** לפני התפיסה ואחריה: קינמטיקה רגילה. בזמן התפיסה: שימור תנע בלבד
+   **Why:** התפיסה קצרה כל כך שהמתקף של הכבידה במהלכה זניח. במעופים הארוכים הכבידה כן פועלת, ולכן התנע לא נשמר שם.
 
-275. **Q:** Two bodies interact only with each other (force law unknown) and meet: where?
-   **A:** At the center of mass, which moves at constant velocity: \(X_{cm}(t) = X_{cm}(0) + V_{cm}\,t\)
-   **Why:** Internal forces don't change \(\vec P\), so the CM moves uniformly whatever the force is. When they touch, both are at the CM.
+275. **Q:** שני גופים שפועלים רק זה על זה (חוק הכוח לא ידוע) נפגשים: איפה?
+   **A:** במרכז המסה, שנע במהירות קבועה: \(X_{cm}(t) = X_{cm}(0) + V_{cm}\,t\)
+   **Why:** כוחות פנימיים לא משנים את \(\vec P\), ולכן מרכז המסה נע במהירות קבועה, יהיה הכוח אשר יהיה. כשהם נוגעים זה בזה, שניהם נמצאים במרכז המסה.
 
-276. **Q:** Someone jumps off a cart at speed \(u\) "relative to the cart": relative to its velocity before the jump, or after?
-   **A:** The problem must say: the jumper's ground velocity is \(v_{\text{before}} + u\) or \(v_{\text{after}} + u\)
-   **Why:** The two readings give different momentum equations. In the week-5 tutorial they even flip which is faster: jumping together or one at a time.
+276. **Q:** מישהו קופץ מעגלה במהירות \(u\) "ביחס לעגלה": ביחס למהירות שלה לפני הקפיצה, או אחריה?
+   **A:** הבעיה חייבת לציין: המהירות של הקופץ ביחס לקרקע היא \(v_{\text{before}} + u\) או \(v_{\text{after}} + u\)
+   **Why:** שתי הפרשנויות נותנות משוואות תנע שונות. בתרגול של שבוע 5 הן אפילו הופכות את התשובה לשאלה מה מהיר יותר: קפיצה יחד או אחד אחרי השני.
 
 ## 12 Mass flow, rockets, momentum flux (K&K 4.7-4.10)
 
-277. **Q:** Body gaining or losing mass: why not just write \(\vec F = \dfrac{d}{dt}(M\vec v)\)?
-   **A:** Newton's law holds for a FIXED set of particles; mass that arrives or leaves carries momentum too
-   **Why:** \(\frac{d}{dt}(M\vec v)\) ignores the momentum of that mass. Include it in the system instead.
+277. **Q:** גוף שצובר או מאבד מסה: למה לא פשוט לכתוב \(\vec F = \dfrac{d}{dt}(M\vec v)\)?
+   **A:** חוק ניוטון תקף למערכת קבועה של חלקיקים; גם מסה שמגיעה או עוזבת נושאת תנע
+   **Why:** \(\frac{d}{dt}(M\vec v)\) מתעלם מהתנע של המסה הזאת. במקום זה, מכלילים אותה במערכת.
 
-278. **Q:** Method for any mass-flow problem (sand into a cart, rockets)?
-   **A:** System = body + the bit \(\Delta m\). Write \(\vec P(t)\) and \(\vec P(t + \Delta t)\), then \(\vec F_{\text{ext}} = \lim\dfrac{\Delta\vec P}{\Delta t}\)
-   **Why:** Both moments must contain the same particles. Terms like \(\Delta m\,\Delta v\) vanish in the limit.
+278. **Q:** שיטה לכל בעיה של זרימת מסה (חול לתוך עגלה, טילים)?
+   **A:** המערכת: הגוף ועוד חתיכת המסה \(\Delta m\). כותבים \(\vec P(t)\) ו-\(\vec P(t + \Delta t)\), ואז \(\vec F_{\text{ext}} = \lim\dfrac{\Delta\vec P}{\Delta t}\)
+   **Why:** בשני הרגעים חייבים להיות אותם חלקיקים. איברים כמו \(\Delta m\,\Delta v\) נעלמים בגבול.
 
-279. **Q:** Body of mass \(M(t)\) gaining or losing mass: equation of motion?
+279. **Q:** גוף במסה \(M(t)\) שצובר או מאבד מסה: משוואת התנועה?
    **A:** \(M\dfrac{d\vec v}{dt} = \vec F_{\text{ext}} + \vec u_{\text{rel}}\dfrac{dM}{dt}\)
-   **Why:** \(\vec u_{\text{rel}}\): velocity of the arriving or leaving mass RELATIVE TO the body. \(\frac{dM}{dt} \gt 0\) when gaining mass, \(\lt 0\) when losing.
+   **Why:** \(\vec u_{\text{rel}}\): המהירות של המסה שמגיעה או עוזבת ביחס לגוף. \(\frac{dM}{dt} \gt 0\) כשהגוף צובר מסה, \(\lt 0\) כשהוא מאבד מסה.
 
-280. **Q:** Sand falls straight down into a cart moving at constant speed \(v\): horizontal force needed?
+280. **Q:** חול נופל אנכית לתוך עגלה שנעה במהירות קבועה \(v\): איזה כוח אופקי צריך?
    **A:** \(F = v\dfrac{dM}{dt}\)
-   **Why:** The sand arrives with no horizontal velocity and must be brought up to \(v\). In the general equation \(u_{\text{rel}} = -v\) and \(\dot v = 0\).
+   **Why:** החול מגיע בלי מהירות אופקית, וצריך להביא אותו למהירות \(v\). במשוואה הכללית \(u_{\text{rel}} = -v\) ו-\(\dot v = 0\).
 
-281. **Q:** A cart leaks sand through a hole in its floor, no horizontal external force. Does its speed change?
-   **A:** No
-   **Why:** The sand leaves with the cart's own velocity, so \(\vec u_{\text{rel}} = 0\) and \(M\dot{\vec v} = 0\).
+281. **Q:** עגלה מאבדת חול דרך חור ברצפה שלה, בלי כוח חיצוני אופקי. האם גודל המהירות שלה משתנה?
+   **A:** לא
+   **Why:** החול עוזב עם המהירות של העגלה עצמה, ולכן \(\vec u_{\text{rel}} = 0\) ו-\(M\dot{\vec v} = 0\).
 
-282. **Q:** Rocket equation (exhaust speed \(u\) relative to the rocket, no external force)?
+282. **Q:** משוואת הטיל (rocket equation) (מהירות פליטה \(u\) ביחס לטיל, ללא כוח חיצוני)?
    **A:** \(M\dfrac{dv}{dt} = -u\dfrac{dM}{dt}\)
-   **Why:** The exhaust leaves backward, \(u_{\text{rel}} = -u\). Since \(\frac{dM}{dt} \lt 0\), the right side is positive: the rocket speeds up.
+   **Why:** גזי הפליטה יוצאים אחורה, \(u_{\text{rel}} = -u\). מכיוון ש-\(\frac{dM}{dt} \lt 0\), האגף הימני חיובי: הטיל מאיץ.
 
-283. **Q:** Thrust of a rocket?
-   **A:** \(u\left|\dfrac{dM}{dt}\right|\), forward
-   **Why:** Each second the exhaust carries away momentum \(u|\dot M|\) backward (relative to the rocket); the rocket gets the same forward.
+283. **Q:** הדחף (thrust) של טיל?
+   **A:** \(u\left|\dfrac{dM}{dt}\right|\), קדימה
+   **Why:** בכל שנייה גזי הפליטה לוקחים תנע \(u|\dot M|\) אחורה (ביחס לטיל); הטיל מקבל אותו תנע קדימה.
 
-284. **Q:** Rocket in free space: speed gained burning from mass \(M_0\) to \(M_f\)?
+284. **Q:** טיל בחלל ריק: כמה מהירות הוא צובר כשהוא שורף דלק ממסה \(M_0\) עד מסה \(M_f\)?
    **A:** \(v_f - v_0 = u\ln\dfrac{M_0}{M_f}\)
-   **Why:** Separate variables: \(dv = -u\frac{dM}{M}\), integrate from \(M_0\) to \(M_f\). It doesn't depend on how fast the fuel burns.
+   **Why:** מפרידים משתנים: \(dv = -u\frac{dM}{M}\), ומבצעים אינטגרל מ-\(M_0\) עד \(M_f\). התוצאה לא תלויה בקצב שבו הדלק נשרף.
 
-285. **Q:** Rocket rising straight up in uniform gravity, starting from rest: \(v(t)\)?
+285. **Q:** טיל שעולה אנכית בשדה כבידה אחיד ומתחיל ממנוחה: \(v(t)\)?
    **A:** \(v = u\ln\dfrac{M_0}{M(t)} - gt\)
-   **Why:** Gravity adds \(-Mg\): \(M\dot v = -u\dot M - Mg\). It only lifts off if the thrust \(u|\dot M|\) exceeds the weight.
+   **Why:** הכבידה מוסיפה \(-Mg\): \(M\dot v = -u\dot M - Mg\). הטיל ממריא רק אם הדחף \(u|\dot M|\) גדול מהמשקל.
 
-286. **Q:** Can a rocket go faster than its own exhaust speed \(u\)?
-   **A:** Yes, once \(\dfrac{M_0}{M_f} \gt e \approx 2.7\)
-   **Why:** Then \(\ln\frac{M_0}{M_f} \gt 1\). \(u\) is measured relative to the rocket, which keeps moving faster.
+286. **Q:** האם טיל יכול לנוע מהר יותר ממהירות הפליטה שלו \(u\)?
+   **A:** כן, ברגע ש-\(\dfrac{M_0}{M_f} \gt e \approx 2.7\)
+   **Why:** אז \(\ln\frac{M_0}{M_f} \gt 1\). \(u\) נמדדת ביחס לטיל, שממשיך לנוע מהר יותר ויותר.
 
-287. **Q:** Rocket problems: is the exhaust speed \(u\) relative to the ground?
-   **A:** No, relative to the rocket. The exhaust's ground velocity is \(v - u\) (forward positive)
-   **Why:** Using \(u\) as a ground velocity is the most common mistake. The equation needs the velocity relative to the rocket.
+287. **Q:** בבעיות טילים: האם מהירות הפליטה \(u\) נמדדת ביחס לקרקע?
+   **A:** לא, ביחס לטיל. מהירות הפליטה ביחס לקרקע היא \(v - u\) (הכיוון קדימה חיובי)
+   **Why:** שימוש ב-\(u\) כאילו היא מהירות ביחס לקרקע הוא הטעות הנפוצה ביותר. המשוואה צריכה את המהירות ביחס לטיל.
 
-288. **Q:** A steady stream hits a surface: force on the surface?
-   **A:** (Mass per second) \(\times\) (change in velocity of each bit): \(F = \dfrac{dm}{dt}\,|\Delta\vec v|\)
-   **Why:** Each second the surface takes that much momentum out of the stream. By the 3rd law it feels that force.
+288. **Q:** זרם קבוע פוגע במשטח: הכוח על המשטח?
+   **A:** (מסה בשנייה) \(\times\) (שינוי המהירות של כל חלק): \(F = \dfrac{dm}{dt}\,|\Delta\vec v|\)
+   **Why:** בכל שנייה המשטח מוציא מהזרם את כמות התנע הזאת. לפי החוק השלישי הוא מרגיש את הכוח הזה.
 
-289. **Q:** A stream (mass per second \(\dfrac{dm}{dt}\), speed \(v\)) hits a wall head-on. Force if it stops? If it bounces straight back at \(v\)?
-   **A:** Stops: \(\dfrac{dm}{dt}\,v\) / Bounces back: \(2\dfrac{dm}{dt}\,v\)
-   **Why:** Bouncing reverses the velocity, so each bit's \(\Delta v\) is \(2v\) instead of \(v\).
+289. **Q:** זרם במסה בשנייה \(\dfrac{dm}{dt}\) ובמהירות שגודלה \(v\) פוגע בקיר חזיתית. הכוח אם הזרם נעצר? ואם הוא ניתז ישר לאחור במהירות שגודלה \(v\)?
+   **A:** נעצר: \(\dfrac{dm}{dt}\,v\) / ניתז לאחור: \(2\dfrac{dm}{dt}\,v\)
+   **Why:** הניתוז הופך את כיוון המהירות, ולכן ה-\(\Delta v\) של כל חלק הוא \(2v\) במקום \(v\).
 
-290. **Q:** Balls of mass \(m\) hit a wall, \(n\) per second, at speed \(v\), each bouncing straight back at \(v\): average force?
+290. **Q:** כדורים במסה \(m\) פוגעים בקיר, \(n\) בשנייה, במהירות שגודלה \(v\), וכל אחד ניתז ישר לאחור במהירות שגודלה \(v\): הכוח הממוצע?
    **A:** \(F_{\text{avg}} = 2nmv\)
-   **Why:** Each ball gives the wall an impulse \(2mv\), and there are \(n\) of them per second. This is how a gas presses on its container.
+   **Why:** כל כדור נותן לקיר מתקף \(2mv\), ויש \(n\) כאלה בשנייה. כך גז לוחץ על הכלי שמכיל אותו.
 
-291. **Q:** Jet of fluid (density \(\rho\), cross-section area \(A\), speed \(v\)): mass per second?
+291. **Q:** סילון נוזל בצפיפות \(\rho\), בשטח חתך \(A\) ובמהירות שגודלה \(v\): מה המסה שעוברת בשנייה?
    **A:** \(\dfrac{dm}{dt} = \rho A v\)
-   **Why:** In a time \(dt\) a cylinder of length \(v\,dt\), volume \(Av\,dt\), passes any point.
+   **Why:** בזמן \(dt\) עובר דרך כל נקודה גליל באורך \(v\,dt\), שנפחו \(Av\,dt\).
 
-292. **Q:** Same jet stopped head-on by a wall (no bounce): force on the wall?
+292. **Q:** אותו סילון נעצר חזיתית בקיר (בלי ניתוז): הכוח על הקיר?
    **A:** \(F = \rho A v^2\)
-   **Why:** \(\frac{dm}{dt}\,v\) with \(\frac{dm}{dt} = \rho Av\). Double the speed and the force is 4 times bigger.
+   **Why:** \(\frac{dm}{dt}\,v\), כאשר \(\frac{dm}{dt} = \rho Av\). כשמכפילים את גודל המהירות, הכוח גדל פי 4.
 
-293. **Q:** Momentum flux of a stream (density \(\rho\), speed \(v\))?
-   **A:** \(J = \rho v^2\): momentum carried per unit area per unit time
-   **Why:** \(\rho v\) is the mass crossing each m² per second, and each kg carries momentum \(v\).
+293. **Q:** שטף התנע (momentum flux) של זרם בצפיפות \(\rho\) ובמהירות שגודלה \(v\)?
+   **A:** \(J = \rho v^2\): התנע שעובר ליחידת שטח ליחידת זמן
+   **Why:** \(\rho v\) היא המסה שעוברת דרך כל מטר רבוע בשנייה, וכל קילוגרם נושא תנע \(v\).
 
-294. **Q:** Units of momentum flux?
-   **A:** \(\mathrm{N/m^2}\), the same as pressure
-   **Why:** Momentum per time is force, so momentum per area per time is force per area.
+294. **Q:** היחידות של שטף התנע?
+   **A:** \(\mathrm{N/m^2}\), כמו של לחץ
+   **Why:** תנע ליחידת זמן הוא כוח, ולכן תנע ליחידת שטח ליחידת זמן הוא כוח ליחידת שטח.
 
-295. **Q:** Stream with momentum flux \(J\) hits an area \(A\) head-on: force if absorbed? if reflected straight back?
-   **A:** Absorbed: \(JA\) / Reflected: \(2JA\)
-   **Why:** Reflecting reverses the momentum, so twice as much is transferred.
+295. **Q:** זרם עם שטף תנע \(J\) פוגע חזיתית בשטח \(A\): הכוח אם הוא נבלע? ואם הוא מוחזר ישר לאחור?
+   **A:** נבלע: \(JA\) / מוחזר: \(2JA\)
+   **Why:** ההחזרה הופכת את כיוון התנע, ולכן מועבר פי שניים תנע.
 
-296. **Q:** Why does a fire hose push back on the person holding it?
-   **A:** The nozzle speeds the water up, so it pushes the water forward; the water pushes back
-   **Why:** The force is (mass per second) \(\times\) (gain in speed). By the 3rd law it acts backward on the nozzle.
+296. **Q:** למה זרנוק כיבוי אש דוחף לאחור את מי שמחזיק אותו?
+   **A:** הפייה מאיצה את המים, כלומר דוחפת אותם קדימה; המים דוחפים אותה בחזרה
+   **Why:** הכוח הוא (מסה בשנייה) \(\times\) (התוספת לגודל המהירות). לפי החוק השלישי הוא פועל אחורה על הפייה.
 
-297. **Q:** Wind at speed \(v\) hits a sail of area \(S\) moving downwind at \(v_s\), and the air stops relative to the sail. Force on the sail?
+297. **Q:** רוח במהירות \(v\) פוגעת במפרש בשטח \(S\) שנע עם כיוון הרוח במהירות \(v_s\), והאוויר נעצר ביחס למפרש. הכוח על המפרש?
    **A:** \(F = \rho S\,(v - v_s)^2\)
-   **Why:** Both the mass per second, \(\rho S(v - v_s)\), and each bit's change of velocity, \(v - v_s\), use the speed relative to the sail. So the push dies out as \(v_s\) approaches \(v\).
+   **Why:** גם המסה ליחידת זמן, \(\rho S(v - v_s)\), וגם שינוי המהירות של כל חלק אוויר, \(v - v_s\), משתמשים במהירות ביחס למפרש. לכן הדחיפה דועכת לאפס כש-\(v_s\) מתקרבת ל-\(v\).
 
-298. **Q:** \(N\) people jump off the back of a flatcar, each at speed \(u\) relative to the car right AFTER their jump. Which gives the car more speed: all together, or one at a time?
-   **A:** One at a time
-   **Why:** Each later jumper pushes off a car that is already moving, so the speed-ups add up. It's a rocket that throws its fuel in lumps.
+298. **Q:** \(N\) אנשים קופצים מהחלק האחורי של קרון שטוח, כל אחד במהירות \(u\) ביחס לקרון מיד אחרי הקפיצה שלו. מה נותן לקרון מהירות גדולה יותר: כולם יחד, או אחד אחרי השני?
+   **A:** אחד אחרי השני
+   **Why:** כל קופץ מאוחר יותר נדחף מקרון שכבר נע, ולכן התוספות למהירות מצטברות. זה טיל שזורק את הדלק שלו בגושים.
 
-299. **Q:** Rocket losing mass at the rate \(\gamma = -\dfrac{dM}{dt} \gt 0\), exhaust at speed \(u\) backward relative to it: equation of motion?
-   **A:** \(M a = F_{\text{ext}} + \gamma u\) (forward positive)
-   **Why:** \(\gamma u\) is the thrust. It is \(M\frac{dv}{dt} = -u\frac{dM}{dt}\) with the external forces added, written with the week-5 tutorial's \(\gamma\).
+299. **Q:** טיל מאבד מסה בקצב \(\gamma = -\dfrac{dM}{dt} \gt 0\), וגזי הפליטה יוצאים במהירות \(u\) אחורה ביחס אליו: משוואת התנועה?
+   **A:** \(M a = F_{\text{ext}} + \gamma u\) (קדימה חיובי)
+   **Why:** \(\gamma u\) הוא הדחף. זו המשוואה \(M\frac{dv}{dt} = -u\frac{dM}{dt}\) בתוספת הכוחות החיצוניים, כתובה עם הסימון \(\gamma\) מהתרגול של שבוע 5.
 
-300. **Q:** Rocket at rest on a rough slope (angle \(\theta\), coefficient \(\mu_s\)), exhaust pointing downhill: when does it start moving uphill?
-   **A:** When \(\gamma u \gt Mg(\sin\theta + \mu_s\cos\theta)\)
-   **Why:** The thrust \(\gamma u\) must beat gravity's pull down the slope and the largest static friction, \(\mu_s Mg\cos\theta\). Friction points downhill because the rocket tends to move uphill.
+300. **Q:** טיל במנוחה על מישור משופע מחוספס בזווית \(\theta\) עם מקדם חיכוך \(\mu_s\), הפליטה מכוונת במורד המישור: מתי הוא מתחיל לנוע במעלה המישור?
+   **A:** כאשר \(\gamma u \gt Mg(\sin\theta + \mu_s\cos\theta)\)
+   **Why:** הדחף \(\gamma u\) צריך לגבור על רכיב הכבידה במורד המישור ועל החיכוך הסטטי המקסימלי, \(\mu_s Mg\cos\theta\). החיכוך מכוון במורד המישור כי הטיל נוטה לנוע במעלה.
 
-301. **Q:** Mass flows into a body and out of it at equal rates, so \(M\) stays constant. Does the speed stay constant?
-   **A:** Not necessarily
-   **Why:** If the incoming mass moves at a different velocity than the body, it changes the momentum even though \(M\) doesn't change. Example: rain falling into a cart with a hole slows it down.
+301. **Q:** מסה נכנסת לגוף ויוצאת ממנו באותו קצב, כך ש-\(M\) נשארת קבועה. האם גודל המהירות נשאר קבוע?
+   **A:** לא בהכרח
+   **Why:** אם המסה הנכנסת נעה במהירות שונה מזו של הגוף, היא משנה את התנע אף ש-\(M\) לא משתנה. דוגמה: גשם שיורד לתוך עגלה עם חור מאט אותה.
 
-302. **Q:** Several mass flows into or out of a body at once: equation of motion?
-   **A:** \(M\dfrac{d\vec v}{dt} = \vec F_{\text{ext}} + \sum_i \vec u_{\text{rel},i}\dfrac{dm_i}{dt}\): one term per flow
-   **Why:** \(\vec u_{\text{rel},i}\): velocity of flow \(i\) as seen from the body, not from the ground. \(\frac{dm_i}{dt} \gt 0\) for a flow coming in, \(\lt 0\) for one going out.
+302. **Q:** כמה זרימות מסה אל גוף או ממנו בבת אחת: משוואת התנועה?
+   **A:** \(M\dfrac{d\vec v}{dt} = \vec F_{\text{ext}} + \sum_i \vec u_{\text{rel},i}\dfrac{dm_i}{dt}\): איבר אחד לכל זרימה
+   **Why:** \(\vec u_{\text{rel},i}\): המהירות של זרימה \(i\) כפי שהיא נראית מהגוף, לא מהקרקע. \(\frac{dm_i}{dt} \gt 0\) לזרימה שנכנסת, \(\lt 0\) לזרימה שיוצאת.
 
-303. **Q:** Mass leaves a body at rate \(R(t)\) (mass per time). Total momentum it has carried away by time \(t\)?
-   **A:** \(\displaystyle\int_0^t R(t')\,\vec v_{\text{out}}(t')\,dt'\), not (mass that left) \(\times\) (current velocity)
-   **Why:** \(\vec v_{\text{out}}(t')\): ground velocity of the bit that left at time \(t'\). Each bit keeps the velocity it had when it left, and that velocity changes over time.
+303. **Q:** מסה עוזבת גוף בקצב \(R(t)\) (מסה ליחידת זמן). התנע הכולל שהיא נשאה איתה עד הזמן \(t\)?
+   **A:** \(\displaystyle\int_0^t R(t')\,\vec v_{\text{out}}(t')\,dt'\), ולא (המסה שעזבה) \(\times\) (המהירות הנוכחית)
+   **Why:** \(\vec v_{\text{out}}(t')\): המהירות ביחס לקרקע של החלק שעזב בזמן \(t'\). כל חלק שומר על המהירות שהייתה לו כשעזב, והמהירות הזו משתנה עם הזמן.
 
 ## 13 Work, energy and power (ahead of lectures)
 
-304. **Q:** Uniform circular motion: does the net force do work?
-   **A:** No
-   **Why:** It's always perpendicular to the velocity, so the speed doesn't change.
+304. **Q:** תנועה מעגלית קצובה: האם הכוח השקול עושה עבודה?
+   **A:** לא
+   **Why:** הוא תמיד מאונך למהירות, ולכן גודל המהירות לא משתנה.
 
-305. **Q:** Work by a constant force over a straight displacement?
+305. **Q:** עבודה של כוח קבוע לאורך העתק ישר?
    **A:** \(W = \vec F\cdot\Delta\vec r = F\,\Delta r\cos\phi\)
-   **Why:** \(\phi\) = angle between \(\vec F\) and \(\Delta\vec r\).
+   **Why:** \(\phi\) היא הזווית בין \(\vec F\) ל-\(\Delta\vec r\).
 
-306. **Q:** Work in general (course sheet)?
+306. **Q:** עבודה (work) במקרה הכללי (דף הקורס)?
    **A:** \(W_{12} = \displaystyle\int_1^2 \vec F\cdot d\vec r\)
-   **Why:** Cut the path into tiny straight pieces. On each one the work is \(\vec F\cdot d\vec r\); add them up.
+   **Why:** מחלקים את המסלול לחתיכות ישרות זעירות. בכל אחת העבודה היא \(\vec F\cdot d\vec r\); מסכמים את כולן.
 
-307. **Q:** Kinetic energy?
+307. **Q:** אנרגיה קינטית (kinetic energy)?
    **A:** \(K = \dfrac{mv^2}{2} = \dfrac{p^2}{2m}\)
-   **Why:** With \(p = mv\): \(\frac{p^2}{2m} = \frac{m^2v^2}{2m} = \frac{mv^2}{2}\).
+   **Why:** עם \(p = mv\): \(\frac{p^2}{2m} = \frac{m^2v^2}{2m} = \frac{mv^2}{2}\).
 
-308. **Q:** Work-energy theorem?
+308. **Q:** משפט עבודה-אנרגיה (work-energy theorem)?
    **A:** \(W_{\text{net}} = \Delta K\)
-   **Why:** Work of the NET force. Comes from integrating \(\vec F = m\vec a\) along the path.
+   **Why:** העבודה של הכוח השקול. מתקבל מאינטגרציה של \(\vec F = m\vec a\) לאורך המסלול.
 
-309. **Q:** Power delivered by a force?
+309. **Q:** הספק (power) שמוסר כוח?
    **A:** \(P = \vec F\cdot\vec v\)
-   **Why:** \(dW = \vec F\cdot d\vec r\); divide by \(dt\).
+   **Why:** \(dW = \vec F\cdot d\vec r\); מחלקים ב-\(dt\).
 
-310. **Q:** Rate of change of kinetic energy (course sheet)?
-   **A:** \(\dfrac{dK}{dt} = \vec F\cdot\vec v\) (net force)
-   **Why:** Differentiate \(\tfrac12 m\,\vec v\cdot\vec v\): you get \(m\vec a\cdot\vec v = \vec F\cdot\vec v\).
+310. **Q:** קצב השינוי של האנרגיה הקינטית (דף הקורס)?
+   **A:** \(\dfrac{dK}{dt} = \vec F\cdot\vec v\) (הכוח השקול)
+   **Why:** גוזרים את \(\tfrac12 m\,\vec v\cdot\vec v\): מקבלים \(m\vec a\cdot\vec v = \vec F\cdot\vec v\).
 
-311. **Q:** Units: joule and watt?
-   **A:** \(1\,\mathrm{J} = 1\,\mathrm{N\cdot m}\),  \(1\,\mathrm{W} = 1\,\mathrm{J/s}\)
+311. **Q:** יחידות: ג׳אול וואט?
+   **A:** \(1\,\mathrm{J} = 1\,\mathrm{N\cdot m}\) ו-\(1\,\mathrm{W} = 1\,\mathrm{J/s}\)
 
-312. **Q:** Work done by a force perpendicular to the velocity?
+312. **Q:** העבודה של כוח שמאונך למהירות?
    **A:** 0
-   **Why:** \(\vec F\cdot\vec v = 0\). Example: the normal force on a fixed surface, the centripetal force.
+   **Why:** \(\vec F\cdot\vec v = 0\). דוגמה: הכוח הנורמלי ממשטח קבוע, הכוח הצנטריפטלי.
 
-313. **Q:** Negative work means?
-   **A:** The force opposes the motion and reduces \(K\)
-   **Why:** Examples: gravity on a ball that is moving up, friction on a sliding block.
+313. **Q:** מה פירוש עבודה שלילית?
+   **A:** הכוח מתנגד לתנועה ומקטין את \(K\)
+   **Why:** דוגמאות: כבידה על כדור שנע כלפי מעלה, חיכוך על גוש שמחליק.
 
-314. **Q:** Work by gravity when a body drops a height \(h\)?
+314. **Q:** העבודה של הכבידה כשגוף יורד גובה \(h\)?
    **A:** \(+mgh\)
-   **Why:** Force and displacement both point down.
+   **Why:** הכוח וההעתק שניהם מכוונים כלפי מטה.
 
-315. **Q:** Work by kinetic friction on a body sliding a distance \(d\) over a fixed surface?
+315. **Q:** העבודה של חיכוך קינטי על גוף שמחליק מרחק \(d\) על משטח קבוע?
    **A:** \(-\mu_k N d\)
-   **Why:** Friction always opposes the sliding.
+   **Why:** החיכוך תמיד מתנגד להחלקה.
 
-316. **Q:** Kinetic energy of a system (course sheet)?
-   **A:** \(K = K_{cm} + K_{int}\), with \(K_{cm} = \dfrac{MV_{cm}^2}{2}\)
-   **Why:** \(K_{int}\) is the motion relative to the center of mass.
+316. **Q:** האנרגיה הקינטית של מערכת (דף הקורס)?
+   **A:** \(K = K_{cm} + K_{int}\), כאשר \(K_{cm} = \dfrac{MV_{cm}^2}{2}\)
+   **Why:** \(K_{int}\) שייכת לתנועה ביחס למרכז המסה.
 
-317. **Q:** Can internal forces change a system's total momentum? Its total kinetic energy?
-   **A:** Momentum: no / Kinetic energy: yes
-   **Why:** Internal forces cancel when you add them, but their work does not. An explosion turns chemical energy into kinetic energy.
+317. **Q:** האם כוחות פנימיים יכולים לשנות את התנע הכולל של מערכת? את האנרגיה הקינטית הכוללת שלה?
+   **A:** תנע: לא / אנרגיה קינטית: כן
+   **Why:** כוחות פנימיים מתבטלים כשמחברים אותם, אבל העבודה שלהם לא. פיצוץ הופך אנרגיה כימית לאנרגיה קינטית.
 
-318. **Q:** Two bodies at rest push apart: which one gets more kinetic energy?
-   **A:** The lighter one: \(\dfrac{K_1}{K_2} = \dfrac{m_2}{m_1}\)
-   **Why:** Both get the same \(p\), and \(K = \frac{p^2}{2m}\). A bullet gets far more energy than the gun.
+318. **Q:** שני גופים במנוחה נדחפים זה מזה: מי מהם מקבל יותר אנרגיה קינטית?
+   **A:** הקל יותר: \(\dfrac{K_1}{K_2} = \dfrac{m_2}{m_1}\)
+   **Why:** שניהם מקבלים אותו גודל תנע \(p\), ו-\(K = \frac{p^2}{2m}\). קליע מקבל הרבה יותר אנרגיה מהרובה.
 
-319. **Q:** Force \(\times\) time gives the change of what? Force \(\times\) distance?
-   **A:** Force \(\times\) time: momentum (impulse) / Force \(\times\) distance: kinetic energy (work)
-   **Why:** For the net force: \(\int\vec F\,dt = \Delta\vec p\) and \(\int\vec F\cdot d\vec r = \Delta K\).
+319. **Q:** כוח \(\times\) זמן נותן את השינוי של מה? כוח \(\times\) דרך?
+   **A:** כוח \(\times\) זמן: תנע (מתקף) / כוח \(\times\) דרך: אנרגיה קינטית (עבודה)
+   **Why:** עבור הכוח השקול: \(\int\vec F\,dt = \Delta\vec p\) ו-\(\int\vec F\cdot d\vec r = \Delta K\).
 
-320. **Q:** Cart loaded with sand at constant speed: does the pushing force's power all become kinetic energy?
-   **A:** No: only half. The other half becomes heat
-   **Why:** Power \(Fv = v^2\frac{dM}{dt}\), but the kinetic energy grows by \(\tfrac12v^2\frac{dM}{dt}\). Each grain is dragged up to speed by friction, an inelastic process.
+320. **Q:** עגלה שנעה במהירות קבועה ומועמס עליה חול: האם כל ההספק של הכוח הדוחף הופך לאנרגיה קינטית?
+   **A:** לא: רק חצי. החצי השני הופך לחום
+   **Why:** ההספק הוא \(Fv = v^2\frac{dM}{dt}\), אבל האנרגיה הקינטית גדלה בקצב \(\tfrac12v^2\frac{dM}{dt}\). כל גרגר נגרר עד למהירות העגלה בגלל חיכוך, תהליך לא אלסטי.
 
-321. **Q:** Kinetic friction coefficient that changes with position, \(\mu(x)\): work done by friction as a body slides from \(x_1\) to \(x_2 \gt x_1\)?
+321. **Q:** מקדם חיכוך קינטי שמשתנה עם המיקום, \(\mu(x)\): העבודה של החיכוך כשגוף מחליק מ-\(x_1\) ל-\(x_2 \gt x_1\)?
    **A:** \(W_f = -\displaystyle\int_{x_1}^{x_2}\mu(x)\,N\,dx\)
-   **Why:** \(-\mu N d\) only works when \(\mu N\) is constant. Otherwise add up \(-\mu N\,dx\) over each small piece of the path.
+   **Why:** הנוסחה \(-\mu N d\) עובדת רק כש-\(\mu N\) קבוע. אחרת סוכמים את \(-\mu N\,dx\) על כל קטע קטן של המסלול.
 
-322. **Q:** Work along a path made of straight pieces parallel to the axes: what simplifies on each piece?
-   **A:** Where \(y\) is constant, \(dy = 0\): only \(\int F_x\,dx\) counts (and the other way round)
-   **Why:** \(\vec F\cdot d\vec r = F_x\,dx + F_y\,dy\). Put the fixed coordinate's value into \(F_x\) before integrating.
+322. **Q:** עבודה לאורך מסלול שמורכב מקטעים ישרים המקבילים לצירים: מה נעשה פשוט יותר בכל קטע?
+   **A:** היכן ש-\(y\) קבוע, \(dy = 0\): נשאר רק \(\int F_x\,dx\) (וכך גם להפך)
+   **Why:** \(\vec F\cdot d\vec r = F_x\,dx + F_y\,dy\). מציבים את הערך של הקואורדינטה הקבועה ב-\(F_x\) לפני האינטגרציה.
 
 ## 14 Potential energy and conservation (ahead of lectures)
 
-323. **Q:** Vertical circle (no friction): how do you relate the speeds at the top and bottom?
-   **A:** Energy conservation between the two points (height difference \(2R\))
-   **Why:** The tension is always perpendicular to the velocity, so it does no work. The speed still changes, because gravity does work.
+323. **Q:** מעגל אנכי (ללא חיכוך): איך מקשרים בין גודל המהירות בנקודה העליונה לגודל המהירות בתחתונה?
+   **A:** שימור אנרגיה בין שתי הנקודות; הפרש הגבהים ביניהן הוא \(2R\)
+   **Why:** המתיחות תמיד מאונכת למהירות, ולכן היא לא עושה עבודה. גודל המהירות בכל זאת משתנה, כי הכבידה עושה עבודה.
 
-324. **Q:** Conservative force?
-   **A:** Its work depends only on the start and end points, not the path
-   **Why:** Equivalently: zero work around any closed path.
+324. **Q:** כוח משמר (conservative force)?
+   **A:** העבודה שלו תלויה רק בנקודות ההתחלה והסיום, לא במסלול
+   **Why:** באופן שקול: העבודה שלו לאורך כל מסלול סגור היא אפס.
 
-325. **Q:** Conservative or not: gravity, spring, friction, drag?
-   **A:** Gravity, spring: conservative. Friction, drag: not.
-   **Why:** Friction's work depends on the length of the path: a longer route loses more energy.
+325. **Q:** משמר או לא: כבידה, קפיץ, חיכוך, גרר?
+   **A:** כבידה, קפיץ: משמרים. חיכוך, גרר: לא.
+   **Why:** העבודה של החיכוך תלויה באורך המסלול: בדרך ארוכה יותר הולכת לאיבוד יותר אנרגיה.
 
-326. **Q:** Force from potential energy in 1D?
+326. **Q:** הכוח מתוך האנרגיה הפוטנציאלית בממד אחד?
    **A:** \(F = -\dfrac{dU}{dx}\)
-   **Why:** The force points toward lower \(U\).
+   **Why:** הכוח מכוון לכיוון שבו \(U\) נמוכה יותר.
 
-327. **Q:** Gravitational potential energy (course sheet)?
+327. **Q:** אנרגיה פוטנציאלית כבידתית (דף הקורס)?
    **A:** \(U_g = -m\vec g\cdot\vec r = mgh\)
-   **Why:** With \(\vec g = -g\hat y\): \(-m(-g)\,y = mgy\).
+   **Why:** עם \(\vec g = -g\hat y\): \(-m(-g)\,y = mgy\).
 
-328. **Q:** Spring potential energy?
+328. **Q:** האנרגיה הפוטנציאלית של קפיץ?
    **A:** \(U_k = \dfrac{k(\Delta l)^2}{2}\)
-   **Why:** \(U = -\int F\,dx = \int kx\,dx\), with \(U = 0\) at the rest length.
+   **Why:** \(U = -\int F\,dx = \int kx\,dx\), כאשר \(U = 0\) באורך הרפוי.
 
-329. **Q:** Mechanical energy?
+329. **Q:** אנרגיה מכנית (mechanical energy)?
    **A:** \(E = K + U\)
-   **Why:** \(K\) is the energy of motion. \(U\) is energy stored in the position (height, spring stretch).
+   **Why:** \(K\) היא אנרגיית התנועה. \(U\) היא אנרגיה שאגורה במיקום (גובה, מתיחה של קפיץ).
 
-330. **Q:** When is mechanical energy conserved?
-   **A:** When only conservative forces do work
-   **Why:** Then the net work is \(-\Delta U\), and the work-energy theorem gives \(\Delta K + \Delta U = 0\).
+330. **Q:** מתי האנרגיה המכנית נשמרת?
+   **A:** כאשר רק כוחות משמרים עושים עבודה
+   **Why:** אז העבודה הכוללת היא \(-\Delta U\), ומשפט עבודה-אנרגיה נותן \(\Delta K + \Delta U = 0\).
 
-331. **Q:** Energy with non-conservative forces (course sheet)?
+331. **Q:** אנרגיה כשיש כוחות לא משמרים (דף הקורס)?
    **A:** \(\Delta E = W_{\text{non-cons}}\)
-   **Why:** Example: friction makes \(W \lt  0\), so \(E\) drops.
+   **Why:** דוגמה: חיכוך נותן \(W \lt  0\), ולכן \(E\) יורדת.
 
-332. **Q:** Speed after falling \(h\) from rest (no air)?
+332. **Q:** גודל המהירות אחרי נפילה מגובה \(h\) ממנוחה (בלי אוויר)?
    **A:** \(v = \sqrt{2gh}\)
-   **Why:** \(mgh = \tfrac12 mv^2\). Mass cancels.
+   **Why:** \(mgh = \tfrac12 mv^2\). המסה מצטמצמת.
 
-333. **Q:** Equilibrium points on a \(U(x)\) graph?
-   **A:** Where \(\dfrac{dU}{dx} = 0\)
-   **Why:** There \(F = -dU/dx = 0\).
+333. **Q:** נקודות שיווי משקל (equilibrium) בגרף של \(U(x)\)?
+   **A:** בנקודות שבהן \(\dfrac{dU}{dx} = 0\)
+   **Why:** שם \(F = -dU/dx = 0\).
 
-334. **Q:** Stable vs unstable equilibrium on \(U(x)\)?
-   **A:** Stable: minimum of \(U\). Unstable: maximum.
-   **Why:** At a minimum, a small push creates a force back toward it.
+334. **Q:** שיווי משקל יציב לעומת לא יציב בגרף של \(U(x)\)?
+   **A:** יציב: מינימום של \(U\). לא יציב: מקסימום.
+   **Why:** במינימום, דחיפה קטנה יוצרת כוח שמחזיר אל הנקודה.
 
-335. **Q:** Where should you put \(U = 0\)?
-   **A:** Anywhere you like
-   **Why:** Only differences in \(U\) affect the physics.
+335. **Q:** איפה צריך לשים \(U = 0\)?
+   **A:** בכל מקום שרוצים
+   **Why:** רק הפרשים ב-\(U\) משפיעים על הפיזיקה.
 
-336. **Q:** Gravitational potential energy of a system?
-   **A:** \(U_g = -M\vec g\cdot\vec R_{cm}\) (= \(Mgh_{cm}\))
-   **Why:** As if all the mass sat at the center of mass.
+336. **Q:** האנרגיה הפוטנציאלית הכבידתית של מערכת?
+   **A:** \(U_g = -M\vec g\cdot\vec R_{cm}\), כלומר \(Mgh_{cm}\)
+   **Why:** כאילו כל המסה נמצאת במרכז המסה.
 
-337. **Q:** Energy or Newton's laws: which one do you use?
-   **A:** Energy for speeds at given positions; Newton when you need forces, accelerations or time
-   **Why:** Energy conservation has no time in it, and it skips forces that do no work.
+337. **Q:** אנרגיה או חוקי ניוטון: במה משתמשים?
+   **A:** אנרגיה לגודל המהירות במיקומים נתונים; ניוטון כשצריך כוחות, תאוצות או זמן
+   **Why:** בשימור אנרגיה אין זמן, והוא מדלג על כוחות שלא מבצעים עבודה.
 
-338. **Q:** Energy diagram \(U(x)\) with total energy \(E\): where are the turning points?
-   **A:** Where \(U(x) = E\)
-   **Why:** There \(K = E - U = 0\): the body stops for an instant and turns back.
+338. **Q:** דיאגרמת אנרגיה \(U(x)\) עם אנרגיה כוללת \(E\): איפה נקודות החזרה (turning points)?
+   **A:** איפה ש-\(U(x) = E\)
+   **Why:** שם \(K = E - U = 0\): הגוף נעצר לרגע וחוזר לאחור.
 
-339. **Q:** Energy diagram: where can a body with energy \(E\) be?
-   **A:** Only where \(U(x) \le E\)
-   **Why:** \(K = E - U\) can't be negative.
+339. **Q:** דיאגרמת אנרגיה: איפה יכול להימצא גוף עם אנרגיה \(E\)?
+   **A:** רק איפה ש-\(U(x) \le E\)
+   **Why:** \(K = E - U\) לא יכולה להיות שלילית.
 
-340. **Q:** 1D motion with energy conserved: how do you get the time to go from \(x_1\) to \(x_2\)?
+340. **Q:** תנועה חד-ממדית עם שימור אנרגיה: איך מקבלים את הזמן שלוקח לעבור מ-\(x_1\) ל-\(x_2\)?
    **A:** \(t = \displaystyle\int_{x_1}^{x_2}\frac{dx}{\sqrt{\frac{2}{m}\left(E - U(x)\right)}}\)
-   **Why:** Solve \(E = \tfrac12m\dot x^2 + U(x)\) for \(\dot x = \frac{dx}{dt}\), then separate. Written for motion toward larger \(x\).
+   **Why:** פותרים את \(E = \tfrac12m\dot x^2 + U(x)\) עבור \(\dot x = \frac{dx}{dt}\), ואז מפרידים משתנים. הנוסחה כתובה לתנועה בכיוון שבו \(x\) גדל.
 
-341. **Q:** Gravitational potential energy of \(m\) at distance \(r\) from a mass \(M\) (or outside a uniform sphere)?
-   **A:** \(U = -\dfrac{GMm}{r}\), zero at \(r\to\infty\)
-   **Why:** \(F_r = -\frac{dU}{dr} = -\frac{GMm}{r^2}\), attractive. \(U \lt 0\) because work is needed to pull the two apart.
+341. **Q:** האנרגיה הפוטנציאלית הכבידתית של \(m\) במרחק \(r\) ממסה \(M\) (או מחוץ לכדור אחיד)?
+   **A:** \(U = -\dfrac{GMm}{r}\), ואפס כאשר \(r\to\infty\)
+   **Why:** \(F_r = -\frac{dU}{dr} = -\frac{GMm}{r^2}\), כוח מושך. \(U \lt 0\) כי צריך להשקיע עבודה כדי להרחיק את שני הגופים זה מזה.
 
-342. **Q:** How is \(mgh\) related to \(-\dfrac{GMm}{r}\)?
-   **A:** \(mgh\) is the first term of \(U(R + h) - U(R)\), valid for \(h \ll R\)
-   **Why:** \(-\frac{GMm}{R+h} + \frac{GMm}{R} \approx \frac{GMm}{R^2}h = mgh\). For large heights use the full \(-\frac{GMm}{r}\).
+342. **Q:** איך \(mgh\) קשור לביטוי \(-\dfrac{GMm}{r}\)?
+   **A:** \(mgh\) הוא האיבר הראשון של \(U(R + h) - U(R)\), תקף עבור \(h \ll R\)
+   **Why:** \(-\frac{GMm}{R+h} + \frac{GMm}{R} \approx \frac{GMm}{R^2}h = mgh\). בגבהים גדולים משתמשים בביטוי המלא \(-\frac{GMm}{r}\).
 
-343. **Q:** How do you find the escape speed from a planet's surface?
-   **A:** Set the total energy to 0: \(\tfrac12mv^2 - \dfrac{GMm}{R} = 0\), so \(v = \sqrt{\dfrac{2GM}{R}}\)
-   **Why:** That is just enough to reach \(r\to\infty\) with zero speed left. It ignores air and the planet's spin.
+343. **Q:** איך מוצאים את מהירות המילוט (escape speed) מפני השטח של כוכב לכת?
+   **A:** קובעים שהאנרגיה הכוללת היא 0: \(\tfrac12mv^2 - \dfrac{GMm}{R} = 0\), ולכן \(v = \sqrt{\dfrac{2GM}{R}}\)
+   **Why:** זה בדיוק מספיק כדי להגיע עד \(r\to\infty\) כך שלא נשארת לגוף מהירות בכלל. מתעלמים מהאוויר ומהסיבוב של כוכב הלכת.
 
-344. **Q:** Body sliding on the outside of a smooth sphere (radius \(R\)): how do you find where it leaves the surface?
-   **A:** Set \(N = 0\) in \(mg\cos\theta - N = \dfrac{mv^2}{R}\), with \(v^2\) from energy conservation
-   **Why:** \(\theta\) is measured from the top. Contact ends where the surface would have to pull the body instead of pushing it.
+344. **Q:** גוף מחליק על הצד החיצוני של כדור חלק ברדיוס \(R\): איך מוצאים איפה הוא עוזב את המשטח?
+   **A:** מציבים \(N = 0\) ב-\(mg\cos\theta - N = \dfrac{mv^2}{R}\), כאשר \(v^2\) מחושב משימור אנרגיה
+   **Why:** \(\theta\) נמדדת מהנקודה העליונה. המגע נגמר במקום שבו המשטח היה צריך למשוך את הגוף במקום לדחוף אותו.
 
 ## 15 Collisions (ahead of lectures)
 
-345. **Q:** Why is momentum conserved in a collision?
-   **A:** Collision forces are internal and act briefly; external impulse during it is negligible
+345. **Q:** למה התנע נשמר בהתנגשות?
+   **A:** כוחות ההתנגשות פנימיים ופועלים לזמן קצר; המתקף החיצוני בזמן ההתנגשות זניח
 
-346. **Q:** Elastic collision?
-   **A:** Kinetic energy is conserved too
-   **Why:** Momentum is conserved as well. Example: billiard balls, to a good approximation.
+346. **Q:** התנגשות אלסטית (elastic collision)?
+   **A:** גם האנרגיה הקינטית נשמרת
+   **Why:** גם התנע נשמר. דוגמה: כדורי ביליארד, בקירוב טוב.
 
-347. **Q:** Inelastic collision?
-   **A:** Kinetic energy is not conserved (some goes to heat, deformation)
-   **Why:** Momentum is still conserved.
+347. **Q:** התנגשות לא אלסטית (inelastic collision)?
+   **A:** האנרגיה הקינטית לא נשמרת (חלק ממנה הופך לחום ולעיוות)
+   **Why:** התנע עדיין נשמר.
 
-348. **Q:** Perfectly inelastic (bodies stick): final velocity?
+348. **Q:** התנגשות פלסטית לחלוטין (הגופים נדבקים): המהירות הסופית?
    **A:** \(v_f = \dfrac{m_1v_1 + m_2v_2}{m_1 + m_2}\)
-   **Why:** Momentum conservation with one common final velocity.
+   **Why:** שימור תנע עם מהירות סופית משותפת אחת.
 
-349. **Q:** 1D elastic, equal masses, one initially at rest?
-   **A:** They swap velocities
-   **Why:** Momentum gives \(v_1 = v_1' + v_2'\), and the reversed relative velocity gives \(v_2' - v_1' = v_1\). Together: \(v_1' = 0\), \(v_2' = v_1\).
+349. **Q:** התנגשות אלסטית בממד אחד, מסות שוות, אחד הגופים במנוחה בהתחלה?
+   **A:** הגופים מחליפים מהירויות
+   **Why:** שימור התנע נותן \(v_1 = v_1' + v_2'\), והיפוך המהירות היחסית נותן \(v_2' - v_1' = v_1\). יחד: \(v_1' = 0\) ו-\(v_2' = v_1\).
 
-350. **Q:** 1D elastic collision: what happens to the relative velocity?
-   **A:** It reverses: \(v_2' - v_1' = -(v_2 - v_1)\)
-   **Why:** It follows from momentum and energy conservation together. It holds only for elastic collisions.
+350. **Q:** התנגשות אלסטית בממד אחד: מה קורה למהירות היחסית?
+   **A:** היא מתהפכת: \(v_2' - v_1' = -(v_2 - v_1)\)
+   **Why:** זה נובע משימור התנע ומשימור האנרגיה יחד. זה נכון רק בהתנגשויות אלסטיות.
 
-351. **Q:** 1D elastic collision: which two equations do you solve?
-   **A:** Momentum conservation, plus either energy conservation or "relative velocity reverses"
-   **Why:** The relative-velocity rule is the energy equation already simplified. It's linear, so it's much easier to solve.
+351. **Q:** התנגשות אלסטית בממד אחד: אילו שתי משוואות פותרים?
+   **A:** שימור תנע, ועוד אחת מהשתיים: שימור אנרגיה או "המהירות היחסית מתהפכת"
+   **Why:** כלל המהירות היחסית הוא משוואת האנרגיה אחרי פישוט. הוא ליניארי, ולכן הרבה יותר קל לפתור אותו.
 
-352. **Q:** A ball dropped from height \(h\) bounces back up to \(h'\). How do you get the floor's impulse?
-   **A:** \(v = \sqrt{2gh}\) and \(v' = \sqrt{2gh'}\) from energy, then \(I = m(v + v')\), upward
-   **Why:** The velocity reverses, so the speeds add. Gravity's impulse during the short contact is ignored.
+352. **Q:** כדור שמופל מגובה \(h\) ניתז בחזרה עד גובה \(h'\). איך מקבלים את המתקף של הרצפה?
+   **A:** \(v = \sqrt{2gh}\) ו-\(v' = \sqrt{2gh'}\) מאנרגיה, ואז \(I = m(v + v')\), כלפי מעלה
+   **Why:** המהירות מתהפכת, ולכן גודלי המהירויות מתחברים. מתעלמים מהמתקף של הכבידה בזמן המגע הקצר.
 
-353. **Q:** Elastic collision seen in the CM frame: what changes?
-   **A:** Only the directions; each body keeps its speed
-   **Why:** In the CM frame \(\vec p_1 = -\vec p_2\), before and after. Then energy conservation, \(\frac{p^2}{2m_1} + \frac{p^2}{2m_2}\) = const, keeps the same \(|\vec p|\).
+353. **Q:** התנגשות אלסטית במערכת מרכז המסה: מה משתנה?
+   **A:** רק הכיוונים; כל גוף שומר על גודל המהירות שלו
+   **Why:** במערכת מרכז המסה \(\vec p_1 = -\vec p_2\), לפני ואחרי. לכן שימור האנרגיה, \(\frac{p^2}{2m_1} + \frac{p^2}{2m_2}\) קבוע, שומר על אותו \(|\vec p|\).
 
-354. **Q:** Elastic collision, equal masses, one at rest, NOT head-on: angle between the final velocities?
+354. **Q:** התנגשות אלסטית, מסות שוות, אחד הגופים במנוחה, לא חזיתית: הזווית בין המהירויות הסופיות?
    **A:** \(90^\circ\)
-   **Why:** Momentum: \(\vec v = \vec v_1' + \vec v_2'\). Energy: \(v^2 = v_1'^2 + v_2'^2\), which with the first holds only if \(\vec v_1'\cdot\vec v_2' = 0\).
+   **Why:** תנע: \(\vec v = \vec v_1' + \vec v_2'\). אנרגיה: \(v^2 = v_1'^2 + v_2'^2\), ויחד עם המשוואה הראשונה זה מתקיים רק אם \(\vec v_1'\cdot\vec v_2' = 0\).
 
-355. **Q:** The most kinetic energy a collision can lose (no external force)?
-   **A:** The kinetic energy relative to the CM, \(K_{int}\). It is all lost when the bodies stick
-   **Why:** Momentum fixes \(\vec V_{cm}\), so \(\tfrac12MV_{cm}^2\) can't change. Only \(K_{int}\) can turn into heat.
+355. **Q:** האנרגיה הקינטית המקסימלית שהתנגשות יכולה לאבד (ללא כוח חיצוני)?
+   **A:** האנרגיה הקינטית ביחס למרכז המסה, \(K_{int}\). כולה אובדת כשהגופים נצמדים
+   **Why:** התנע קובע את \(\vec V_{cm}\), ולכן \(\tfrac12MV_{cm}^2\) לא יכולה להשתנות. רק \(K_{int}\) יכולה להפוך לחום.
 
-356. **Q:** 1D elastic, target at rest, hit at speed \(v\): a very light body hits a very heavy one? A very heavy body hits a very light one?
-   **A:** Light hits heavy: it bounces back at about \(-v\) / Heavy hits light: the light one flies off at about \(2v\)
-   **Why:** The heavy body hardly changes speed. Relative to it, the light one just reverses its velocity (the relative velocity reverses).
+356. **Q:** התנגשות אלסטית חד-ממדית, המטרה במנוחה, הפגיעה במהירות \(v\): גוף קל מאוד פוגע בכבד מאוד? גוף כבד מאוד פוגע בקל מאוד?
+   **A:** קל פוגע בכבד: הוא חוזר לאחור, במהירות של בערך \(-v\) / כבד פוגע בקל: הקל עף במהירות של בערך \(2v\)
+   **Why:** הגוף הכבד כמעט לא משנה את מהירותו. ביחס אליו, הקל פשוט הופך את כיוון מהירותו (המהירות היחסית מתהפכת).
 
 ## 16 Rotation kinematics (ahead of lectures)
 
-357. **Q:** Angular velocity and angular acceleration (course sheet)?
+357. **Q:** מהירות זוויתית ותאוצה זוויתית (angular acceleration) (דף הקורס)?
    **A:** \(\omega = \dfrac{d\varphi}{dt},\quad \alpha = \dfrac{d\omega}{dt}\)
 
-358. **Q:** Constant \(\alpha\): \(\varphi(t)\)?
+358. **Q:** \(\alpha\) קבועה: \(\varphi(t)\)?
    **A:** \(\varphi = \varphi_0 + \omega_0 t + \tfrac12\alpha t^2\)
-   **Why:** Same form as \(x(t)\) with constant \(a\).
+   **Why:** אותה צורה כמו \(x(t)\) עם \(a\) קבועה.
 
-359. **Q:** Speed of a point at distance \(r\) from the axis (course sheet)?
+359. **Q:** גודל המהירות של נקודה במרחק \(r\) מהציר (דף הקורס)?
    **A:** \(v = |\omega|\,r\)
-   **Why:** The arc length is \(s = r\varphi\); differentiate with \(r\) fixed.
+   **Why:** אורך הקשת הוא \(s = r\varphi\); גוזרים כש-\(r\) קבוע.
 
-360. **Q:** Tangential acceleration on a circle (course sheet)?
+360. **Q:** תאוצה משיקית על מעגל (דף הקורס)?
    **A:** \(a_t = \alpha r\)
-   **Why:** Differentiate \(v = \omega r\) with \(r\) fixed.
+   **Why:** גוזרים את \(v = \omega r\) כש-\(r\) קבוע.
 
-361. **Q:** Radial (centripetal) acceleration (course sheet)?
+361. **Q:** התאוצה הרדיאלית, כלומר הצנטריפטלית (דף הקורס)?
    **A:** \(a_r = \omega^2 r\)
-   **Why:** It is \(\frac{v^2}{r}\) with \(v = \omega r\).
+   **Why:** זו \(\frac{v^2}{r}\) עם \(v = \omega r\).
 
-362. **Q:** Total acceleration size on a circle with changing speed?
+362. **Q:** גודל התאוצה הכוללת על מעגל כשגודל המהירות משתנה?
    **A:** \(\sqrt{a_t^2 + a_r^2}\)
-   **Why:** The two components are perpendicular.
+   **Why:** שני הרכיבים מאונכים זה לזה.
 
-363. **Q:** Direction of the angular velocity vector?
-   **A:** Along the axis, by the right-hand rule
-   **Why:** Fingers curl with the rotation; thumb points along \(\vec\omega\).
+363. **Q:** הכיוון של וקטור המהירות הזוויתית?
+   **A:** לאורך הציר, לפי כלל יד ימין
+   **Why:** האצבעות מתעקלות עם הסיבוב; האגודל מכוון לאורך \(\vec\omega\).
 
-364. **Q:** Vector \(\vec A\) of fixed length rotating with angular velocity \(\vec\omega\): \(\dfrac{d\vec A}{dt}\)?
+364. **Q:** וקטור \(\vec A\) באורך קבוע שמסתובב במהירות זוויתית \(\vec\omega\): \(\dfrac{d\vec A}{dt}\)?
    **A:** \(\vec\omega\times\vec A\)
-   **Why:** The tip moves on a circle around \(\vec\omega\), perpendicular to both. Example: \(\dot{\hat r} = \dot\theta\,\hat\theta\) is this with \(\vec\omega = \dot\theta\,\hat k\).
+   **Why:** הקצה שלו נע על מעגל סביב \(\vec\omega\), בניצב לשניהם. דוגמה: \(\dot{\hat r} = \dot\theta\,\hat\theta\) הוא המקרה הזה עם \(\vec\omega = \dot\theta\,\hat k\).
 
-365. **Q:** Point of a body rotating about a fixed axis through the origin: velocity?
+365. **Q:** נקודה בגוף שמסתובב סביב ציר קבוע שעובר דרך הראשית: המהירות?
    **A:** \(\vec v = \vec\omega\times\vec r\)
-   **Why:** Its size is \(\omega r\sin\phi\) (\(\phi\): angle between \(\vec\omega\) and \(\vec r\)), which is \(\omega\) times the distance from the axis. It points along the point's circle.
+   **Why:** גודלה \(\omega r\sin\phi\), כאשר \(\phi\) היא הזווית בין \(\vec\omega\) ל-\(\vec r\); זה \(\omega\) כפול המרחק מהציר. היא בכיוון המשיק למעגל של הנקודה.
 
 ## 17 Torque and angular momentum (ahead of lectures)
 
-366. **Q:** Torque (course sheet)?
+366. **Q:** מומנט כוח (מומנט פיתול) (torque) לפי דף הקורס?
    **A:** \(\vec\tau = \vec r\times\vec F\)
-   **Why:** It measures how strongly a force turns a body about the point that \(\vec r\) is measured from.
+   **Why:** הוא מודד כמה חזק כוח מסובב גוף סביב הנקודה שממנה נמדד \(\vec r\).
 
-367. **Q:** Size of torque?
-   **A:** \(\tau = rF\sin\phi\) = force × lever arm
-   **Why:** \(\phi\) = angle between \(\vec r\) and \(\vec F\). Lever arm = \(r\sin\phi\).
+367. **Q:** גודל מומנט הכוח?
+   **A:** \(\tau = rF\sin\phi\), כלומר כוח כפול זרוע הכוח
+   **Why:** \(\phi\) היא הזווית בין \(\vec r\) ל-\(\vec F\). זרוע הכוח היא \(r\sin\phi\).
 
-368. **Q:** When is the torque about a point zero?
-   **A:** When \(\vec F\) is along \(\vec r\) (its line passes through the point), or \(\vec r = 0\)
-   **Why:** Then the lever arm is zero: the force can't turn the body about that point.
+368. **Q:** מתי מומנט הכוח סביב נקודה הוא אפס?
+   **A:** כאשר \(\vec F\) לאורך \(\vec r\) (קו הפעולה שלו עובר דרך הנקודה), או כאשר \(\vec r = 0\)
+   **Why:** אז זרוע הכוח היא אפס: הכוח לא יכול לסובב את הגוף סביב הנקודה הזאת.
 
-369. **Q:** Angular momentum of a particle (course sheet)?
+369. **Q:** התנע הזוויתי (angular momentum) של חלקיק (דף הקורס)?
    **A:** \(\vec\ell = \vec r\times\vec p\)
-   **Why:** The rotational version of momentum, about the point that \(\vec r\) is measured from.
+   **Why:** הגרסה הסיבובית של התנע, סביב הנקודה שממנה נמדד \(\vec r\).
 
-370. **Q:** Do \(\vec\tau\) and \(\vec\ell\) depend on the choice of origin?
-   **A:** Yes
-   **Why:** Both use \(\vec r\), which is measured from that point.
+370. **Q:** האם \(\vec\tau\) ו-\(\vec\ell\) תלויים בבחירת הראשית?
+   **A:** כן
+   **Why:** שניהם משתמשים ב-\(\vec r\), שנמדד מהנקודה הזאת.
 
-371. **Q:** Rotational Newton's 2nd law (course sheet)?
+371. **Q:** החוק השני של ניוטון לסיבוב (דף הקורס)?
    **A:** \(\dfrac{d\vec L}{dt} = \sum\vec\tau_{\text{ext}}\)
-   **Why:** Torques from internal forces cancel (for central forces).
+   **Why:** המומנטים של הכוחות הפנימיים מתבטלים (כשהם כוחות מרכזיים).
 
-372. **Q:** When is angular momentum conserved?
-   **A:** When the net external torque (about that point) is zero
-   **Why:** From \(\frac{d\vec L}{dt} = \sum\vec\tau_{\text{ext}}\): zero torque means \(\vec L\) doesn't change.
+372. **Q:** מתי התנע הזוויתי נשמר?
+   **A:** כאשר מומנט הכוח החיצוני השקול (סביב אותה נקודה) הוא אפס
+   **Why:** מתוך \(\frac{d\vec L}{dt} = \sum\vec\tau_{\text{ext}}\): מומנט אפס פירושו ש-\(\vec L\) לא משתנה.
 
-373. **Q:** Particle moving in a straight line at constant velocity: \(\vec\ell\) about the origin?
-   **A:** Constant (\(= mvd\), \(d\) = perpendicular distance to the line)
-   **Why:** No force, so no torque.
+373. **Q:** חלקיק שנע בקו ישר במהירות קבועה: \(\vec\ell\) סביב הראשית?
+   **A:** קבוע, וגודלו \(= mvd\); כאן \(d\) הוא המרחק הניצב מהראשית אל הקו
+   **Why:** אין כוח, ולכן אין מומנט כוח.
 
-374. **Q:** Rigid body about a fixed axis: angular momentum along the axis (course sheet)?
+374. **Q:** גוף קשיח סביב ציר קבוע: התנע הזוויתי לאורך הציר (דף הקורס)?
    **A:** \(L = I\omega\)
-   **Why:** Like \(p = mv\): \(I\) plays the role of the mass and \(\omega\) of the velocity.
+   **Why:** כמו \(p = mv\): \(I\) ממלא את התפקיד של המסה ו-\(\omega\) של המהירות.
 
-375. **Q:** Rigid body about a fixed axis: Newton's 2nd law (course sheet)?
+375. **Q:** גוף קשיח סביב ציר קבוע: החוק השני של ניוטון (דף הקורס)?
    **A:** \(\sum\tau = I\alpha\)
-   **Why:** Like \(F = ma\). It is \(\frac{dL}{dt} = \tau\) with \(L = I\omega\) and constant \(I\).
+   **Why:** כמו \(F = ma\). זה \(\frac{dL}{dt} = \tau\) עם \(L = I\omega\) ועם \(I\) קבוע.
 
-376. **Q:** Angular momentum of a system (course sheet)?
-   **A:** \(\vec L = \vec L_{cm} + \vec L_{int}\), with \(\vec L_{cm} = M\vec R_{cm}\times\vec V_{cm}\)
+376. **Q:** התנע הזוויתי של מערכת (דף הקורס)?
+   **A:** \(\vec L = \vec L_{cm} + \vec L_{int}\), כאשר \(\vec L_{cm} = M\vec R_{cm}\times\vec V_{cm}\)
 
-377. **Q:** Skater pulls her arms in. What happens and why?
-   **A:** Spins faster: \(I\) drops, and \(L = I\omega\) is conserved
+377. **Q:** מחליקה על הקרח מקרבת את הידיים לגוף. מה קורה ולמה?
+   **A:** מסתובבת מהר יותר: \(I\) נעשה קטן יותר, ו-\(L = I\omega\) נשמר
 
-378. **Q:** Conditions for a rigid body in static equilibrium?
-   **A:** \(\sum\vec F = 0\) and \(\sum\vec\tau = 0\)
-   **Why:** If \(\sum\vec F = 0\), the total torque is the same about every point, so pick any convenient point.
+378. **Q:** התנאים לשיווי משקל סטטי של גוף קשיח?
+   **A:** \(\sum\vec F = 0\) וגם \(\sum\vec\tau = 0\)
+   **Why:** אם \(\sum\vec F = 0\), מומנט הכוח הכולל זהה סביב כל נקודה, ולכן בוחרים כל נקודה נוחה.
 
-379. **Q:** Atwood machine whose pulley has moment of inertia \(I\) (rope doesn't slip): are the two tensions equal?
-   **A:** No: \((T_1 - T_2)R = I\alpha\), with \(\alpha = \dfrac{a}{R}\)
-   **Why:** The difference of the tensions gives the torque that spins the pulley up. Only a massless pulley (\(I = 0\)) has equal tensions.
+379. **Q:** מכונת אטווד שלגלגלת שלה יש מומנט התמד \(I\) (החבל לא מחליק): האם שתי המתיחויות שוות?
+   **A:** לא: \((T_1 - T_2)R = I\alpha\), כאשר \(\alpha = \dfrac{a}{R}\)
+   **Why:** הפרש המתיחויות נותן את מומנט הכוח שמאיץ את סיבוב הגלגלת. רק לגלגלת חסרת מסה, \(I = 0\), יש מתיחויות שוות.
 
-380. **Q:** Torque of gravity on an extended body (uniform \(\vec g\))?
-   **A:** \(\vec\tau = \vec R_{cm}\times M\vec g\): as if all the weight acted at the CM
-   **Why:** \(\sum\vec r_j\times m_j\vec g = \left(\sum m_j\vec r_j\right)\times\vec g\). So gravity gives no torque about the CM itself.
+380. **Q:** מומנט הכוח של הכבידה על גוף בעל ממדים, כאשר \(\vec g\) אחיד?
+   **A:** \(\vec\tau = \vec R_{cm}\times M\vec g\): כאילו כל המשקל פועל במרכז המסה
+   **Why:** \(\sum\vec r_j\times m_j\vec g = \left(\sum m_j\vec r_j\right)\times\vec g\). לכן הכבידה לא נותנת מומנט כוח סביב מרכז המסה עצמו.
 
-381. **Q:** Angular impulse?
+381. **Q:** מתקף זוויתי (angular impulse)?
    **A:** \(\displaystyle\int\vec\tau\,dt = \Delta\vec L\)
-   **Why:** Integrate \(\frac{d\vec L}{dt} = \vec\tau\) over time, just like \(\int\vec F\,dt = \Delta\vec p\).
+   **Why:** מבצעים אינטגרל בזמן על \(\frac{d\vec L}{dt} = \vec\tau\), בדיוק כמו \(\int\vec F\,dt = \Delta\vec p\).
 
-382. **Q:** Power delivered by a torque on a body rotating about a fixed axis?
+382. **Q:** ההספק שמספק מומנט כוח לגוף שמסתובב סביב ציר קבוע?
    **A:** \(P = \tau\omega\)
-   **Why:** Only the tangential part \(F_t\) of a force at radius \(r\) does work: \(dW = F_tr\,d\theta = \tau\,d\theta\). Divide by \(dt\).
+   **Why:** רק החלק המשיקי \(F_t\) של כוח שפועל ברדיוס \(r\) עושה עבודה: \(dW = F_tr\,d\theta = \tau\,d\theta\). מחלקים ב-\(dt\).
 
 ## 18 Rigid bodies (ahead of lectures)
 
-383. **Q:** Moment of inertia (course sheet)?
-   **A:** \(I = \sum_i m_i R_i^2\), \(R_i\) = distance from the AXIS
-   **Why:** Distance from the axis, not from the origin.
+383. **Q:** מומנט התמד (moment of inertia) (דף הקורס)?
+   **A:** \(I = \sum_i m_i R_i^2\), כאשר \(R_i\) הוא המרחק מהציר
+   **Why:** המרחק מהציר, לא מהראשית.
 
-384. **Q:** Units of \(I\)?
+384. **Q:** היחידות של \(I\)?
    **A:** \(\mathrm{kg\cdot m^2}\)
-   **Why:** Mass times distance squared, from \(I = \sum m_iR_i^2\).
+   **Why:** מסה כפול מרחק בריבוע, מתוך \(I = \sum m_iR_i^2\).
 
-385. **Q:** Parallel-axis (Steiner) theorem?
+385. **Q:** משפט שטיינר (parallel-axis theorem)?
    **A:** \(I_O = I_{cm} + Md^2\)
-   **Why:** \(d\) = distance between the two parallel axes; one must pass through the center of mass.
+   **Why:** \(d\) הוא המרחק בין שני הצירים המקבילים; אחד מהם חייב לעבור דרך מרכז המסה.
 
-386. **Q:** About which of many parallel axes is \(I\) smallest?
-   **A:** The one through the center of mass
-   **Why:** Steiner: any other axis adds \(Md^2 \gt  0\).
+386. **Q:** סביב איזה מבין צירים מקבילים רבים \(I\) הכי קטן?
+   **A:** סביב הציר שעובר דרך מרכז המסה
+   **Why:** לפי שטיינר, כל ציר אחר מוסיף \(Md^2 \gt  0\).
 
-387. **Q:** Thin ring (hoop), axis through its center perpendicular to its plane?
+387. **Q:** טבעת דקה (חישוק), ציר דרך מרכזה ומאונך למישור שלה?
    **A:** \(MR^2\)
-   **Why:** All the mass is at distance \(R\).
+   **Why:** כל המסה נמצאת במרחק \(R\).
 
-388. **Q:** Uniform disk (or solid cylinder), axis through its center perpendicular to its face?
+388. **Q:** דסקה אחידה (או גליל מלא), ציר דרך מרכזה ומאונך למישור הדסקה (לבסיס הגליל)?
    **A:** \(\tfrac12 MR^2\)
-   **Why:** Less than the ring's \(MR^2\), because most of the mass is closer to the axis than \(R\).
+   **Why:** פחות מה-\(MR^2\) של הטבעת, כי רוב המסה קרובה לציר יותר מ-\(R\).
 
-389. **Q:** Thin rod of length \(L\) about its center (perpendicular axis)?
+389. **Q:** מוט דק באורך \(L\) סביב מרכזו (ציר מאונך)?
    **A:** \(\tfrac{1}{12}ML^2\)
 
-390. **Q:** Thin rod of length \(L\) about one end (perpendicular axis)?
+390. **Q:** מוט דק באורך \(L\) סביב אחד מקצותיו (ציר מאונך)?
    **A:** \(\tfrac13 ML^2\)
-   **Why:** Steiner: \(\frac{1}{12}ML^2 + M(\frac{L}{2})^2\).
+   **Why:** לפי שטיינר: \(\frac{1}{12}ML^2 + M(\frac{L}{2})^2\).
 
-391. **Q:** Solid sphere about a diameter?
+391. **Q:** כדור מלא, סביב קוטר?
    **A:** \(\tfrac25 MR^2\)
-   **Why:** Less than the shell's \(\tfrac23MR^2\): the mass is spread inward, closer to the axis.
+   **Why:** קטן מזה של הקליפה, \(\tfrac23MR^2\): המסה מפוזרת פנימה, קרוב יותר לציר.
 
-392. **Q:** Thin spherical shell about a diameter?
+392. **Q:** קליפה כדורית דקה, סביב קוטר?
    **A:** \(\tfrac23 MR^2\)
 
-393. **Q:** Kinetic energy of a rigid body (course sheet)?
+393. **Q:** אנרגיה קינטית של גוף קשיח (דף הקורס)?
    **A:** \(K = \dfrac{MV_{cm}^2}{2} + \dfrac{I_{cm}\omega^2}{2}\)
-   **Why:** Motion of the center of mass + rotation about it.
+   **Why:** תנועת מרכז המסה, ועוד סיבוב סביבו.
 
-394. **Q:** Rolling without slipping: relation between \(v_{cm}\) and \(\omega\)?
+394. **Q:** גלגול ללא החלקה (rolling without slipping): הקשר בין \(v_{cm}\) ל-\(\omega\)?
    **A:** \(v_{cm} = \omega R\)
-   **Why:** The contact point is momentarily at rest.
+   **Why:** נקודת המגע נמצאת במנוחה רגעית.
 
-395. **Q:** Rolling without slipping: velocity of the contact point?
+395. **Q:** גלגול ללא החלקה: המהירות של נקודת המגע?
    **A:** 0
    **Why:** \(v_{cm} - \omega R = 0\).
 
-396. **Q:** Rolling without slipping down a slope: how do you find the acceleration?
-   **A:** Newton for the center of mass + torque about the center, linked by \(a = \alpha R\)
-   **Why:** Friction appears in both equations; the rolling condition lets you eliminate it. Energy conservation also works.
+396. **Q:** גלגול ללא החלקה במורד מדרון: איך מוצאים את התאוצה?
+   **A:** חוק ניוטון למרכז המסה ומשוואת מומנט כוח סביב המרכז, מקושרות דרך \(a = \alpha R\)
+   **Why:** החיכוך מופיע בשתי המשוואות; תנאי הגלגול מאפשר לבטל אותו. גם שימור אנרגיה עובד.
 
-397. **Q:** Race down a slope, rolling without slipping: hoop vs solid disk. Who wins?
-   **A:** The disk
-   **Why:** Smaller \(I/(MR^2)\) (½ vs 1), so less energy goes into spinning.
+397. **Q:** מרוץ במורד מדרון, גלגול ללא החלקה: חישוק מול דיסקה מלאה. מי מנצח?
+   **A:** הדיסקה
+   **Why:** \(I/(MR^2)\) קטן יותר (חצי לעומת אחד), ולכן פחות אנרגיה הולכת לסיבוב.
 
-398. **Q:** Does static friction do work on a body rolling without slipping?
-   **A:** No
-   **Why:** It acts at the contact point, which isn't moving.
+398. **Q:** האם החיכוך הסטטי מבצע עבודה על גוף שמתגלגל ללא החלקה?
+   **A:** לא
+   **Why:** הוא פועל בנקודת המגע, שאינה זזה.
 
-399. **Q:** Moment of inertia of a continuous body?
-   **A:** \(I = \displaystyle\int r_\perp^2\,dm\), with \(r_\perp\) = distance from the axis
-   **Why:** The sum \(\sum m_iR_i^2\) with the mass spread out. Write \(dm\) the same way as for the center of mass.
+399. **Q:** מומנט ההתמד של גוף רציף?
+   **A:** \(I = \displaystyle\int r_\perp^2\,dm\), כאשר \(r_\perp\) הוא המרחק מהציר
+   **Why:** זה הסכום \(\sum m_iR_i^2\) כשהמסה מפוזרת ברציפות. כותבים את \(dm\) באותה דרך כמו במרכז המסה.
 
-400. **Q:** Perpendicular-axis theorem (flat body in the \(xy\) plane)?
+400. **Q:** משפט הצירים המאונכים (perpendicular-axis theorem), לגוף שטוח במישור \(xy\)?
    **A:** \(I_z = I_x + I_y\)
-   **Why:** For each piece, distance\(^2\) from the \(z\) axis is \(x^2 + y^2\). Only for flat bodies; example: a disk has \(I_x = \frac14MR^2\).
+   **Why:** עבור כל חלק, ריבוע המרחק מציר \(z\) הוא \(x^2 + y^2\). המשפט נכון רק לגופים שטוחים; דוגמה: לדסקה \(I_x = \frac14MR^2\).
 
-401. **Q:** Physical pendulum (a body swinging about a fixed pivot), small angles: \(\omega\)?
+401. **Q:** מטוטלת פיזיקלית (physical pendulum) (גוף שמתנדנד סביב ציר תלייה קבוע), זוויות קטנות: \(\omega\)?
    **A:** \(\omega = \sqrt{\dfrac{Mgl}{I}}\)
-   **Why:** \(l\): pivot to CM; \(I\): about the pivot. Gravity's torque \(-Mgl\sin\theta \approx -Mgl\theta\) gives SHM.
+   **Why:** \(l\): המרחק מציר התלייה למרכז המסה; \(I\): מומנט ההתמד סביב ציר התלייה. מומנט הכוח של הכבידה \(-Mgl\sin\theta \approx -Mgl\theta\) נותן תנועה הרמונית פשוטה.
 
-402. **Q:** Is \(\vec L\) always parallel to \(\vec\omega\)?
-   **A:** No: only when the body spins about a principal axis (e.g. a symmetry axis)
-   **Why:** In general \(L_i = I_{ij}\omega_j\). A rod tilted to its rotation axis has \(\vec L\) tilted too, and needs a torque to keep turning.
+402. **Q:** האם \(\vec L\) תמיד מקביל ל-\(\vec\omega\)?
+   **A:** לא: רק כשהגוף מסתובב סביב ציר ראשי (למשל ציר סימטריה)
+   **Why:** באופן כללי \(L_i = I_{ij}\omega_j\). מוט שמוטה ביחס לציר הסיבוב שלו מקבל \(\vec L\) מוטה גם הוא, וצריך מומנט כוח כדי שימשיך להסתובב.
 
-403. **Q:** Gyroscope with a fast spin \(L_s = I_s\omega_s\), CM a distance \(l\) from the pivot, axle horizontal: precession rate?
+403. **Q:** ג׳ירוסקופ עם סחרור מהיר \(L_s = I_s\omega_s\), מרכז המסה במרחק \(l\) מנקודת התמיכה, הציר אופקי: קצב הנקיפה (precession)?
    **A:** \(\Omega = \dfrac{\tau}{L_s} = \dfrac{Mgl}{I_s\omega_s}\)
-   **Why:** The torque is horizontal and perpendicular to \(\vec L_s\), so it only swings \(\vec L_s\) around: \(\tau = \Omega L_s\). Valid when the spin is fast (\(\Omega \ll \omega_s\)).
+   **Why:** מומנט הכוח אופקי ומאונך ל-\(\vec L_s\), ולכן הוא רק משנה את הכיוון של \(\vec L_s\) ומסובב אותו סביב האנך: \(\tau = \Omega L_s\). תקף כשהסחרור מהיר, כלומר כש-\(\Omega \ll \omega_s\).
 
 ## 19 Non-inertial frames (K&K ch. 9)
 
-404. **Q:** Frame accelerating at \(\vec A\) (not rotating) relative to an inertial frame: Newton's 2nd law written in it?
+404. **Q:** מערכת ייחוס שמאיצה בתאוצה \(\vec A\) (בלי להסתובב) ביחס למערכת אינרציאלית: איך נכתב בה החוק השני של ניוטון?
    **A:** \(m\vec a\,' = \vec F - m\vec A\)
-   **Why:** \(\vec a = \vec a\,' + \vec A\), and \(\vec F = m\vec a\) holds only in the inertial frame. \(\vec F\) is the sum of the real forces.
+   **Why:** \(\vec a = \vec a\,' + \vec A\), ו-\(\vec F = m\vec a\) מתקיים רק במערכת האינרציאלית. \(\vec F\) הוא סכום הכוחות האמיתיים.
 
-405. **Q:** Fictitious (inertial) force in a frame accelerating at \(\vec A\)?
-   **A:** \(\vec F_{\text{fict}} = -m\vec A\), on every body, opposite to the frame's acceleration
-   **Why:** No other body exerts it, so it has no 3rd-law partner. Add it to the real forces only when you work in the accelerating frame.
+405. **Q:** כוח מדומה (fictitious force) (כוח אינרציאלי) במערכת שמאיצה בתאוצה \(\vec A\)?
+   **A:** \(\vec F_{\text{fict}} = -m\vec A\), על כל גוף, בכיוון הפוך לתאוצה של המערכת
+   **Why:** אף גוף אחר לא מפעיל אותו, ולכן אין לו בן זוג לפי החוק השלישי. מוסיפים אותו לכוחות האמיתיים רק כשעובדים במערכת המאיצה.
 
-406. **Q:** Effective gravity in a frame accelerating at \(\vec A\)?
+406. **Q:** כבידה אפקטיבית (effective gravity) במערכת שמאיצה בתאוצה \(\vec A\)?
    **A:** \(\vec g_{\text{eff}} = \vec g - \vec A\)
-   **Why:** Weight plus the fictitious force: \(m\vec g - m\vec A = m\vec g_{\text{eff}}\). A plumb line or a hanging pendulum lines up with \(\vec g_{\text{eff}}\).
+   **Why:** המשקל ועוד הכוח המדומה: \(m\vec g - m\vec A = m\vec g_{\text{eff}}\). חוט משקולת או מטוטלת תלויה מתיישרים לאורך \(\vec g_{\text{eff}}\).
 
-407. **Q:** Pendulum of length \(L\) in a car with constant HORIZONTAL acceleration \(A\): period of small swings?
-   **A:** \(T = 2\pi\sqrt{\dfrac{L}{g_{\text{eff}}}}\), with \(g_{\text{eff}} = \sqrt{g^2 + A^2}\)
-   **Why:** In the car's frame, \(\vec g\) is replaced by \(\vec g_{\text{eff}} = \vec g - \vec A\), and the pendulum swings about the tilted direction of \(\vec g_{\text{eff}}\).
+407. **Q:** מטוטלת באורך \(L\) במכונית עם תאוצה אופקית קבועה \(A\): זמן המחזור של תנודות קטנות?
+   **A:** \(T = 2\pi\sqrt{\dfrac{L}{g_{\text{eff}}}}\), כאשר \(g_{\text{eff}} = \sqrt{g^2 + A^2}\)
+   **Why:** במערכת של המכונית, \(\vec g\) מוחלף ב-\(\vec g_{\text{eff}} = \vec g - \vec A\), והמטוטלת מתנודדת סביב הכיוון המוטה של \(\vec g_{\text{eff}}\).
 
-408. **Q:** Principle of equivalence?
-   **A:** Locally, a uniform gravitational field can't be told apart from an accelerating frame
-   **Why:** It works because gravitational mass equals inertial mass: weight \(m\vec g\) and the fictitious force \(-m\vec A\) are proportional to the same \(m\).
+408. **Q:** עקרון השקילות (equivalence principle)?
+   **A:** מקומית, אי אפשר להבחין בין שדה כבידה אחיד לבין מערכת ייחוס מאיצה
+   **Why:** זה עובד כי המסה הכבידתית שווה למסה ההתמדית: המשקל \(m\vec g\) והכוח המדומה \(-m\vec A\) פרופורציוניים לאותה \(m\).
 
-409. **Q:** Any vector \(\vec A\), seen from a frame rotating at \(\vec\Omega\): how do its rates of change in the two frames relate?
+409. **Q:** וקטור כלשהו \(\vec A\), כפי שהוא נראה ממערכת שמסתובבת במהירות זוויתית \(\vec\Omega\): מה הקשר בין קצבי השינוי שלו בשתי המערכות?
    **A:** \(\left(\dfrac{d\vec A}{dt}\right)_{\text{in}} =\) / \(\left(\dfrac{d\vec A}{dt}\right)_{\text{rot}} + \vec\Omega\times\vec A\)
-   **Why:** Even a vector fixed in the rotating frame changes as seen from outside, at the rate \(\vec\Omega\times\vec A\). "in" = inertial, "rot" = rotating.
+   **Why:** אפילו וקטור שקבוע במערכת המסתובבת משתנה כשמסתכלים מבחוץ, בקצב \(\vec\Omega\times\vec A\). \(\text{in}\) מציין מערכת אינרציאלית, ו-\(\text{rot}\) מערכת מסתובבת.
 
-410. **Q:** Velocity of a body: inertial frame vs a frame rotating at \(\vec\Omega\) (same origin)?
+410. **Q:** מהירות של גוף: מערכת אינרציאלית לעומת מערכת שמסתובבת במהירות זוויתית \(\vec\Omega\) (אותה ראשית צירים)?
    **A:** \(\vec v_{\text{in}} = \vec v_{\text{rot}} + \vec\Omega\times\vec r\)
-   **Why:** Apply the rule for rates of change in a rotating frame to \(\vec r\).
+   **Why:** מפעילים על \(\vec r\) את הכלל לקצב שינוי במערכת מסתובבת.
 
-411. **Q:** Acceleration: inertial frame vs a frame rotating at a constant \(\vec\Omega\)?
+411. **Q:** תאוצה: מערכת אינרציאלית לעומת מערכת שמסתובבת במהירות זוויתית קבועה \(\vec\Omega\)?
    **A:** \(\vec a_{\text{in}} = \vec a_{\text{rot}} + 2\vec\Omega\times\vec v_{\text{rot}}\) / \(+\ \vec\Omega\times(\vec\Omega\times\vec r)\)
-   **Why:** Apply the derivative rule twice. \(\vec\Omega\times\vec v_{\text{rot}}\) appears twice: once from differentiating \(\vec v_{\text{rot}}\), once from differentiating \(\vec\Omega\times\vec r\).
+   **Why:** מפעילים את כלל הנגזרת פעמיים. \(\vec\Omega\times\vec v_{\text{rot}}\) מופיע פעמיים: פעם מגזירת \(\vec v_{\text{rot}}\), ופעם מגזירת \(\vec\Omega\times\vec r\).
 
-412. **Q:** Newton's 2nd law in a frame rotating at a constant \(\vec\Omega\)?
+412. **Q:** החוק השני של ניוטון במערכת שמסתובבת במהירות זוויתית קבועה \(\vec\Omega\)?
    **A:** \(m\vec a_{\text{rot}} = \vec F - 2m\vec\Omega\times\vec v_{\text{rot}}\) / \(-\ m\vec\Omega\times(\vec\Omega\times\vec r)\)
-   **Why:** Put \(m\vec a_{\text{in}} = \vec F\) into the acceleration rule. The two extra terms are the Coriolis force and the centrifugal force.
+   **Why:** מציבים \(m\vec a_{\text{in}} = \vec F\) בכלל של התאוצה. שני האיברים הנוספים הם כוח קוריוליס והכוח הצנטריפוגלי.
 
-413. **Q:** Centrifugal force in a frame rotating at \(\vec\Omega\): formula, size and direction?
-   **A:** \(-m\vec\Omega\times(\vec\Omega\times\vec r)\): size \(m\Omega^2 r_\perp\), pointing straight away from the axis
-   **Why:** \(r_\perp\) is the distance from the rotation axis. It is the outward push you feel in a turning car, described in the car's frame.
+413. **Q:** כוח צנטריפוגלי (centrifugal force) במערכת שמסתובבת במהירות זוויתית \(\vec\Omega\): נוסחה, גודל וכיוון?
+   **A:** \(-m\vec\Omega\times(\vec\Omega\times\vec r)\): גודל \(m\Omega^2 r_\perp\), מכוון החוצה מהציר, בניצב אליו
+   **Why:** \(r_\perp\) הוא המרחק מציר הסיבוב. זו הדחיפה החוצה שמרגישים במכונית שפונה, כשמתארים אותה במערכת של המכונית.
 
-414. **Q:** Coriolis force: formula, and which bodies feel it?
-   **A:** \(-2m\vec\Omega\times\vec v_{\text{rot}}\): only bodies that move in the rotating frame
-   **Why:** It is perpendicular to \(\vec v_{\text{rot}}\), so it does no work, it only bends the path. It is also zero for motion parallel to \(\vec\Omega\).
+414. **Q:** כוח קוריוליס (Coriolis force): נוסחה, ואילו גופים מרגישים אותו?
+   **A:** \(-2m\vec\Omega\times\vec v_{\text{rot}}\): רק גופים שנעים במערכת המסתובבת
+   **Why:** הוא מאונך ל-\(\vec v_{\text{rot}}\), ולכן אינו עושה עבודה, רק מעקם את המסלול. הוא גם אפס לתנועה במקביל ל-\(\vec\Omega\).
 
-415. **Q:** A body at rest in an inertial frame, at distance \(r\) from the axis of a frame rotating at \(\Omega\): in the rotating frame, what gives it the inward force for its circle?
-   **A:** Centrifugal \(m\Omega^2 r\) outward plus Coriolis \(2m\Omega^2 r\) inward: net \(m\Omega^2 r\) inward
-   **Why:** In the rotating frame it goes around a circle at speed \(\Omega r\), so it needs a net inward \(m\Omega^2 r\). No real force acts on it at all.
+415. **Q:** גוף במנוחה במערכת אינרציאלית, במרחק \(r\) מהציר של מערכת שמסתובבת במהירות זוויתית \(\Omega\): במערכת המסתובבת, מה נותן לו את הכוח פנימה שדרוש למעגל שלו?
+   **A:** צנטריפוגלי \(m\Omega^2 r\) החוצה ועוד קוריוליס \(2m\Omega^2 r\) פנימה: בסך הכול \(m\Omega^2 r\) פנימה
+   **Why:** במערכת המסתובבת הוא נע במעגל במהירות שגודלה \(\Omega r\), ולכן הוא צריך כוח שקול \(m\Omega^2 r\) פנימה. אף כוח אמיתי לא פועל עליו בכלל.
 
-416. **Q:** Water in a bucket spinning at a constant \(\Omega\) about its vertical axis: shape of the surface?
-   **A:** A parabola: \(z = \dfrac{\Omega^2 r^2}{2g}\) above the height at the center
-   **Why:** In the rotating frame the water is at rest, so its surface is perpendicular to \(\vec g_{\text{eff}}\), which has an outward part \(\Omega^2 r\). The slope is \(\frac{dz}{dr} = \frac{\Omega^2 r}{g}\).
+416. **Q:** מים בדלי שמסתובב במהירות זוויתית קבועה \(\Omega\) סביב הציר האנכי שלו: צורת פני המים?
+   **A:** פרבולה: \(z = \dfrac{\Omega^2 r^2}{2g}\) מעל הגובה במרכז
+   **Why:** במערכת המסתובבת המים במנוחה, ולכן פני המים מאונכים ל-\(\vec g_{\text{eff}}\), שיש לו רכיב החוצה \(\Omega^2 r\). השיפוע הוא \(\frac{dz}{dr} = \frac{\Omega^2 r}{g}\).
 
-417. **Q:** Rotating Earth: how does the centrifugal force change the measured \(g\) at the equator? At the poles?
-   **A:** Equator: smaller by \(\Omega^2 R\) (about 0.3%) / Poles: no change
-   **Why:** The centrifugal force, \(m\Omega^2 r_\perp\), is largest at the equator, where it points straight up, and zero on the axis.
+417. **Q:** כדור הארץ מסתובב: איך הכוח הצנטריפוגלי משנה את \(g\) הנמדד בקו המשווה? ובקטבים?
+   **A:** בקו המשווה: קטן ב-\(\Omega^2 R\), כלומר בערך ב-\(0.3\%\) / בקטבים: אין שינוי
+   **Why:** הכוח הצנטריפוגלי, \(m\Omega^2 r_\perp\), הכי גדול בקו המשווה, שם הוא מכוון ישר למעלה, והוא אפס על הציר.
 
-418. **Q:** Northern hemisphere: which way does the Coriolis force deflect a body moving horizontally?
-   **A:** To the right of its motion (to the left in the southern hemisphere)
-   **Why:** Only the vertical part of \(\vec\Omega\) gives a horizontal force on horizontal motion, and it points up in the north. The horizontal part of \(\vec\Omega\) gives only a small up-or-down force.
+418. **Q:** חצי הכדור הצפוני: לאיזה צד כוח קוריוליס מסיט גוף שנע אופקית?
+   **A:** ימינה ביחס לכיוון התנועה שלו (שמאלה בחצי הכדור הדרומי)
+   **Why:** רק הרכיב האנכי של \(\vec\Omega\) נותן כוח אופקי על תנועה אופקית, והוא מכוון למעלה בחצי הצפוני. הרכיב האופקי של \(\vec\Omega\) נותן רק כוח קטן למעלה או למטה.
 
-419. **Q:** Foucault pendulum at latitude \(\lambda\): how fast does its swing plane turn?
-   **A:** At \(\Omega\sin\lambda\): one full turn a day at a pole, no turning at the equator
-   **Why:** Only the vertical part of Earth's rotation, \(\Omega\sin\lambda\), bends the swing sideways (through the Coriolis force).
+419. **Q:** מטוטלת פוקו (Foucault pendulum) בקו רוחב \(\lambda\): באיזה קצב מסתובב מישור התנודה שלה?
+   **A:** בקצב \(\Omega\sin\lambda\): סיבוב שלם אחד ביממה בקוטב, ואין סיבוב בקו המשווה
+   **Why:** רק הרכיב האנכי של סיבוב כדור הארץ, \(\Omega\sin\lambda\), מסיט את התנודה הצידה (דרך כוח קוריוליס).
 
-420. **Q:** Why does the Moon raise TWO tidal bulges, one facing it and one on the opposite side?
-   **A:** Tides come from the DIFFERENCE between the Moon's pull at each point and at Earth's center
-   **Why:** The whole Earth falls toward the Moon. The near side is pulled more than the center and the far side less, so both sides stretch away from the center.
+420. **Q:** למה הירח יוצר שתי בליטות גאות, אחת מולו ואחת בצד הנגדי?
+   **A:** הגאות נובעת מההפרש בין משיכת הירח בכל נקודה לבין משיכתו במרכז כדור הארץ
+   **Why:** כל כדור הארץ נופל לעבר הירח. הצד הקרוב נמשך יותר מהמרכז והצד הרחוק פחות, ולכן שני הצדדים נמתחים הרחק מהמרכז.
 
 ## 20 Central forces and orbits (K&K ch. 10) (ahead of lectures)
 
-421. **Q:** Two bodies that interact only with each other: how do you reduce it to a one-body problem?
-   **A:** Relative coordinate \(\vec r = \vec r_1 - \vec r_2\): \(\mu\ddot{\vec r} = \vec F\), with \(\mu = \dfrac{m_1m_2}{m_1 + m_2}\)
-   **Why:** \(\vec F\) is the force on body 1 from body 2, and \(\mu\) is called the reduced mass. The CM moves at constant velocity, so only \(\vec r\) needs solving.
+421. **Q:** שני גופים שפועלים רק זה על זה: איך מצמצמים את הבעיה לבעיה של גוף אחד?
+   **A:** קואורדינטה יחסית \(\vec r = \vec r_1 - \vec r_2\): \(\mu\ddot{\vec r} = \vec F\), כאשר \(\mu = \dfrac{m_1m_2}{m_1 + m_2}\)
+   **Why:** \(\vec F\) הוא הכוח על גוף 1 מצד גוף 2, ו-\(\mu\) נקראת המסה המצומצמת (reduced mass). מרכז המסה נע במהירות קבועה, ולכן צריך לפתור רק את \(\vec r\).
 
-422. **Q:** Reduced mass when one body is much heavier, \(m_2 \gg m_1\)?
-   **A:** \(\mu \approx m_1\), slightly less
-   **Why:** \(\mu = \frac{m_1}{1 + m_1/m_2}\). That's why a planet can be treated as orbiting a fixed Sun.
+422. **Q:** המסה המצומצמת כשגוף אחד כבד בהרבה, \(m_2 \gg m_1\)?
+   **A:** \(\mu \approx m_1\), קצת פחות
+   **Why:** \(\mu = \frac{m_1}{1 + m_1/m_2}\). זו הסיבה שאפשר להתייחס לכוכב לכת כאילו הוא מקיף שמש קבועה במקום.
 
-423. **Q:** Central force \(f(r)\hat r\): which two quantities are conserved?
-   **A:** Angular momentum \(\vec L\) about the force center, and the energy \(E\)
-   **Why:** \(\vec r\times f(r)\hat r = 0\): no torque about the center. And \(f(r)\hat r\) is conservative, with \(U(r) = -\int f(r)\,dr\).
+423. **Q:** כוח מרכזי (central force) \(f(r)\hat r\): אילו שני גדלים נשמרים?
+   **A:** התנע הזוויתי \(\vec L\) סביב מרכז הכוח, והאנרגיה \(E\)
+   **Why:** \(\vec r\times f(r)\hat r = 0\): אין מומנט כוח סביב המרכז. והכוח \(f(r)\hat r\) משמר, עם \(U(r) = -\int f(r)\,dr\).
 
-424. **Q:** Why does motion under a central force stay in one plane?
-   **A:** \(\vec L = \vec r\times\vec p\) is constant, and \(\vec r\) is always perpendicular to it
-   **Why:** So the body never leaves the plane through the force center perpendicular to \(\vec L\).
+424. **Q:** למה תנועה תחת כוח מרכזי נשארת במישור אחד?
+   **A:** \(\vec L = \vec r\times\vec p\) קבוע, ו-\(\vec r\) תמיד מאונך לו
+   **Why:** לכן הגוף אף פעם לא עוזב את המישור שעובר דרך מרכז הכוח ומאונך ל-\(\vec L\).
 
-425. **Q:** Energy of a central-force orbit written with \(r\) and \(\dot r\) only?
+425. **Q:** האנרגיה של מסלול בכוח מרכזי, כתובה רק בעזרת \(r\) ו-\(\dot r\)?
    **A:** \(E = \tfrac12\mu\dot r^2 + \dfrac{L^2}{2\mu r^2} + U(r)\)
-   **Why:** The kinetic energy is \(\frac12\mu(\dot r^2 + r^2\dot\theta^2)\), and \(\dot\theta = \frac{L}{\mu r^2}\). So the sideways part becomes a function of \(r\) alone.
+   **Why:** האנרגיה הקינטית היא \(\frac12\mu(\dot r^2 + r^2\dot\theta^2)\), ו-\(\dot\theta = \frac{L}{\mu r^2}\). כך החלק הצידי של האנרגיה הקינטית הופך לפונקציה של \(r\) בלבד.
 
-426. **Q:** Effective potential \(U_{\text{eff}}(r)\) of a central-force problem?
+426. **Q:** הפוטנציאל האפקטיבי (effective potential) \(U_{\text{eff}}(r)\) של בעיית כוח מרכזי?
    **A:** \(U_{\text{eff}} = U(r) + \dfrac{L^2}{2\mu r^2}\)
-   **Why:** With it the radial motion is a 1D problem: \(E = \frac12\mu\dot r^2 + U_{\text{eff}}(r)\). The \(\frac{L^2}{2\mu r^2}\) term (the centrifugal barrier) keeps an orbit with \(L \neq 0\) away from \(r = 0\).
+   **Why:** בעזרתו התנועה הרדיאלית היא בעיה חד-ממדית: \(E = \frac12\mu\dot r^2 + U_{\text{eff}}(r)\). האיבר \(\frac{L^2}{2\mu r^2}\) (המחסום הצנטריפוגלי) מרחיק מסלול עם \(L \neq 0\) מ-\(r = 0\).
 
-427. **Q:** Orbit with energy \(E\): how do you find its nearest and farthest distances?
-   **A:** They are the turning points, where \(U_{\text{eff}}(r) = E\)
-   **Why:** There \(\dot r = 0\), so the velocity is purely sideways. Between them the orbit is allowed, where \(U_{\text{eff}} \le E\).
+427. **Q:** מסלול עם אנרגיה \(E\): איך מוצאים את המרחק הקרוב ביותר ואת המרחק הרחוק ביותר שלו?
+   **A:** הם נקודות החזרה, שבהן \(U_{\text{eff}}(r) = E\)
+   **Why:** שם \(\dot r = 0\), ולכן המהירות כולה צידית. בין שתיהן נמצא התחום המותר, שבו \(U_{\text{eff}} \le E\).
 
-428. **Q:** Circular orbit of radius \(r_0\): condition on \(U_{\text{eff}}\)?
-   **A:** \(U_{\text{eff}}'(r_0) = 0\) and \(E = U_{\text{eff}}(r_0)\); stable if \(r_0\) is a minimum
-   **Why:** \(\dot r\) must stay 0, which needs zero radial "force" \(-U_{\text{eff}}'\). At a minimum a small push only makes \(r\) oscillate.
+428. **Q:** מסלול מעגלי ברדיוס \(r_0\): התנאי על \(U_{\text{eff}}\)?
+   **A:** \(U_{\text{eff}}'(r_0) = 0\) ו-\(E = U_{\text{eff}}(r_0)\); יציב אם \(r_0\) הוא מינימום
+   **Why:** \(\dot r\) חייב להישאר אפס, וזה דורש "כוח" רדיאלי אפס, \(-U_{\text{eff}}'\). במינימום, דחיפה קטנה רק גורמת ל-\(r\) להתנודד.
 
-429. **Q:** Speed of a circular orbit of radius \(r\) around a mass \(M\) (with \(M \gg m\))?
+429. **Q:** גודל המהירות במסלול מעגלי ברדיוס \(r\) סביב מסה \(M\), כאשר \(M \gg m\)?
    **A:** \(v = \sqrt{\dfrac{GM}{r}}\)
-   **Why:** Gravity supplies the centripetal force: \(\frac{GMm}{r^2} = \frac{mv^2}{r}\). The mass \(m\) cancels.
+   **Why:** הכבידה מספקת את הכוח הצנטריפטלי: \(\frac{GMm}{r^2} = \frac{mv^2}{r}\). המסה \(m\) מתבטלת.
 
-430. **Q:** Circular orbit under gravity: kinetic, potential and total energy?
+430. **Q:** מסלול מעגלי בכבידה: האנרגיה הקינטית, הפוטנציאלית והכוללת?
    **A:** \(K = \dfrac{GMm}{2r}\), \(U = -\dfrac{GMm}{r}\), \(E = -\dfrac{GMm}{2r}\)
-   **Why:** So \(K = -\frac12 U\) and \(E = -K\). A bound orbit has negative total energy.
+   **Why:** לכן \(K = -\frac12 U\) ו-\(E = -K\). למסלול קשור יש אנרגיה כוללת שלילית.
 
-431. **Q:** Orbit under gravity: what decides whether it is an ellipse, a parabola or a hyperbola?
-   **A:** The energy: \(E \lt 0\) ellipse (a circle at the bottom of \(U_{\text{eff}}\)), \(E = 0\) parabola, \(E \gt 0\) hyperbola
-   **Why:** With \(E \lt 0\) the body is trapped between two turning points. With \(E \ge 0\) there is no far turning point, so it escapes.
+431. **Q:** מסלול בכבידה: מה קובע אם הוא אליפסה, פרבולה או היפרבולה?
+   **A:** האנרגיה: עבור \(E \lt 0\) אליפסה (ובתחתית של \(U_{\text{eff}}\) מעגל), עבור \(E = 0\) פרבולה, עבור \(E \gt 0\) היפרבולה
+   **Why:** עבור \(E \lt 0\) הגוף לכוד בין שתי נקודות החזרה. עבור \(E \ge 0\) אין נקודת חזרה רחוקה, ולכן הוא בורח.
 
-432. **Q:** Kepler orbit (\(U = -\dfrac{k}{r}\)): equation of the orbit?
-   **A:** \(r = \dfrac{r_0}{1 + \epsilon\cos\theta}\), with \(r_0 = \dfrac{L^2}{\mu k}\) and \(\theta\) measured from the nearest point
-   **Why:** K&K writes \(1 - \epsilon\cos\theta\): the same orbit with \(\theta\) measured from the far point instead. For gravity, \(k = GMm\).
+432. **Q:** מסלול קפלר עם \(U = -\dfrac{k}{r}\): משוואת המסלול?
+   **A:** \(r = \dfrac{r_0}{1 + \epsilon\cos\theta}\), כאשר \(r_0 = \dfrac{L^2}{\mu k}\) ו-\(\theta\) נמדדת מהנקודה הקרובה ביותר
+   **Why:** ספר הקורס כותב \(1 - \epsilon\cos\theta\): זה אותו מסלול, אלא ששם \(\theta\) נמדדת מהנקודה הרחוקה ביותר. בכבידה, \(k = GMm\).
 
-433. **Q:** Kepler orbit: eccentricity \(\epsilon\) in terms of the energy and angular momentum?
+433. **Q:** מסלול קפלר: האקסצנטריות (eccentricity) \(\epsilon\) בעזרת האנרגיה והתנע הזוויתי?
    **A:** \(\epsilon = \sqrt{1 + \dfrac{2EL^2}{\mu k^2}}\)
-   **Why:** It comes from the two turning points of \(U_{\text{eff}}\). The lowest allowed \(E\) for a given \(L\), the bottom of \(U_{\text{eff}}\), gives \(\epsilon = 0\): a circle.
+   **Why:** היא נובעת משתי נקודות החזרה של \(U_{\text{eff}}\). ה-\(E\) הנמוכה ביותר שמותרת עבור \(L\) נתון, התחתית של \(U_{\text{eff}}\), נותנת \(\epsilon = 0\): מעגל.
 
-434. **Q:** Kepler's first law?
-   **A:** Planets move on ellipses with the Sun at one focus
-   **Why:** It is the bound (\(E \lt 0\)) solution for a \(\frac{1}{r^2}\) force. Strictly, the Sun also moves a little around the common CM.
+434. **Q:** החוק הראשון של קפלר (Kepler's first law)?
+   **A:** כוכבי הלכת נעים באליפסות, והשמש נמצאת באחד המוקדים
+   **Why:** זה הפתרון הקשור, עם \(E \lt 0\), לכוח שפרופורציוני ל-\(\frac{1}{r^2}\). במדויק, גם השמש נעה מעט סביב מרכז המסה המשותף.
 
-435. **Q:** Kepler's second law, and why it holds?
-   **A:** Equal areas in equal times: \(\dfrac{dA}{dt} = \dfrac{L}{2\mu}\), a constant
-   **Why:** In a time \(dt\) the radius sweeps a thin triangle of area \(\frac12 r^2\,d\theta\), and \(r^2\dot\theta = \frac{L}{\mu}\). It holds for ANY central force.
+435. **Q:** החוק השני של קפלר (Kepler's second law), ולמה הוא מתקיים?
+   **A:** שטחים שווים בזמנים שווים: \(\dfrac{dA}{dt} = \dfrac{L}{2\mu}\), קבוע
+   **Why:** בזמן \(dt\) הרדיוס מטאטא משולש דק בשטח \(\frac12 r^2\,d\theta\), ו-\(r^2\dot\theta = \frac{L}{\mu}\). זה נכון לכל כוח מרכזי שהוא.
 
-436. **Q:** Kepler's third law?
-   **A:** \(T^2 = \dfrac{4\pi^2}{G(M + m)}\,a^3\), \(a\) = semi-major axis
-   **Why:** For \(m \ll M\) it's \(T^2 \propto a^3\) with the same constant for every planet. Quick check with a circle: \(v = \frac{2\pi a}{T} = \sqrt{\frac{GM}{a}}\).
+436. **Q:** החוק השלישי של קפלר (Kepler's third law)?
+   **A:** \(T^2 = \dfrac{4\pi^2}{G(M + m)}\,a^3\), כאשר \(a\) הוא חצי הציר הראשי (semi-major axis)
+   **Why:** עבור \(m \ll M\) זה \(T^2 \propto a^3\), עם אותו קבוע לכל כוכבי הלכת. בדיקה מהירה עם מעגל: \(v = \frac{2\pi a}{T} = \sqrt{\frac{GM}{a}}\).
 
-437. **Q:** Energy of an elliptical orbit with semi-major axis \(a\) (gravity, \(m \ll M\))?
+437. **Q:** האנרגיה של מסלול אליפטי עם חצי ציר ראשי \(a\), בכבידה, כאשר \(m \ll M\)?
    **A:** \(E = -\dfrac{GMm}{2a}\)
-   **Why:** It depends only on \(a\), not on how stretched the ellipse is. For a circle \(a = r\), giving \(-\frac{GMm}{2r}\).
+   **Why:** היא תלויה רק ב-\(a\), לא במידה שבה האליפסה מוארכת. עבור מעגל \(a = r\), מה שנותן \(-\frac{GMm}{2r}\).
 
-438. **Q:** Ellipse with nearest and farthest distances \(r_{\min}\), \(r_{\max}\) from the focus: semi-major axis?
+438. **Q:** אליפסה שהמרחק הקרוב ביותר שלה מהמוקד הוא \(r_{\min}\) והרחוק ביותר הוא \(r_{\max}\): חצי הציר הראשי?
    **A:** \(a = \dfrac{r_{\min} + r_{\max}}{2}\)
-   **Why:** The major axis runs from the nearest point to the farthest one, passing through the focus.
+   **Why:** הציר הראשי עובר מהנקודה הקרובה ביותר לנקודה הרחוקה ביותר, דרך המוקד.
 
-439. **Q:** Orbit: how do the speeds at the nearest and farthest points compare?
+439. **Q:** מסלול: מה הקשר בין גודל המהירות בנקודה הקרובה ביותר לגודל המהירות בנקודה הרחוקה ביותר?
    **A:** \(r_{\min}v_{\max} = r_{\max}v_{\min}\)
-   **Why:** At both points \(\vec v\perp\vec r\), so there \(L = \mu r v\), and \(L\) is conserved.
+   **Why:** בשתי הנקודות \(\vec v\perp\vec r\), ולכן שם \(L = \mu r v\), ו-\(L\) נשמר.
 
-440. **Q:** Small radial oscillations about a circular orbit at \(r_0\): their frequency?
+440. **Q:** תנודות רדיאליות קטנות סביב מסלול מעגלי ברדיוס \(r_0\): התדירות שלהן?
    **A:** \(\omega_r = \sqrt{\dfrac{U_{\text{eff}}''(r_0)}{\mu}}\)
-   **Why:** The radial motion is 1D motion in \(U_{\text{eff}}\), so the small-oscillation rule applies at its minimum. For gravity \(\omega_r\) equals the orbital \(\dot\theta\), so the slightly perturbed orbit closes: an ellipse.
+   **Why:** התנועה הרדיאלית היא תנועה חד-ממדית ב-\(U_{\text{eff}}\), ולכן כלל התנודות הקטנות חל במינימום שלו. בכבידה \(\omega_r\) שווה ל-\(\dot\theta\) של הסיבוב במסלול, ולכן המסלול המופרע מעט נסגר: אליפסה.
 
-441. **Q:** Satellite in a circular orbit fires its engine briefly forward (speeding up): what happens to the orbit?
-   **A:** It becomes an ellipse whose nearest point is where the engine fired; \(E\) and \(a\) grow
-   **Why:** Right after the burn \(\vec v\) is still perpendicular to \(\vec r\), so that point is a turning point. With more than circular speed, it is the nearest one.
+441. **Q:** לוויין במסלול מעגלי מפעיל לרגע קצר את המנוע קדימה (ומאיץ): מה קורה למסלול?
+   **A:** הוא הופך לאליפסה שהנקודה הקרובה ביותר שלה היא המקום שבו המנוע הופעל; \(E\) ו-\(a\) גדלים
+   **Why:** מיד אחרי ההפעלה \(\vec v\) עדיין מאונך ל-\(\vec r\), ולכן הנקודה הזו היא אחת משתי נקודות החזרה. כשגודל המהירות גדול מזה של מסלול מעגלי, זו הנקודה הקרובה ביותר.
 
 ## 21 Harmonic motion (ahead of lectures)
 
-442. **Q:** Equation of simple harmonic motion (course sheet)?
-   **A:** \(m\ddot x = -kx\), with \(\omega^2 = k/m\)
-   **Why:** A restoring force proportional to the displacement: it always pushes back toward \(x = 0\).
+442. **Q:** משוואת התנועה ההרמונית הפשוטה (simple harmonic motion) (דף הקורס)?
+   **A:** \(m\ddot x = -kx\), עם \(\omega^2 = k/m\)
+   **Why:** כוח מחזיר שפרופורציוני להעתק: הוא תמיד דוחף בחזרה לכיוון \(x = 0\).
 
-443. **Q:** General solution of SHM (course sheet)?
+443. **Q:** הפתרון הכללי של תנועה הרמונית פשוטה (דף הקורס)?
    **A:** \(x = A\cos(\omega t + \phi)\)
-   **Why:** Check: differentiating \(\cos\) twice gives \(\ddot x = -\omega^2 x\).
+   **Why:** בדיקה: גזירה פעמיים של \(\cos\) נותנת \(\ddot x = -\omega^2 x\).
 
-444. **Q:** What fixes \(A\) and \(\phi\) in SHM?
-   **A:** The initial conditions (\(x_0\) and \(v_0\))
-   **Why:** Second-order equation, so two constants.
+444. **Q:** מה קובע את \(A\) ואת \(\phi\) בתנועה הרמונית פשוטה?
+   **A:** תנאי ההתחלה: \(x_0\) ו-\(v_0\)
+   **Why:** משוואה מסדר שני, ולכן שני קבועים.
 
-445. **Q:** Does the period of SHM depend on the amplitude?
-   **A:** No
-   **Why:** \(\omega = \sqrt{k/m}\) has no \(A\) in it.
+445. **Q:** האם זמן המחזור בתנועה הרמונית פשוטה תלוי במשרעת?
+   **A:** לא
+   **Why:** ב-\(\omega = \sqrt{k/m}\) אין \(A\).
 
-446. **Q:** SHM: maximum speed?
+446. **Q:** תנועה הרמונית פשוטה: גודל המהירות המקסימלי?
    **A:** \(A\omega\)
    **Why:** \(v = -A\omega\sin(\omega t + \phi)\).
 
-447. **Q:** SHM: maximum acceleration?
+447. **Q:** תנועה הרמונית פשוטה: גודל התאוצה המקסימלי?
    **A:** \(A\omega^2\)
-   **Why:** \(a = -\omega^2 x\), largest at \(x = \pm A\).
+   **Why:** \(a = -\omega^2 x\), ולכן גודלה מקסימלי ב-\(x = \pm A\).
 
-448. **Q:** SHM: where is the speed largest?
-   **A:** At the equilibrium point (\(x = 0\))
-   **Why:** There all the energy is kinetic.
+448. **Q:** תנועה הרמונית פשוטה: איפה גודל המהירות הכי גדול?
+   **A:** בנקודת שיווי המשקל, \(x = 0\)
+   **Why:** שם כל האנרגיה היא קינטית.
 
-449. **Q:** Total energy of SHM?
+449. **Q:** האנרגיה הכוללת בתנועה הרמונית פשוטה?
    **A:** \(E = \tfrac12 kA^2\)
-   **Why:** At \(x = A\) the speed is 0, so all energy is spring energy.
+   **Why:** ב-\(x = A\) גודל המהירות הוא אפס, ולכן כל האנרגיה היא אנרגיית הקפיץ.
 
-450. **Q:** Small oscillations around a minimum \(x_c\) of \(U(x)\) (course sheet): effective \(k\)?
+450. **Q:** תנודות קטנות סביב מינימום \(x_c\) של \(U(x)\) (דף הקורס): ה-\(k\) האפקטיבי?
    **A:** \(k = \left.\dfrac{d^2U}{dx^2}\right|_{x_c}\)
-   **Why:** Taylor: \(U \approx U(x_c) + \tfrac12 U''(x_c)(x - x_c)^2\), since \(U'(x_c) = 0\).
+   **Why:** טיילור: \(U \approx U(x_c) + \tfrac12 U''(x_c)(x - x_c)^2\), כי \(U'(x_c) = 0\).
 
-451. **Q:** Simple pendulum (small angles): \(\omega\)?
+451. **Q:** מטוטלת פשוטה (זוויות קטנות): \(\omega\)?
    **A:** \(\omega = \sqrt{g/L}\)
-   **Why:** \(\sin\theta\approx\theta\) turns the equation into SHM. Mass cancels.
+   **Why:** \(\sin\theta\approx\theta\) הופך את המשוואה לתנועה הרמונית פשוטה. המסה מתבטלת.
 
-452. **Q:** How do you find the oscillation frequency of any system?
-   **A:** Bring its equation of motion to the form \(\ddot x = -\omega^2 x\) + constant; read off \(\omega\)
-   **Why:** \(\omega\) is the square root of the coefficient of \(x\). A constant term only shifts the equilibrium point.
+452. **Q:** איך מוצאים את תדירות התנודה של מערכת כלשהי?
+   **A:** מביאים את משוואת התנועה לצורה \(\ddot x = -\omega^2 x\) ועוד קבוע; קוראים ממנה את \(\omega\)
+   **Why:** \(\omega\) הוא השורש של המקדם של \(x\). איבר קבוע רק מזיז את נקודת שיווי המשקל.
 
-453. **Q:** Normal mode of coupled oscillators?
-   **A:** A motion where every part oscillates at the same frequency, with fixed amplitude ratios
-   **Why:** Any motion of the system is a sum of its normal modes. \(N\) coupled coordinates give \(N\) modes.
+453. **Q:** אופן תנודה נורמלי (normal mode) של מתנדים מצומדים?
+   **A:** תנועה שבה כל חלק מתנודד באותה תדירות, עם יחסי משרעות קבועים
+   **Why:** כל תנועה של המערכת היא סכום של האופנים הנורמליים שלה. \(N\) קואורדינטות מצומדות נותנות \(N\) אופנים.
 
-454. **Q:** Two equal masses \(m\) between two walls, joined in a line by three equal springs \(k\): the normal modes?
-   **A:** In phase: \(\omega = \sqrt{k/m}\) / Opposite: \(\omega = \sqrt{3k/m}\)
-   **Why:** In phase, the middle spring never stretches. Moving oppositely, each mass feels its outer spring plus the middle one stretched twice as much.
+454. **Q:** שתי מסות שוות \(m\) בין שני קירות, מחוברות בשורה בשלושה קפיצים זהים \(k\): האופנים הנורמליים?
+   **A:** באותו מופע: \(\omega = \sqrt{k/m}\) / במופע הפוך: \(\omega = \sqrt{3k/m}\)
+   **Why:** באותו מופע, הקפיץ האמצעי אף פעם לא נמתח. בתנועה הפוכה, כל מסה מרגישה את הקפיץ החיצוני שלה ועוד את הקפיץ האמצעי, שנמתח פי שניים.
 
-455. **Q:** Quality factor \(Q\) of a lightly damped oscillator, \(m\ddot x = -kx - b\dot x\)?
-   **A:** \(Q = \dfrac{\omega_0 m}{b}\), with \(\omega_0 = \sqrt{k/m}\)
-   **Why:** \(Q \approx 2\pi\times\) (stored energy) / (energy lost per cycle). Large \(Q\): many swings before it dies out, and a sharp resonance.
+455. **Q:** מקדם האיכות (quality factor) \(Q\) של מתנד מרוסן חלש, \(m\ddot x = -kx - b\dot x\)?
+   **A:** \(Q = \dfrac{\omega_0 m}{b}\), כאשר \(\omega_0 = \sqrt{k/m}\)
+   **Why:** \(Q \approx 2\pi\times\) (האנרגיה האגורה) חלקי (האנרגיה שאובדת בכל מחזור). \(Q\) גדול: הרבה תנודות לפני שהתנועה דועכת, ותהודה חדה.
 
-456. **Q:** Lightly damped oscillator (\(m\ddot x = -kx - b\dot x\)): how does its energy decay?
+456. **Q:** מתנד מרוסן חלש, \(m\ddot x = -kx - b\dot x\): איך האנרגיה שלו דועכת?
    **A:** \(E \propto e^{-bt/m}\)
-   **Why:** The amplitude decays like \(e^{-bt/2m}\), and the energy goes as the amplitude squared.
+   **Why:** המשרעת דועכת כמו \(e^{-bt/2m}\), והאנרגיה פרופורציונית לריבוע המשרעת.
 
-457. **Q:** Pendulum of length \(L\) at angle \(\theta\): height above the lowest point, and its small-angle form?
+457. **Q:** מטוטלת באורך \(L\) בזווית \(\theta\): הגובה מעל הנקודה הנמוכה ביותר, והצורה שלו לזוויות קטנות?
    **A:** \(h = L(1 - \cos\theta) \approx \tfrac12 L\theta^2\)
-   **Why:** \(\cos\theta \approx 1 - \frac{\theta^2}{2}\). So \(U \approx \frac12 mgL\,\theta^2\), the shape of a spring's potential, which is why small swings are SHM.
+   **Why:** \(\cos\theta \approx 1 - \frac{\theta^2}{2}\). לכן \(U \approx \frac12 mgL\,\theta^2\), הצורה של האנרגיה הפוטנציאלית של קפיץ, וזו הסיבה שתנודות קטנות הן תנועה הרמונית פשוטה.
 
 ## 22 Special relativity (ahead of lectures)
 
-458. **Q:** The two postulates of special relativity?
-   **A:** Physics laws are the same in all inertial frames; \(c\) is the same in all inertial frames
+458. **Q:** שתי הנחות היסוד של היחסות הפרטית (special relativity)?
+   **A:** חוקי הפיזיקה זהים בכל מערכות הייחוס האינרציאליות; מהירות האור \(c\) זהה בכל מערכות הייחוס האינרציאליות
 
-459. **Q:** \(\gamma\) (course sheet)?
+459. **Q:** \(\gamma\) (דף הקורס)?
    **A:** \(\gamma = \dfrac{1}{\sqrt{1 - v^2/c^2}}\)
 
-460. **Q:** Range of \(\gamma\)?
-   **A:** \(\gamma \ge 1\); \(\gamma \to 1\) when \(v \ll c\)
-   **Why:** \(v \lt c\), so the square root is at most 1 and its inverse is at least 1.
+460. **Q:** הטווח של \(\gamma\)?
+   **A:** \(\gamma \ge 1\); \(\gamma \to 1\) כאשר \(v \ll c\)
+   **Why:** \(v \lt c\), ולכן השורש הוא לכל היותר 1, וההופכי שלו לפחות 1.
 
-461. **Q:** Lorentz transformation for \(x'\) (boost along \(x\))?
+461. **Q:** בוסט לאורך \(x\): טרנספורמציית לורנץ (Lorentz transformation) עבור \(x'\)?
    **A:** \(x' = \gamma(x - vt)\)
-   **Why:** The ordinary \(x - vt\), multiplied by \(\gamma\). For \(v \ll c\), \(\gamma \to 1\) and the ordinary rule is back.
+   **Why:** הביטוי הרגיל \(x - vt\), מוכפל ב-\(\gamma\). עבור \(v \ll c\), \(\gamma \to 1\) והכלל הרגיל חוזר.
 
-462. **Q:** Lorentz transformation for \(t'\) (boost along \(x\))?
+462. **Q:** בוסט לאורך \(x\): טרנספורמציית לורנץ עבור \(t'\)?
    **A:** \(t' = \gamma\left(t - \dfrac{vx}{c^2}\right)\)
 
-463. **Q:** Boost along \(x\): what happens to \(y\) and \(z\)?
-   **A:** Unchanged: \(y' = y,\ z' = z\)
-   **Why:** There is no relative motion along those directions.
+463. **Q:** בוסט לאורך \(x\): מה קורה ל-\(y\) ול-\(z\)?
+   **A:** לא משתנים: \(y' = y,\ z' = z\)
+   **Why:** אין תנועה יחסית בכיוונים האלה.
 
-464. **Q:** Spacetime interval, this course's sign convention?
+464. **Q:** האינטרוול במרחב-זמן (spacetime interval), לפי מוסכמת הסימנים של הקורס?
    **A:** \(ds^2 = -c^2dt^2\) \(+\,dx^2 + dy^2 + dz^2\)
-   **Why:** Note the minus on the time part. Some books use the opposite signs.
+   **Why:** שימו לב למינוס בחלק של הזמן. יש ספרים שמשתמשים בסימנים ההפוכים.
 
-465. **Q:** Is \(ds^2\) the same in all inertial frames?
-   **A:** Yes, it's invariant
+465. **Q:** האם \(ds^2\) זהה בכל מערכות הייחוס האינרציאליות?
+   **A:** כן, הוא אינווריאנטי
 
-466. **Q:** In this course's convention, a timelike interval (\(|dx| \lt  c\,dt\)) has \(ds^2\)?
-   **A:** Negative
-   **Why:** The \(-c^2dt^2\) term is the bigger one.
+466. **Q:** במוסכמה של הקורס: מה הסימן של \(ds^2\) באינטרוול דמוי-זמן (timelike), שבו \(|dx| \lt  c\,dt\)?
+   **A:** שלילי
+   **Why:** האיבר \(-c^2dt^2\) הוא הגדול יותר.
 
-467. **Q:** Proper time \(\tau\)?
-   **A:** Time between two events in the frame where they happen at the same place
-   **Why:** For example, time read on a clock moving with the object.
+467. **Q:** זמן עצמי (proper time) \(\tau\)?
+   **A:** הזמן בין שני מאורעות, במערכת שבה הם קורים באותו מקום
+   **Why:** למשל, הזמן שמראה שעון שנע יחד עם הגוף.
 
-468. **Q:** Time dilation?
+468. **Q:** התארכות הזמן (time dilation)?
    **A:** \(\Delta t = \gamma\,\Delta\tau\)
-   **Why:** A moving clock runs slow: the frame where it moves measures more time.
+   **Why:** שעון נע מתקדם לאט יותר: המערכת שבה הוא נע מודדת יותר זמן.
 
-469. **Q:** Length contraction?
+469. **Q:** התקצרות האורך (length contraction)?
    **A:** \(L = \dfrac{L_0}{\gamma}\)
-   **Why:** \(L_0\) = proper length, measured in the object's rest frame. Only the length along the motion shrinks.
+   **Why:** \(L_0\) הוא האורך העצמי (proper length), שנמדד במערכת המנוחה של הגוף. רק האורך בכיוון התנועה מתקצר.
 
-470. **Q:** Why aren't simultaneous events always simultaneous in another frame?
-   **A:** \(t' = \gamma(t - vx/c^2)\) depends on \(x\)
-   **Why:** Same \(t\) at different \(x\) gives different \(t'\).
+470. **Q:** למה מאורעות בו-זמניים לא תמיד בו-זמניים במערכת אחרת?
+   **A:** \(t' = \gamma(t - vx/c^2)\) תלוי ב-\(x\)
+   **Why:** אותו \(t\) בערכי \(x\) שונים נותן ערכי \(t'\) שונים.
 
-471. **Q:** Relativistic velocity addition (course sheet), \(x\) component?
+471. **Q:** חיבור מהירויות יחסותי (velocity addition) (דף הקורס), רכיב \(x\)?
    **A:** \(V_x' = \dfrac{V_x - v}{1 - V_xv/c^2}\)
 
-472. **Q:** Relativistic velocity addition (course sheet), \(y\) component?
+472. **Q:** חיבור מהירויות יחסותי (דף הקורס), רכיב \(y\)?
    **A:** \(V_y' = \dfrac{V_y}{\gamma\left(1 - V_xv/c^2\right)}\)
-   **Why:** \(y' = y\), but time transforms.
+   **Why:** \(y' = y\), אבל הזמן עובר טרנספורמציה.
 
-473. **Q:** Velocity addition: what if \(V_x = c\)?
-   **A:** \(V_x' = c\) too
-   **Why:** Light has the same speed in every frame.
+473. **Q:** חיבור מהירויות: מה אם \(V_x = c\)?
+   **A:** גם \(V_x' = c\)
+   **Why:** לאור יש אותו גודל מהירות בכל מערכת.
 
-474. **Q:** Velocity addition when all speeds \(\ll c\)?
-   **A:** \(V_x' \approx V_x - v\) (the ordinary rule)
-   **Why:** The \(V_xv/c^2\) term is tiny.
+474. **Q:** חיבור מהירויות כשכל גודלי המהירויות \(\ll c\)?
+   **A:** \(V_x' \approx V_x - v\) (הכלל הרגיל)
+   **Why:** האיבר \(V_xv/c^2\) קטן מאוד.
 
-475. **Q:** Relativistic momentum?
+475. **Q:** תנע יחסותי?
    **A:** \(\vec p = \gamma m\vec v\)
-   **Why:** For \(v \ll c\), \(\gamma \to 1\) and it becomes the ordinary \(m\vec v\).
+   **Why:** עבור \(v \ll c\), \(\gamma \to 1\) והוא הופך לביטוי הרגיל \(m\vec v\).
 
-476. **Q:** Relativistic energy?
-   **A:** \(E = \gamma mc^2\); rest energy \(mc^2\)
-   **Why:** Even at rest (\(\gamma = 1\)) a body has the energy \(mc^2\).
+476. **Q:** אנרגיה יחסותית?
+   **A:** \(E = \gamma mc^2\); אנרגיית מנוחה (rest energy) \(mc^2\)
+   **Why:** גם במנוחה, כלומר כש-\(\gamma = 1\), יש לגוף אנרגיה \(mc^2\).
 
-477. **Q:** 4-momentum (course sheet)?
+477. **Q:** ארבע-תנע (four-momentum) (דף הקורס)?
    **A:** \(P^\mu = \left(\dfrac{E}{c},\ \vec P\right)\) / \(= (\gamma mc,\ \gamma m\vec V)\)
 
-478. **Q:** Square of the 4-momentum, this course's convention?
+478. **Q:** הריבוע של ארבע-התנע, לפי המוסכמה של הקורס?
    **A:** \(P^2 = -\dfrac{E^2}{c^2} + \vec P^2 = -m^2c^2\)
 
-479. **Q:** Energy-momentum relation?
+479. **Q:** הקשר בין אנרגיה לתנע?
    **A:** \(E^2 = (pc)^2 + (mc^2)^2\)
-   **Why:** Same as \(P^2 = -m^2c^2\), multiplied by \(-c^2\).
+   **Why:** אותו דבר כמו \(P^2 = -m^2c^2\), כפול \(-c^2\).
 
-480. **Q:** Energy of a massless particle (like light)?
+480. **Q:** האנרגיה של חלקיק חסר מסה (כמו אור)?
    **A:** \(E = pc\)
-   **Why:** Set \(m = 0\) in \(E^2 = (pc)^2 + (mc^2)^2\).
+   **Why:** מציבים \(m = 0\) ב-\(E^2 = (pc)^2 + (mc^2)^2\).
 
-481. **Q:** Relativistic kinetic energy?
+481. **Q:** אנרגיה קינטית יחסותית?
    **A:** \(K = (\gamma - 1)mc^2\)
-   **Why:** For \(v \ll c\) it becomes \(\tfrac12 mv^2\).
+   **Why:** עבור \(v \ll c\) היא הופכת ל-\(\tfrac12 mv^2\).
 
-482. **Q:** Relativistic Doppler effect: source and observer approaching at speed \(v\) (\(\beta = v/c\))?
-   **A:** \(f = f_0\sqrt{\dfrac{1 + \beta}{1 - \beta}}\) (higher)
-   **Why:** \(f_0\) is the frequency in the source's own frame; moving apart, change \(\beta\) to \(-\beta\) (lower). Unlike sound, only the relative speed matters.
+482. **Q:** אפקט דופלר יחסותי: מקור וצופה מתקרבים זה לזה במהירות \(v\), כאשר \(\beta = v/c\)?
+   **A:** \(f = f_0\sqrt{\dfrac{1 + \beta}{1 - \beta}}\) (גבוהה יותר)
+   **Why:** \(f_0\) היא התדירות במערכת של המקור עצמו; כשהם מתרחקים, שמים \(-\beta\) במקום \(\beta\) (והתדירות נמוכה יותר). בניגוד לקול, רק המהירות היחסית משנה.
 
-483. **Q:** Invariant mass \(M\) of a system of particles?
-   **A:** \(M^2c^4 = \left(\sum E\right)^2 - \left(\sum\vec p\right)^2c^2\), the same in every frame
-   **Why:** It is minus \(c^2\) times the square of the total 4-momentum. In the CM frame \(\sum\vec p = 0\), so there \(Mc^2\) is the total energy.
+483. **Q:** מסה אינווריאנטית (invariant mass) \(M\) של מערכת חלקיקים?
+   **A:** \(M^2c^4 = \left(\sum E\right)^2 - \left(\sum\vec p\right)^2c^2\), זהה בכל מערכת ייחוס
+   **Why:** היא מינוס \(c^2\) כפול הריבוע של ארבע-התנע הכולל. במערכת מרכז המסה \(\sum\vec p = 0\), ולכן שם \(Mc^2\) היא האנרגיה הכוללת.
 
-484. **Q:** Is a system's rest mass the sum of its particles' rest masses?
-   **A:** No. Total energy and momentum are conserved, not the sum of rest masses
-   **Why:** Two photons moving apart have \(M \gt 0\) though each has \(m = 0\). The particles' kinetic energy counts toward \(M\).
+484. **Q:** האם מסת המנוחה של מערכת היא סכום מסות המנוחה של החלקיקים שלה?
+   **A:** לא. האנרגיה הכוללת והתנע הכולל נשמרים, לא סכום מסות המנוחה
+   **Why:** לשני פוטונים שמתרחקים זה מזה יש יחד \(M \gt 0\), אף שלכל אחד מהם \(m = 0\). האנרגיה הקינטית של החלקיקים נספרת ב-\(M\).
 
-485. **Q:** Relativistic Newton's 2nd law: is \(\vec F = m\vec a\)?
-   **A:** No: \(\vec F = \dfrac{d\vec p}{dt}\), with \(\vec p = \gamma m\vec v\)
-   **Why:** \(\gamma\) changes with the speed, so in general \(\vec F\) is not even parallel to \(\vec a\).
+485. **Q:** החוק השני של ניוטון ביחסות: האם \(\vec F = m\vec a\)?
+   **A:** לא: \(\vec F = \dfrac{d\vec p}{dt}\), כאשר \(\vec p = \gamma m\vec v\)
+   **Why:** \(\gamma\) משתנה עם גודל המהירות, ולכן באופן כללי \(\vec F\) אפילו לא מקביל ל-\(\vec a\).
 
 ## 23 Formula sheet terms (Hebrew)
 

@@ -16,8 +16,8 @@ DECKS = [
     ('Calculus_1', 'Calculus 1 (חדו״א 1), Hebrew'),
     ('Linear_Algebra_1', 'Linear Algebra 1, Hebrew'),
     ('Trig_Identities', 'Trig Identities, Hebrew'),
-    ('Physics_1_Mechanics', 'Physics 1 (Mechanics), English'),
-    ('Mathematical_Methods_in_Physics', 'Mathematical Methods in Physics, English'),
+    ('Physics_1_Mechanics', 'Physics 1 (Mechanics), Hebrew'),
+    ('Mathematical_Methods_in_Physics', 'Mathematical Methods in Physics, Hebrew'),
 ]
 
 

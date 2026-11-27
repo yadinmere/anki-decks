@@ -1,1510 +1,1510 @@
-# Mathematical Methods in Physics, English: all cards (text copy)
+# Mathematical Methods in Physics, Hebrew: all cards (text copy)
 
 382 cards. Read-only copy of `decks/Mathematical_Methods_in_Physics.apkg`, made by `src/tools/export_cards.py`. Edit the source in `src/`, never this file. Math is in LaTeX; " / " marks a line break on the card.
 
 ## L01 Vectors
 
-1. **Q:** Scalar (סקלר)?
-   **A:** A quantity given by one number that doesn't depend on the orientation of the axes
-   **Why:** Examples: mass, temperature at a point, distance between two points.
+1. **Q:** סקלר (scalar)?
+   **A:** גודל שנתון על ידי מספר אחד, שלא תלוי בכיוון הצירים
+   **Why:** דוגמאות: מסה, טמפרטורה בנקודה, מרחק בין שתי נקודות.
 
-2. **Q:** Vector (וקטור)?
-   **A:** An object with a size and a direction (3 components in given axes)
-   **Why:** Examples: displacement, velocity, force.
+2. **Q:** וקטור (vector)?
+   **A:** עצם שיש לו גודל וכיוון (3 רכיבים בצירים נתונים)
+   **Why:** דוגמאות: העתק, מהירות, כוח.
 
-3. **Q:** Scalar, vector, and the inertia tensor: tensors of which rank?
-   **A:** 0, 1 and 2
-   **Why:** The rank is the number of indices: \(s\), \(v_i\), \(I_{ij}\).
+3. **Q:** סקלר, וקטור וטנזור האינרציה: טנזורים מאיזו דרגה?
+   **A:** סקלר: 0, וקטור: 1, טנזור האינרציה: 2
+   **Why:** הדרגה היא מספר האינדקסים: \(s\), \(v_i\), \(I_{ij}\).
 
-4. **Q:** Unit vector in the direction of \(\vec A\)?
+4. **Q:** וקטור יחידה בכיוון של \(\vec A\)?
    **A:** \(\hat A = \dfrac{\vec A}{|\vec A|}\)
-   **Why:** Dividing by the length leaves length 1 and keeps the direction.
+   **Why:** החלוקה באורך משאירה אורך 1 ושומרת על הכיוון.
 
-5. **Q:** Does moving (translating) a vector change it?
-   **A:** No
-   **Why:** Two vectors with the same length and direction are equal, wherever they're drawn.
+5. **Q:** האם הזזה (העתקה) של וקטור משנה אותו?
+   **A:** לא
+   **Why:** שני וקטורים עם אותו אורך ואותו כיוון שווים, לא משנה איפה הם משורטטים.
 
-6. **Q:** Dot product (מכפלה סקלרית): definition?
+6. **Q:** מכפלה סקלרית (dot product): ההגדרה?
    **A:** \(\vec A\cdot\vec B = |\vec A||\vec B|\cos\theta\)
-   **Why:** \(\theta\) = angle between them. The result is a scalar.
+   **Why:** \(\theta\) היא הזווית ביניהם. התוצאה היא סקלר.
 
-7. **Q:** Dot product in components?
+7. **Q:** מכפלה סקלרית לפי רכיבים?
    **A:** \(\vec A\cdot\vec B = A_1B_1 + A_2B_2 + A_3B_3\)
-   **Why:** Expand and use \(\hat x\cdot\hat x = 1\), \(\hat x\cdot\hat y = 0\), etc.
+   **Why:** פותחים סוגריים ומשתמשים ב-\(\hat x\cdot\hat x = 1\), ב-\(\hat x\cdot\hat y = 0\) וכן הלאה.
 
-8. **Q:** \(\vec A\cdot\vec B = 0\) means?
-   **A:** They're perpendicular (or one of them is \(\vec 0\))
+8. **Q:** מה המשמעות של \(\vec A\cdot\vec B = 0\)?
+   **A:** הם מאונכים זה לזה, או שאחד מהם הוא \(\vec 0\)
    **Why:** \(\cos 90^\circ = 0\).
 
 9. **Q:** \(\vec A\cdot\vec A = \;?\)
    **A:** \(|\vec A|^2\)
-   **Why:** \(\theta = 0\), so \(\cos\theta = 1\).
+   **Why:** \(\theta = 0\), ולכן \(\cos\theta = 1\).
 
-10. **Q:** If \(\hat A\) is a unit vector, what is \(\hat A\cdot\vec B\)?
-   **A:** The projection of \(\vec B\) on the direction of \(\hat A\)
-   **Why:** For a general \(\vec A\) it's that projection times \(|\vec A|\).
+10. **Q:** אם \(\hat A\) וקטור יחידה, מהו \(\hat A\cdot\vec B\)?
+   **A:** ההיטל של \(\vec B\) על הכיוון של \(\hat A\)
+   **Why:** עבור \(\vec A\) כללי, זה ההיטל הזה כפול \(|\vec A|\).
 
-11. **Q:** Cross product (מכפלה וקטורית): size?
+11. **Q:** מכפלה וקטורית (cross product): הגודל?
    **A:** \(|\vec A\times\vec B| = |\vec A||\vec B|\sin\theta\)
-   **Why:** \(\theta\) = angle between them, less than \(180^\circ\).
+   **Why:** \(\theta\) היא הזווית ביניהם, קטנה מ-\(180^\circ\).
 
-12. **Q:** Cross product: direction?
-   **A:** Perpendicular to both, by the right-hand rule turning from \(\vec A\) to \(\vec B\)
-   **Why:** Swapping \(\vec A\) and \(\vec B\) reverses the turning direction, which is why the sign flips.
+12. **Q:** מכפלה וקטורית: הכיוון?
+   **A:** מאונך לשניהם, לפי כלל יד ימין בסיבוב מ-\(\vec A\) אל \(\vec B\)
+   **Why:** החלפת \(\vec A\) ו-\(\vec B\) הופכת את כיוון הסיבוב, ולכן הסימן מתהפך.
 
-13. **Q:** Geometric meaning of \(|\vec A\times\vec B|\)?
-   **A:** The area of the parallelogram spanned by \(\vec A\) and \(\vec B\)
-   **Why:** Base \(|\vec A|\) times height \(|\vec B|\sin\theta\).
+13. **Q:** המשמעות הגאומטרית של \(|\vec A\times\vec B|\)?
+   **A:** השטח של המקבילית שנפרשת על ידי \(\vec A\) ו-\(\vec B\)
+   **Why:** בסיס \(|\vec A|\) כפול גובה \(|\vec B|\sin\theta\).
 
-14. **Q:** \(\vec B\times\vec A\) in terms of \(\vec A\times\vec B\)?
-   **A:** \(-\vec A\times\vec B\) (anti-commutative)
-   **Why:** Order matters: swapping the factors flips the sign.
+14. **Q:** \(\vec B\times\vec A\) במונחי \(\vec A\times\vec B\)?
+   **A:** \(-\vec A\times\vec B\) (אנטי-קומוטטיבית)
+   **Why:** הסדר משנה: החלפת הגורמים הופכת את הסימן.
 
-15. **Q:** \(\vec A\times\vec B = \vec 0\) means?
-   **A:** They're parallel (or one of them is \(\vec 0\))
+15. **Q:** מה המשמעות של \(\vec A\times\vec B = \vec 0\)?
+   **A:** הם מקבילים, או שאחד מהם הוא \(\vec 0\)
    **Why:** \(\sin 0 = 0\).
 
-16. **Q:** Cross product in components?
-   **A:** \(x\): \(A_2B_3 - A_3B_2\) / \(y\): \(A_3B_1 - A_1B_3\) / \(z\): \(A_1B_2 - A_2B_1\)
-   **Why:** Cyclic pattern of the indices: \(x\) gets \(23 - 32\), \(y\) gets \(31 - 13\), \(z\) gets \(12 - 21\).
+16. **Q:** מכפלה וקטורית לפי רכיבים?
+   **A:** רכיב \(x\): \(A_2B_3 - A_3B_2\) / רכיב \(y\): \(A_3B_1 - A_1B_3\) / רכיב \(z\): \(A_1B_2 - A_2B_1\)
+   **Why:** תבנית מחזורית של האינדקסים: רכיב \(x\) מקבל \(23 - 32\), רכיב \(y\) מקבל \(31 - 13\), רכיב \(z\) מקבל \(12 - 21\).
 
 17. **Q:** \(\hat x\times\hat y,\ \hat y\times\hat z,\ \hat z\times\hat x\)?
    **A:** \(\hat z,\ \hat x,\ \hat y\)
-   **Why:** Cyclic order \(x\to y\to z\to x\) gives a plus sign.
+   **Why:** סדר מחזורי \(x\to y\to z\to x\) נותן סימן פלוס.
 
 18. **Q:** \(\hat y\times\hat x = \;?\)
    **A:** \(-\hat z\)
-   **Why:** Reversed (anti-cyclic) order gives a minus sign.
+   **Why:** סדר הפוך (אנטי-מחזורי) נותן סימן מינוס.
 
 19. **Q:** \(\hat x\times\hat x = \;?\)
    **A:** \(\vec 0\)
-   **Why:** A vector is parallel to itself.
+   **Why:** וקטור מקביל לעצמו.
 
-20. **Q:** Right-handed axes means?
+20. **Q:** מה המשמעות של מערכת צירים ימנית?
    **A:** \(\hat z = \hat x\times\hat y\)
-   **Why:** Left-handed axes would have \(\hat x\times\hat y = -\hat z\). The cross-product formulas assume right-handed axes.
+   **Why:** במערכת צירים שמאלית היה מתקיים \(\hat x\times\hat y = -\hat z\). הנוסחאות של המכפלה הווקטורית מניחות מערכת צירים ימנית.
 
-21. **Q:** Cross product as a determinant?
+21. **Q:** מכפלה וקטורית כדטרמיננטה?
    **A:** \(\vec A\times\vec B = \begin{vmatrix}\hat x & \hat y & \hat z\\ A_1 & A_2 & A_3\\ B_1 & B_2 & B_3\end{vmatrix}\)
-   **Why:** Expanding along the first row gives the component formula.
+   **Why:** פיתוח לפי השורה הראשונה נותן את הנוסחה לפי רכיבים.
 
-22. **Q:** 3×3 determinant (expanding along the first row)?
+22. **Q:** דטרמיננטה של מטריצה 3 על 3 (פיתוח לפי השורה הראשונה)?
    **A:** \(\begin{vmatrix}A&B&C\\D&E&F\\G&H&I\end{vmatrix} =\) / \(A(EI-FH) + B(FG-DI)\) / \(+\,C(DH-EG)\)
-   **Why:** Each first-row entry times the \(2\times2\) determinant left after deleting its row and column, with signs \(+, -, +\).
+   **Why:** כל איבר בשורה הראשונה כפול הדטרמיננטה \(2\times2\) שנשארת אחרי מחיקת השורה והעמודה שלו, עם הסימנים \(+, -, +\).
 
-23. **Q:** Triple product (מכפלה משולשת): cyclic property?
+23. **Q:** מכפלה משולשת (triple product): התכונה המחזורית?
    **A:** \(\vec A\cdot(\vec B\times\vec C)\) / \(= \vec B\cdot(\vec C\times\vec A)\) / \(= \vec C\cdot(\vec A\times\vec B)\)
-   **Why:** All three compute the same volume.
+   **Why:** שלושתן מחשבות את אותו הנפח.
 
-24. **Q:** Geometric meaning of \(|\vec A\cdot(\vec B\times\vec C)|\)?
-   **A:** The volume of the parallelepiped (מקבילון) spanned by the three vectors
-   **Why:** \(|\vec B\times\vec C|\) is the base area; dotting with \(\vec A\) multiplies by the height.
+24. **Q:** המשמעות הגאומטרית של \(|\vec A\cdot(\vec B\times\vec C)|\)?
+   **A:** הנפח של המקבילון (parallelepiped) שנפרש על ידי שלושת הווקטורים
+   **Why:** \(|\vec B\times\vec C|\) הוא שטח הבסיס; מכפלה סקלרית עם \(\vec A\) כופלת בגובה.
 
-25. **Q:** Triple product as a determinant?
+25. **Q:** מכפלה משולשת כדטרמיננטה?
    **A:** \(\vec A\cdot(\vec B\times\vec C) = \det\begin{pmatrix}A_1&A_2&A_3\\B_1&B_2&B_3\\C_1&C_2&C_3\end{pmatrix}\)
-   **Why:** It is the cross-product determinant with \(\hat x, \hat y, \hat z\) replaced by \(A_1, A_2, A_3\).
+   **Why:** זו הדטרמיננטה של המכפלה הווקטורית, כש-\(\hat x, \hat y, \hat z\) מוחלפים ב-\(A_1, A_2, A_3\).
 
-26. **Q:** Component \(A_1\) as a dot product?
+26. **Q:** הרכיב \(A_1\) כמכפלה סקלרית?
    **A:** \(A_1 = \vec A\cdot\hat x\)
-   **Why:** A component is the projection on that axis.
+   **Why:** רכיב הוא ההיטל על הציר הזה.
 
-27. **Q:** Length of \(\vec A\) from components?
+27. **Q:** האורך של \(\vec A\) לפי הרכיבים?
    **A:** \(|\vec A| = \sqrt{A_1^2 + A_2^2 + A_3^2}\)
-   **Why:** \(|\vec A|^2 = \vec A\cdot\vec A\): Pythagoras in 3D.
+   **Why:** \(|\vec A|^2 = \vec A\cdot\vec A\): פיתגורס בתלת-ממד.
 
-28. **Q:** Is \(\vec A\times(\vec B\times\vec C) = (\vec A\times\vec B)\times\vec C\)?
-   **A:** No, the cross product is not associative
-   **Why:** The parentheses matter.
+28. **Q:** האם \(\vec A\times(\vec B\times\vec C) = (\vec A\times\vec B)\times\vec C\)?
+   **A:** לא, המכפלה הווקטורית אינה אסוציאטיבית
+   **Why:** הסוגריים משנים את התוצאה.
 
-29. **Q:** \(\vec A\times(\vec B\times\vec C) = \;?\) ("BAC − CAB")
+29. **Q:** כלל \(\text{BAC} - \text{CAB}\): \(\vec A\times(\vec B\times\vec C) = \;?\)
    **A:** \(\vec B(\vec A\cdot\vec C) - \vec C(\vec A\cdot\vec B)\)
-   **Why:** Follows from the \(\epsilon\epsilon\) identity.
+   **Why:** נובע מהזהות של \(\epsilon\epsilon\).
 
-30. **Q:** Free index (אינדקס חופשי)?
-   **A:** Appears once in each term; the equation holds for every value 1, 2, 3
-   **Why:** \(A_i = B_i\) is three equations.
+30. **Q:** אינדקס חופשי (free index)?
+   **A:** מופיע פעם אחת בכל איבר; המשוואה מתקיימת לכל ערך שלו מ-1 עד 3
+   **Why:** \(A_i = B_i\) היא שלוש משוואות.
 
-31. **Q:** Bound (dummy) index (אינדקס קשור)?
-   **A:** Appears twice in a term and is summed over 1, 2, 3
-   **Why:** Its name doesn't matter: \(A_iB_i = A_jB_j\).
+31. **Q:** אינדקס קשור (אינדקס דמה) (dummy index)?
+   **A:** מופיע פעמיים באיבר, וסוכמים עליו מ-1 עד 3
+   **Why:** השם שלו לא משנה: \(A_iB_i = A_jB_j\).
 
-32. **Q:** Einstein summation convention (הסכם הסכימה של אינשטיין)?
-   **A:** An index repeated in a term is summed over, without writing \(\sum\)
-   **Why:** Example: \(A_iB_i\) means \(A_1B_1 + A_2B_2 + A_3B_3\).
+32. **Q:** הסכם הסכימה של אינשטיין (Einstein summation convention)?
+   **A:** אינדקס שחוזר פעמיים באיבר נסכם, בלי לכתוב \(\sum\)
+   **Why:** דוגמה: \(A_iB_i\) פירושו \(A_1B_1 + A_2B_2 + A_3B_3\).
 
-33. **Q:** \(\vec A\cdot\vec B\) in index notation?
+33. **Q:** \(\vec A\cdot\vec B\) בכתיב אינדקסים?
    **A:** \(A_iB_i\)
-   **Why:** The repeated \(i\) is summed. No free index is left, so the result is a scalar.
+   **Why:** האינדקס \(i\) שחוזר נסכם. לא נשאר אינדקס חופשי, ולכן התוצאה סקלר.
 
-34. **Q:** Kronecker delta (הדלתא של קרונקר) \(\delta_{ij}\)?
-   **A:** 1 if \(i = j\), 0 if \(i \ne j\)
-   **Why:** It's the identity matrix in index form.
+34. **Q:** הדלתא של קרונקר (Kronecker delta) \(\delta_{ij}\)?
+   **A:** שווה ל-1 אם \(i = j\), ושווה ל-0 אם \(i \ne j\)
+   **Why:** זו מטריצת היחידה בכתיב אינדקסים.
 
 35. **Q:** \(\delta_{ij}A_j = \;?\)
    **A:** \(A_i\)
-   **Why:** In the sum over \(j\), only the term \(j = i\) survives.
+   **Why:** בסכום על \(j\) נשאר רק האיבר שבו \(j = i\).
 
 36. **Q:** \(\delta_{ii} = \;?\)
    **A:** 3
-   **Why:** Summed over \(i\): \(\delta_{11} + \delta_{22} + \delta_{33}\). A common slip is writing 1.
+   **Why:** סכום על \(i\): \(\delta_{11} + \delta_{22} + \delta_{33}\). טעות נפוצה היא לכתוב 1.
 
-37. **Q:** Is \(\delta_{ij}\) symmetric?
-   **A:** Yes: \(\delta_{ij} = \delta_{ji}\)
-   **Why:** \(i = j\) is the same condition as \(j = i\).
+37. **Q:** האם \(\delta_{ij}\) סימטרית?
+   **A:** כן: \(\delta_{ij} = \delta_{ji}\)
+   **Why:** \(i = j\) הוא אותו תנאי כמו \(j = i\).
 
-38. **Q:** Levi-Civita symbol (סימן לוי-צ׳יוויטה): which components are \(+1\)?
+38. **Q:** סימן לוי-צ׳יוויטה (Levi-Civita symbol): לאילו רכיבים יש הערך \(+1\)?
    **A:** \(\epsilon_{123} = \epsilon_{231} = \epsilon_{312} = +1\)
-   **Why:** The cyclic orders of 1, 2, 3.
+   **Why:** הסדרים המחזוריים של המספרים 1 עד 3.
 
-39. **Q:** Levi-Civita: which components are \(-1\)?
+39. **Q:** לוי-צ׳יוויטה: לאילו רכיבים יש הערך \(-1\)?
    **A:** \(\epsilon_{132} = \epsilon_{213} = \epsilon_{321} = -1\)
-   **Why:** The anti-cyclic orders.
+   **Why:** הסדרים האנטי-מחזוריים.
 
-40. **Q:** \(\epsilon_{ijk}\) when two indices are equal?
+40. **Q:** \(\epsilon_{ijk}\) כששניים מהאינדקסים שווים?
    **A:** 0
-   **Why:** Antisymmetry: for example \(\epsilon_{112} = -\epsilon_{112}\), so it must be 0.
+   **Why:** אנטי-סימטריה: למשל \(\epsilon_{112} = -\epsilon_{112}\), ולכן הוא חייב להיות 0.
 
-41. **Q:** \(\epsilon_{ijk}\) under a cyclic permutation of the indices?
-   **A:** Unchanged: \(\epsilon_{ijk} = \epsilon_{kij} = \epsilon_{jki}\)
-   **Why:** A cyclic shift equals two swaps, and each swap flips the sign.
+41. **Q:** \(\epsilon_{ijk}\) תחת תמורה מחזורית של האינדקסים?
+   **A:** לא משתנה: \(\epsilon_{ijk} = \epsilon_{kij} = \epsilon_{jki}\)
+   **Why:** הזזה מחזורית שווה לשתי החלפות, וכל החלפה הופכת את הסימן.
 
-42. **Q:** \(\epsilon_{ijk}\) when you swap two indices?
-   **A:** It flips sign (antisymmetric)
-   **Why:** Example: \(\epsilon_{213} = -\epsilon_{123} = -1\).
+42. **Q:** \(\epsilon_{ijk}\) כשמחליפים שני אינדקסים?
+   **A:** הסימן מתהפך (אנטי-סימטרי)
+   **Why:** דוגמה: \(\epsilon_{213} = -\epsilon_{123} = -1\).
 
-43. **Q:** \((\vec A\times\vec B)_i\) in index notation?
+43. **Q:** \((\vec A\times\vec B)_i\) בכתיב אינדקסים?
    **A:** \(\epsilon_{ijk}A_jB_k\)
-   **Why:** Check \(i = 1\): only \(\epsilon_{123}A_2B_3 + \epsilon_{132}A_3B_2\) / \(= A_2B_3 - A_3B_2\) survives.
+   **Why:** בדיקה עבור \(i = 1\): נשאר רק \(\epsilon_{123}A_2B_3 + \epsilon_{132}A_3B_2\) / \(= A_2B_3 - A_3B_2\).
 
-44. **Q:** \(\vec A\cdot(\vec B\times\vec C)\) in index notation?
+44. **Q:** \(\vec A\cdot(\vec B\times\vec C)\) בכתיב אינדקסים?
    **A:** \(\epsilon_{ijk}A_iB_jC_k\)
-   **Why:** \(A_i\) times \((\vec B\times\vec C)_i = \epsilon_{ijk}B_jC_k\). No free index: a scalar.
+   **Why:** \(A_i\) כפול \((\vec B\times\vec C)_i = \epsilon_{ijk}B_jC_k\). אין אינדקס חופשי: סקלר.
 
 45. **Q:** \(\epsilon_{ijk}\epsilon_{i\ell m} = \;?\)
    **A:** \(\delta_{j\ell}\delta_{km} - \delta_{jm}\delta_{k\ell}\)
-   **Why:** Same first index on both; pair "same positions" minus "crossed positions".
+   **Why:** אותו אינדקס ראשון בשניהם; זוג "באותם מקומות" פחות זוג "במקומות מוצלבים".
 
-46. **Q:** In \(\epsilon_{ijk}\epsilon_{i\ell m} = \delta_{j\ell}\delta_{km} - \delta_{jm}\delta_{k\ell}\), which indices are free?
-   **A:** \(j, k, \ell, m\) (\(i\) is summed)
-   **Why:** So it stands for \(3^4 = 81\) equations. (The notes list the free indices as \(i, j, \ell, m\); that's a slip.)
+46. **Q:** ב-\(\epsilon_{ijk}\epsilon_{i\ell m} = \delta_{j\ell}\delta_{km} - \delta_{jm}\delta_{k\ell}\), אילו אינדקסים חופשיים?
+   **A:** \(j, k, \ell, m\) (על \(i\) סוכמים)
+   **Why:** לכן זה מייצג \(3^4 = 81\) משוואות. (בסיכומי ההרצאה האינדקסים החופשיים רשומים כ-\(i, j, \ell, m\); זו טעות.)
 
 47. **Q:** \((\vec A\times\vec B)\cdot(\vec C\times\vec D) = \;?\)
    **A:** \((\vec A\cdot\vec C)(\vec B\cdot\vec D) - (\vec A\cdot\vec D)(\vec B\cdot\vec C)\)
-   **Why:** Write it with two \(\epsilon\)'s and use the \(\epsilon\epsilon\) identity.
+   **Why:** כותבים את זה עם שני \(\epsilon\) ומשתמשים בזהות \(\epsilon\epsilon\).
 
-48. **Q:** Two cross products in one expression: why give their dummy indices different names?
-   **A:** Otherwise one index appears 4 times and the sums can't be separated
-   **Why:** \(\epsilon_{ijk}A_jB_k\,\epsilon_{i\ell m}C_\ell D_m\), not \(\epsilon_{ijk}A_jB_k\,\epsilon_{ijk}C_jD_k\).
+48. **Q:** שתי מכפלות וקטוריות בביטוי אחד: למה לתת לאינדקסים הקשורים שלהן שמות שונים?
+   **A:** אחרת אינדקס אחד מופיע 4 פעמים, ואי אפשר להפריד בין הסכומים
+   **Why:** \(\epsilon_{ijk}A_jB_k\,\epsilon_{i\ell m}C_\ell D_m\), ולא \(\epsilon_{ijk}A_jB_k\,\epsilon_{ijk}C_jD_k\).
 
-49. **Q:** In index notation, does the order of the factors matter?
-   **A:** No
-   **Why:** Each factor is just a number (a component), so they commute. Only the vector notation needs the order.
+49. **Q:** בכתיב אינדקסים, האם סדר הגורמים משנה?
+   **A:** לא
+   **Why:** כל גורם הוא רק מספר (רכיב), ולכן הם מתחלפים. רק הכתיב הווקטורי דורש סדר.
 
-50. **Q:** Adding two vectors in components?
+50. **Q:** חיבור שני וקטורים לפי רכיבים?
    **A:** \(\vec A + \vec B =\) / \((A_x + B_x,\ A_y + B_y,\ A_z + B_z)\)
-   **Why:** Geometrically: put the tail of \(\vec B\) at the head of \(\vec A\) (the triangle rule).
+   **Why:** גאומטרית: שמים את הזנב של \(\vec B\) בראש החץ של \(\vec A\) (כלל המשולש).
 
-51. **Q:** When are two vectors equal?
-   **A:** When all their components are equal: \(A_i = B_i\) for every \(i\)
-   **Why:** One vector equation is three scalar equations.
+51. **Q:** מתי שני וקטורים שווים?
+   **A:** כאשר כל הרכיבים שלהם שווים: \(A_i = B_i\) לכל \(i\)
+   **Why:** משוואה וקטורית אחת היא שלוש משוואות סקלריות.
 
-52. **Q:** Angle \(\theta\) between two vectors?
+52. **Q:** הזווית \(\theta\) בין שני וקטורים?
    **A:** \(\cos\theta = \dfrac{\vec A\cdot\vec B}{|\vec A|\,|\vec B|}\)
-   **Why:** Compare the two forms of the dot product: \(|\vec A||\vec B|\cos\theta\) and \(A_iB_i\).
+   **Why:** משווים את שתי הצורות של המכפלה הסקלרית: \(|\vec A||\vec B|\cos\theta\) ו-\(A_iB_i\).
 
-53. **Q:** Vector projection of \(\vec B\) onto \(\vec A\)?
+53. **Q:** ההיטל הווקטורי של \(\vec B\) על \(\vec A\)?
    **A:** \((\hat A\cdot\vec B)\,\hat A = \dfrac{\vec A\cdot\vec B}{|\vec A|^2}\,\vec A\)
-   **Why:** It is the part of \(\vec B\) parallel to \(\vec A\). Subtracting it from \(\vec B\) leaves the perpendicular part.
+   **Why:** זה החלק של \(\vec B\) שמקביל ל-\(\vec A\). החסרתו מ-\(\vec B\) משאירה את החלק הניצב.
 
-54. **Q:** Orthonormal basis vectors: \(\hat e_i\cdot\hat e_j = \;?\)
+54. **Q:** וקטורי בסיס אורתונורמליים: \(\hat e_i\cdot\hat e_j = \;?\)
    **A:** \(\delta_{ij}\)
-   **Why:** Each has length 1 and they are mutually perpendicular. That's why \(A_i = \hat e_i\cdot\vec A\).
+   **Why:** האורך של כל אחד מהם הוא 1 והם ניצבים זה לזה. בגלל זה \(A_i = \hat e_i\cdot\vec A\).
 
-55. **Q:** Straight line through the point \(\vec a\) in the direction \(\vec b\)?
-   **A:** \(\vec r = \vec a + \lambda\vec b\), with \(\lambda\) any real number
-   **Why:** Each \(\lambda\) gives one point of the line. Through two points \(A, B\): take \(\vec b = \vec B - \vec A\).
+55. **Q:** ישר שעובר דרך הנקודה \(\vec a\) בכיוון \(\vec b\)?
+   **A:** \(\vec r = \vec a + \lambda\vec b\), כאשר \(\lambda\) מספר ממשי כלשהו
+   **Why:** כל \(\lambda\) נותן נקודה אחת על הישר. ישר דרך שתי נקודות \(A, B\): לוקחים \(\vec b = \vec B - \vec A\).
 
-56. **Q:** Plane through \(\vec r_0\) with normal \(\vec N = (a, b, c)\)?
-   **A:** \(\vec N\cdot(\vec r - \vec r_0) = 0\), i.e. \(ax + by + cz = d\) with \(d = \vec N\cdot\vec r_0\)
-   **Why:** \(\vec r - \vec r_0\) lies in the plane exactly when it is perpendicular to the normal.
+56. **Q:** מישור שעובר דרך \(\vec r_0\) עם נורמל \(\vec N = (a, b, c)\)?
+   **A:** \(\vec N\cdot(\vec r - \vec r_0) = 0\), כלומר \(ax + by + cz = d\) כאשר \(d = \vec N\cdot\vec r_0\)
+   **Why:** \(\vec r - \vec r_0\) נמצא במישור בדיוק כשהוא ניצב לנורמל.
 
-57. **Q:** Plane through three points \(P_1, P_2, P_3\): how do you get its normal?
+57. **Q:** מישור דרך שלוש נקודות \(P_1, P_2, P_3\): איך מוצאים את הנורמל שלו?
    **A:** \(\vec N = (\vec P_2 - \vec P_1)\times(\vec P_3 - \vec P_1)\)
-   **Why:** Both differences lie in the plane, and their cross product is perpendicular to both. Then get \(d\) by putting one of the points into \(ax + by + cz = d\).
+   **Why:** שני ההפרשים נמצאים במישור, והמכפלה הווקטורית שלהם ניצבת לשניהם. אחר כך מוצאים את \(d\) על ידי הצבת אחת הנקודות ב-\(ax + by + cz = d\).
 
-58. **Q:** Where does the line \(\vec r = \vec a + \lambda\vec b\) cross the plane \(ax + by + cz = d\)?
-   **A:** Put \(x(\lambda), y(\lambda), z(\lambda)\) into the plane's equation and solve for \(\lambda\)
-   **Why:** That \(\lambda\) gives the crossing point. No solution: the line is parallel to the plane; every \(\lambda\) works: the line lies in the plane.
+58. **Q:** איפה הישר \(\vec r = \vec a + \lambda\vec b\) חותך את המישור \(ax + by + cz = d\)?
+   **A:** מציבים את \(x(\lambda), y(\lambda), z(\lambda)\) במשוואת המישור ופותרים עבור \(\lambda\)
+   **Why:** ה-\(\lambda\) הזה נותן את נקודת החיתוך. אין פתרון: הישר מקביל למישור; כל \(\lambda\) מתאים: הישר מוכל במישור.
 
-59. **Q:** Distance from the origin to the plane \(ax + by + cz = d\)?
+59. **Q:** המרחק מראשית הצירים למישור \(ax + by + cz = d\)?
    **A:** \(\dfrac{|d|}{\sqrt{a^2 + b^2 + c^2}}\)
-   **Why:** The shortest path is along the normal \((a, b, c)\): the foot is \(\lambda(a, b, c)\) with \(\lambda = \frac{d}{a^2+b^2+c^2}\).
+   **Why:** המסלול הקצר ביותר הוא לאורך הנורמל \((a, b, c)\): עקב האנך הוא \(\lambda(a, b, c)\), כאשר \(\lambda = \frac{d}{a^2+b^2+c^2}\).
 
-60. **Q:** How do you get the law of cosines from vectors?
-   **A:** Write \(\vec B = \vec A - \vec C\) and square: \(B^2 = A^2 + C^2 - 2\vec A\cdot\vec C\)
-   **Why:** \(\vec B\cdot\vec B = (\vec A - \vec C)\cdot(\vec A - \vec C)\), and \(\vec A\cdot\vec C = AC\cos\theta\).
+60. **Q:** איך מקבלים את משפט הקוסינוסים מווקטורים?
+   **A:** כותבים \(\vec B = \vec A - \vec C\) ומעלים בריבוע: \(B^2 = A^2 + C^2 - 2\vec A\cdot\vec C\)
+   **Why:** \(\vec B\cdot\vec B = (\vec A - \vec C)\cdot(\vec A - \vec C)\), ו-\(\vec A\cdot\vec C = AC\cos\theta\).
 
 ## L02 Functions and derivatives
 
-61. **Q:** Domain (תחום הגדרה) and range (טווח) of a function?
-   **A:** Domain: all inputs where it's defined. Range: all outputs it can give.
+61. **Q:** תחום הגדרה (domain) וטווח (range) של פונקציה?
+   **A:** תחום הגדרה: כל הקלטים שבהם היא מוגדרת. טווח: כל הפלטים שהיא יכולה לתת.
 
-62. **Q:** Domain and range of \(e^x\)?
-   **A:** Domain: all real \(x\). Range: \(e^x \gt  0\).
+62. **Q:** תחום ההגדרה והטווח של \(e^x\)?
+   **A:** תחום הגדרה: כל \(x\) ממשי. טווח: \(e^x \gt  0\).
 
-63. **Q:** Inverse function (פונקציה הופכית)?
-   **A:** \(f^{-1}\) with \(f^{-1}(f(x)) = x\)
-   **Why:** It undoes \(f\). It is not \(1/f\).
+63. **Q:** פונקציה הופכית (inverse function)?
+   **A:** \(f^{-1}\) כך ש-\(f^{-1}(f(x)) = x\)
+   **Why:** היא מבטלת את \(f\). היא לא \(1/f\).
 
-64. **Q:** Inverse of \(e^x\), with its domain?
-   **A:** \(\ln x\), defined for \(x \gt  0\)
-   **Why:** The domain of the inverse is the range of the original.
+64. **Q:** ההופכית של \(e^x\), עם תחום ההגדרה שלה?
+   **A:** \(\ln x\), מוגדרת עבור \(x \gt  0\)
+   **Why:** תחום ההגדרה של ההופכית הוא הטווח של הפונקציה המקורית.
 
-65. **Q:** Why does \(x^2\) have an inverse only on part of its domain?
-   **A:** It isn't one-to-one: \(x\) and \(-x\) give the same value
-   **Why:** Restrict to \(x \ge 0\); then the inverse is \(\sqrt x\).
+65. **Q:** למה ל-\(x^2\) יש הופכית רק על חלק מתחום ההגדרה שלה?
+   **A:** היא לא חח״ע: \(-x\) ו-\(x\) נותנים אותו ערך
+   **Why:** מצמצמים ל-\(x \ge 0\); אז ההופכית היא \(\sqrt x\).
 
-66. **Q:** A limit gives \(0/0\) because of a common factor like \((x - x_0)\): first thing to try?
-   **A:** Factor it out and cancel it
-   **Why:** During the limit \(x \ne x_0\), so dividing by \((x - x_0)\) is allowed.
+66. **Q:** גבול נותן \(0/0\) בגלל גורם משותף כמו \((x - x_0)\): מה מנסים קודם?
+   **A:** מוציאים אותו כגורם ומצמצמים
+   **Why:** בזמן הגבול \(x \ne x_0\), ולכן מותר לחלק ב-\((x - x_0)\).
 
-67. **Q:** Derivative (definition)?
+67. **Q:** נגזרת (derivative) (הגדרה)?
    **A:** \(f'(x_0) = \displaystyle\lim_{x\to x_0}\frac{f(x)-f(x_0)}{x-x_0}\)
-   **Why:** The rate of change of \(f\) at \(x_0\).
+   **Why:** קצב השינוי של \(f\) בנקודה \(x_0\).
 
 68. **Q:** \(\dfrac{d}{dx}x^n = \;?\)
    **A:** \(nx^{n-1}\)
-   **Why:** Example: \((x^3)' = 3x^2\). It works for any real \(n\): \((\sqrt x)' = \tfrac12x^{-1/2}\).
+   **Why:** דוגמה: \((x^3)' = 3x^2\). זה נכון לכל \(n\) ממשי: \((\sqrt x)' = \tfrac12x^{-1/2}\).
 
 69. **Q:** \(\dfrac{d}{dx}\tan x = \;?\)
    **A:** \(\dfrac{1}{\cos^2 x}\)
-   **Why:** Quotient rule on \(\sin x/\cos x\), then \(\sin^2 + \cos^2 = 1\).
+   **Why:** כלל המנה על \(\sin x/\cos x\), ואז \(\sin^2 + \cos^2 = 1\).
 
 70. **Q:** \(\dfrac{d}{dx}\ln x = \;?\)
    **A:** \(\dfrac1x\)
-   **Why:** \(y = \ln x\) means \(x = e^y\). Differentiate: \(1 = e^y\,\frac{dy}{dx}\), so \(\frac{dy}{dx} = \frac{1}{e^y} = \frac1x\).
+   **Why:** \(y = \ln x\) פירושו \(x = e^y\). גוזרים: \(1 = e^y\,\frac{dy}{dx}\), ולכן \(\frac{dy}{dx} = \frac{1}{e^y} = \frac1x\).
 
-71. **Q:** \(\dfrac{d}{dx}\sinh x\) and \(\dfrac{d}{dx}\cosh x\)?
-   **A:** \(\cosh x\) and \(\sinh x\) (no minus sign)
-   **Why:** Unlike \(\cos\), whose derivative is \(-\sin\).
+71. **Q:** \(\dfrac{d}{dx}\sinh x\) ו-\(\dfrac{d}{dx}\cosh x\)?
+   **A:** \(\cosh x\) ו-\(\sinh x\) (בלי סימן מינוס)
+   **Why:** בניגוד ל-\(\cos\), שהנגזרת שלו היא \(-\sin\).
 
-72. **Q:** Product rule?
+72. **Q:** כלל המכפלה (product rule)?
    **A:** \((fg)' = f'g + fg'\)
-   **Why:** Both factors change: \(\Delta(fg) \approx \Delta f\cdot g + f\cdot\Delta g\).
+   **Why:** שני הגורמים משתנים: \(\Delta(fg) \approx \Delta f\cdot g + f\cdot\Delta g\).
 
-73. **Q:** Quotient rule?
+73. **Q:** כלל המנה (quotient rule)?
    **A:** \(\left(\dfrac fg\right)' = \dfrac{f'g - fg'}{g^2}\)
-   **Why:** Numerator: derivative of the TOP first, then minus.
+   **Why:** במונה: קודם הנגזרת של העליון, ואז מינוס.
 
-74. **Q:** Chain rule?
+74. **Q:** כלל השרשרת (chain rule)?
    **A:** \(\dfrac{d}{dx}f(g(x)) = f'(g(x))\,g'(x)\)
-   **Why:** Also written \(\frac{df}{dx} = \frac{df}{dg}\frac{dg}{dx}\).
+   **Why:** נכתב גם \(\frac{df}{dx} = \frac{df}{dg}\frac{dg}{dx}\).
 
 75. **Q:** \(\dfrac{d}{dx}a^x = \;?\)
    **A:** \(a^x\ln a\)
-   **Why:** Write \(a^x = e^{x\ln a}\) and use the chain rule.
+   **Why:** כותבים \(a^x = e^{x\ln a}\) ומשתמשים בכלל השרשרת.
 
-76. **Q:** Derivative of an inverse function?
+76. **Q:** נגזרת של פונקציה הופכית?
    **A:** \(\dfrac{d}{dx}f^{-1}(x) = \dfrac{1}{f'\!\left(f^{-1}(x)\right)}\)
-   **Why:** With \(y = f^{-1}(x)\): \(x = f(y)\), so \(1 = f'(y)\,\frac{dy}{dx}\).
+   **Why:** עם \(y = f^{-1}(x)\): \(x = f(y)\), ולכן \(1 = f'(y)\,\frac{dy}{dx}\).
 
-77. **Q:** Linear approximation (הקירוב הליניארי) near \(x_0\)?
+77. **Q:** הקירוב הליניארי (linear approximation) ליד \(x_0\)?
    **A:** \(f(x) \approx f(x_0) + f'(x_0)(x - x_0)\)
-   **Why:** It's the tangent line to the graph at \(x_0\).
+   **Why:** זה הישר המשיק לגרף בנקודה \(x_0\).
 
-78. **Q:** Linear approximation of \(e^x\) near 0?
+78. **Q:** הקירוב הליניארי של \(e^x\) ליד 0?
    **A:** \(1 + x\)
-   **Why:** \(f(0) = 1\) and \(f'(0) = 1\).
+   **Why:** \(f(0) = 1\) ו-\(f'(0) = 1\).
 
-79. **Q:** L'Hôpital's rule: the formula?
+79. **Q:** כלל לופיטל (L'Hopital's rule): הנוסחה?
    **A:** \(\displaystyle\lim\frac{f}{g} = \lim\frac{f'}{g'}\)
-   **Why:** From the linear approximations of \(f\) and \(g\) near \(x_0\).
+   **Why:** נובע מהקירובים הליניאריים של \(f\) ושל \(g\) ליד \(x_0\).
 
-80. **Q:** L'Hôpital's rule: when may you use it?
-   **A:** When \(f, g \to 0\) (or both \(\to\infty\)) and \(\lim f'/g'\) exists
-   **Why:** It also works for \(x\to\infty\).
+80. **Q:** כלל לופיטל: מתי מותר להשתמש בו?
+   **A:** כאשר \(f, g \to 0\) או ששתיהן \(\to\infty\), וגם \(\lim f'/g'\) קיים
+   **Why:** הוא עובד גם עבור \(x\to\infty\).
 
-81. **Q:** L'Hôpital: do you differentiate the quotient \(f/g\)?
-   **A:** No: differentiate \(f\) and \(g\) separately
-   **Why:** \(\lim f'/g'\), not \(\lim (f/g)'\).
+81. **Q:** לופיטל: האם גוזרים את המנה \(f/g\)?
+   **A:** לא: גוזרים את \(f\) ואת \(g\) בנפרד
+   **Why:** \(\lim f'/g'\), ולא \(\lim (f/g)'\).
 
-82. **Q:** Using L'Hôpital on a limit that isn't \(0/0\) or \(\infty/\infty\)?
-   **A:** Wrong: the rule doesn't apply
-   **Why:** Example: \(\lim_{x\to0}\frac{x+1}{x+2} = \frac12\), but \(\frac{1}{1} = 1\).
+82. **Q:** שימוש בלופיטל על גבול שאינו \(0/0\) ואינו \(\infty/\infty\)?
+   **A:** טעות: הכלל לא חל
+   **Why:** דוגמה: \(\lim_{x\to0}\frac{x+1}{x+2} = \frac12\), אבל \(\frac{1}{1} = 1\).
 
 83. **Q:** \(\displaystyle\lim_{x\to0}\frac{\sin x}{x} = \;?\)
    **A:** 1
-   **Why:** L'Hôpital: \(\cos 0/1\).
+   **Why:** לופיטל: \(\cos 0/1\).
 
 84. **Q:** \(\displaystyle\lim_{x\to\infty}x^n e^{-x} = \;?\)
    **A:** 0
-   **Why:** Apply L'Hôpital \(n\) times: the exponential beats any power.
+   **Why:** מפעילים את לופיטל \(n\) פעמים: הפונקציה המעריכית מנצחת כל חזקה.
 
-85. **Q:** How do you find a formula for \(f^{-1}\)?
-   **A:** Solve \(y = f(x)\) for \(x\), then rename \(y \to x\)
-   **Why:** Example: \(y = 2x + 3\) gives \(x = \frac{y - 3}{2}\), so \(f^{-1}(x) = \frac{x - 3}{2}\).
+85. **Q:** איך מוצאים נוסחה ל-\(f^{-1}\)?
+   **A:** פותרים את \(y = f(x)\) עבור \(x\), ואז מחליפים שמות \(y \to x\)
+   **Why:** דוגמה: \(y = 2x + 3\) נותן \(x = \frac{y - 3}{2}\), ולכן \(f^{-1}(x) = \frac{x - 3}{2}\).
 
-86. **Q:** Graph of \(f^{-1}\) from the graph of \(f\)?
-   **A:** Reflect it across the line \(y = x\)
-   **Why:** If \((a, b)\) is on the graph of \(f\), then \((b, a)\) is on the graph of \(f^{-1}\).
+86. **Q:** הגרף של \(f^{-1}\) מתוך הגרף של \(f\)?
+   **A:** משקפים אותו ביחס לישר \(y = x\)
+   **Why:** אם \((a, b)\) על הגרף של \(f\), אז \((b, a)\) על הגרף של \(f^{-1}\).
 
-87. **Q:** \(\arctan x\): domain and range?
-   **A:** Domain: all real \(x\). Range: \(-\frac{\pi}{2} \lt \arctan x \lt \frac{\pi}{2}\)
-   **Why:** \(\tan\) is restricted to \(-\frac\pi2 \lt x \lt \frac\pi2\), where it is one-to-one and takes every real value.
+87. **Q:** \(\arctan x\): תחום הגדרה וטווח?
+   **A:** תחום הגדרה: כל \(x\) ממשי. טווח: \(-\frac{\pi}{2} \lt \arctan x \lt \frac{\pi}{2}\)
+   **Why:** מצמצמים את \(\tan\) לקטע \(-\frac\pi2 \lt x \lt \frac\pi2\), ושם היא חח״ע ומקבלת כל ערך ממשי.
 
-88. **Q:** \(\arcsin x\): domain and range?
-   **A:** Domain: \(-1 \le x \le 1\). Range: \(-\frac{\pi}{2} \le \arcsin x \le \frac{\pi}{2}\)
-   **Why:** \(\sin\) only takes values in \([-1, 1]\), and on \([-\frac\pi2, \frac\pi2]\) it is one-to-one.
+88. **Q:** \(\arcsin x\): תחום הגדרה וטווח?
+   **A:** תחום הגדרה: \(-1 \le x \le 1\). טווח: \(-\frac{\pi}{2} \le \arcsin x \le \frac{\pi}{2}\)
+   **Why:** \(\sin\) מקבלת רק ערכים ב-\([-1, 1]\), ועל \([-\frac\pi2, \frac\pi2]\) היא חח״ע.
 
-89. **Q:** \(\dfrac{d}{dx}\arcsin x\), and why?
+89. **Q:** \(\dfrac{d}{dx}\arcsin x\), ולמה?
    **A:** \(\dfrac{1}{\sqrt{1 - x^2}}\)
-   **Why:** With \(y = \arcsin x\): \(\frac{dy}{dx} = \frac{1}{\cos y}\), and \(\cos y = \sqrt{1 - x^2}\). It's the positive root because \(\cos y \ge 0\) for \(|y| \le \frac\pi2\).
+   **Why:** עם \(y = \arcsin x\): \(\frac{dy}{dx} = \frac{1}{\cos y}\), ו-\(\cos y = \sqrt{1 - x^2}\). זה השורש החיובי כי \(\cos y \ge 0\) עבור \(|y| \le \frac\pi2\).
 
-90. **Q:** \(\dfrac{d}{dx}\arctan x\), and why?
+90. **Q:** \(\dfrac{d}{dx}\arctan x\), ולמה?
    **A:** \(\dfrac{1}{1 + x^2}\)
-   **Why:** \((\tan y)' = 1 + \tan^2 y\). By the inverse-function rule, \((\arctan x)' = \frac{1}{1 + \tan^2(\arctan x)} = \frac{1}{1 + x^2}\).
+   **Why:** \((\tan y)' = 1 + \tan^2 y\). לפי כלל הנגזרת של פונקציה הופכית, \((\arctan x)' = \frac{1}{1 + \tan^2(\arctan x)} = \frac{1}{1 + x^2}\).
 
-91. **Q:** Do you need a formula for \(f^{-1}\) to find its derivative?
-   **A:** No: \((f^{-1})'(b) = \dfrac{1}{f'(a)}\), where \(b = f(a)\)
-   **Why:** \(\frac{dx}{dy} = 1/\frac{dy}{dx}\), evaluated at the matching point. It works even when \(f^{-1}\) can't be written out, for example for \(x + e^x\).
+91. **Q:** האם צריך נוסחה ל-\(f^{-1}\) כדי למצוא את הנגזרת שלה?
+   **A:** לא: \((f^{-1})'(b) = \dfrac{1}{f'(a)}\), כאשר \(b = f(a)\)
+   **Why:** \(\frac{dx}{dy} = 1/\frac{dy}{dx}\), בנקודה המתאימה. זה עובד גם כשאי אפשר לכתוב את \(f^{-1}\) במפורש, למשל עבור \(x + e^x\).
 
-92. **Q:** Hyperbolic sine and cosine (פונקציות היפרבוליות): definitions?
+92. **Q:** פונקציות היפרבוליות (hyperbolic functions): ההגדרות של סינוס וקוסינוס היפרבוליים?
    **A:** \(\sinh x = \dfrac{e^x - e^{-x}}{2}\), \(\cosh x = \dfrac{e^x + e^{-x}}{2}\)
-   **Why:** \(\sinh\) is odd and \(\cosh\) is even. \(\tanh x = \frac{\sinh x}{\cosh x}\).
+   **Why:** \(\sinh\) אי-זוגית ו-\(\cosh\) זוגית. \(\tanh x = \frac{\sinh x}{\cosh x}\).
 
 93. **Q:** \(\cosh^2 x - \sinh^2 x = \;?\)
    **A:** \(1\)
-   **Why:** Square the definitions: \(\frac{e^{2x} + 2 + e^{-2x}}{4} - \frac{e^{2x} - 2 + e^{-2x}}{4} = 1\). Compare \(\cos^2 + \sin^2 = 1\), with a minus sign here.
+   **Why:** מעלים את ההגדרות בריבוע: \(\frac{e^{2x} + 2 + e^{-2x}}{4} - \frac{e^{2x} - 2 + e^{-2x}}{4} = 1\). השווה ל-\(\cos^2 + \sin^2 = 1\), כאן עם סימן מינוס.
 
-94. **Q:** Inverse of \(\sinh x\)?
+94. **Q:** ההופכית של \(\sinh x\)?
    **A:** \(\sinh^{-1}x = \ln\left(x + \sqrt{1 + x^2}\right)\)
-   **Why:** \(e^x = \sinh x + \cosh x = y + \sqrt{1 + y^2}\) (using \(\cosh^2 - \sinh^2 = 1\)), then take the log.
+   **Why:** \(e^x = \sinh x + \cosh x = y + \sqrt{1 + y^2}\), בעזרת \(\cosh^2 - \sinh^2 = 1\); אחר כך לוקחים לוגריתם.
 
-95. **Q:** Derivative of \(f(x)^{g(x)}\) (variable base AND exponent)?
-   **A:** Write it as \(e^{g\ln f}\), then use the chain rule
-   **Why:** Neither \((x^n)' = nx^{n-1}\) nor \((a^x)' = a^x\ln a\) applies. Example: \((x^{\tan x})' = x^{\tan x}\left(\frac{\ln x}{\cos^2x} + \frac{\tan x}{x}\right)\).
+95. **Q:** הנגזרת של \(f(x)^{g(x)}\) (גם הבסיס וגם המעריך משתנים)?
+   **A:** כותבים כ-\(e^{g\ln f}\), ואז משתמשים בכלל השרשרת
+   **Why:** לא \((x^n)' = nx^{n-1}\) ולא \((a^x)' = a^x\ln a\) מתאימים כאן. דוגמה: \((x^{\tan x})' = x^{\tan x}\left(\frac{\ln x}{\cos^2x} + \frac{\tan x}{x}\right)\).
 
-96. **Q:** Oblique asymptote \(y = ax + b\) of \(y(x)\) as \(x \to \pm\infty\): how do you find \(a\) and \(b\)?
-   **A:** \(a = \displaystyle\lim\frac{y}{x}\), then \(b = \displaystyle\lim\left(y - ax\right)\)
-   **Why:** Far away \(y \approx ax + b\), so \(\frac yx \to a\), and what is left after removing \(ax\) tends to \(b\). The review problem \(y = x + \frac{1}{x^2}\) gives \(y = x\).
+96. **Q:** אסימפטוטה משופעת \(y = ax + b\) של \(y(x)\) כאשר \(x \to \pm\infty\): איך מוצאים את \(a\) ואת \(b\)?
+   **A:** \(a = \displaystyle\lim\frac{y}{x}\), ואחר כך \(b = \displaystyle\lim\left(y - ax\right)\)
+   **Why:** רחוק מאוד \(y \approx ax + b\), ולכן \(\frac yx \to a\), ומה שנשאר אחרי שמורידים את \(ax\) שואף ל-\(b\). בשאלת החזרה, האסימפטוטה של \(y = x + \frac{1}{x^2}\) היא \(y = x\).
 
 ## L03 Taylor series
 
-97. **Q:** Taylor series (טור טיילור) of \(f\) around \(x_0\)?
+97. **Q:** טור טיילור (Taylor series) של \(f\) סביב \(x_0\)?
    **A:** \(f(x) = \displaystyle\sum_{n=0}^{\infty}\frac{f^{(n)}(x_0)}{n!}(x - x_0)^n\)
-   **Why:** A polynomial built to have the same value and the same derivatives as \(f\) at \(x_0\).
+   **Why:** פולינום שנבנה כך שיהיו לו אותו ערך ואותן נגזרות כמו ל-\(f\) בנקודה \(x_0\).
 
-98. **Q:** Taylor coefficient \(c_n\)?
+98. **Q:** מקדם טיילור \(c_n\)?
    **A:** \(c_n = \dfrac{f^{(n)}(x_0)}{n!}\)
-   **Why:** Differentiate the series \(n\) times and set \(x = x_0\): only the \(n\)-th term survives, as \(n!\,c_n\).
+   **Why:** גוזרים את הטור \(n\) פעמים ומציבים \(x = x_0\): נשאר רק האיבר ה-\(n\), בצורה \(n!\,c_n\).
 
-99. **Q:** Taylor series of \(e^x\) around 0?
+99. **Q:** טור טיילור של \(e^x\) סביב 0?
    **A:** \(1 + x + \dfrac{x^2}{2!} + \dfrac{x^3}{3!} + \dots\)
-   **Why:** Every derivative of \(e^x\) is \(e^x\), which is 1 at \(x = 0\), so \(c_n = \frac{1}{n!}\).
+   **Why:** כל נגזרת של \(e^x\) היא \(e^x\), ששווה ל-1 ב-\(x = 0\), ולכן \(c_n = \frac{1}{n!}\).
 
-100. **Q:** Taylor series of \(\sin x\) around 0?
+100. **Q:** טור טיילור של \(\sin x\) סביב 0?
    **A:** \(x - \dfrac{x^3}{3!} + \dfrac{x^5}{5!} - \dots\)
-   **Why:** Only odd powers: \(\sin\) is odd.
+   **Why:** רק חזקות אי-זוגיות: \(\sin\) היא פונקציה אי-זוגית.
 
-101. **Q:** Taylor series of \(\cos x\) around 0?
+101. **Q:** טור טיילור של \(\cos x\) סביב 0?
    **A:** \(1 - \dfrac{x^2}{2!} + \dfrac{x^4}{4!} - \dots\)
-   **Why:** Only even powers. You can also get it by differentiating the \(\sin\) series.
+   **Why:** רק חזקות זוגיות. אפשר לקבל אותו גם בגזירה של הטור של \(\sin\).
 
-102. **Q:** Taylor series of \((1+x)^p\) around 0?
+102. **Q:** טור טיילור של \((1+x)^p\) סביב 0?
    **A:** \(1 + px + \dfrac{p(p-1)}{2}x^2 + \dots\)
-   **Why:** Works for any real \(p\) (for \(|x| \lt  1\)).
+   **Why:** נכון לכל \(p\) ממשי, בתחום \(|x| \lt  1\).
 
-103. **Q:** \(\sqrt{1+x}\) to second order?
+103. **Q:** \(\sqrt{1+x}\) עד סדר שני?
    **A:** \(1 + \dfrac x2 - \dfrac{x^2}{8}\)
-   **Why:** \((1+x)^p\) with \(p = \tfrac12\).
+   **Why:** \((1+x)^p\) עם \(p = \tfrac12\).
 
-104. **Q:** \(\dfrac{1}{1-x}\) around 0?
-   **A:** \(1 + x + x^2 + x^3 + \dots\) (for \(|x| \lt  1\))
-   **Why:** \((1+y)^p\) with \(p = -1\), \(y = -x\).
+104. **Q:** \(\dfrac{1}{1-x}\) סביב 0?
+   **A:** \(1 + x + x^2 + x^3 + \dots\), עבור \(|x| \lt  1\)
+   **Why:** \((1+y)^p\) עם \(p = -1\) ו-\(y = -x\).
 
-105. **Q:** \(\ln(1+x)\) around 0?
+105. **Q:** \(\ln(1+x)\) סביב 0?
    **A:** \(x - \dfrac{x^2}{2} + \dfrac{x^3}{3} - \dots\)
-   **Why:** Integrate the series of \(\frac{1}{1+x}\) term by term.
+   **Why:** מבצעים אינטגרציה איבר-איבר לטור של \(\frac{1}{1+x}\).
 
-106. **Q:** Why are a few terms enough when \(|x| \ll 1\)?
-   **A:** Each term is much smaller than the one before it
-   **Why:** Example: \(x = 0.1\) gives \(x^2 = 0.01\) and \(x^3 = 0.001\).
+106. **Q:** למה מספיקים מעט איברים כאשר \(|x| \ll 1\)?
+   **A:** כל איבר קטן בהרבה מהאיבר שלפניו
+   **Why:** דוגמה: \(x = 0.1\) נותן \(x^2 = 0.01\) ו-\(x^3 = 0.001\).
 
-107. **Q:** What does \(\mathcal O(x^n)\) mean?
-   **A:** Terms of order \(x^n\) and higher
-   **Why:** Example: \(e^x = 1 + x + \mathcal O(x^2)\).
+107. **Q:** מה פירוש \(\mathcal O(x^n)\)?
+   **A:** איברים מסדר \(x^n\) ומעלה
+   **Why:** דוגמה: \(e^x = 1 + x + \mathcal O(x^2)\).
 
-108. **Q:** How does the linear approximation relate to the Taylor series?
-   **A:** It's the Taylor series cut after the \(n = 1\) term
-   **Why:** \(n = 0\) gives \(f(x_0)\), and \(n = 1\) gives \(f'(x_0)(x - x_0)\).
+108. **Q:** מה הקשר בין הקירוב הליניארי לטור טיילור?
+   **A:** זה טור טיילור שנקטע אחרי האיבר של \(n = 1\)
+   **Why:** \(n = 0\) נותן \(f(x_0)\), ו-\(n = 1\) נותן \(f'(x_0)(x - x_0)\).
 
-109. **Q:** What does the \(n = 2\) term add to the linear approximation?
-   **A:** It accounts for \(f'\) changing near \(x_0\) (at rate \(f''(x_0)\))
-   **Why:** Similarly, the \(n = 3\) term accounts for \(f''\) changing.
+109. **Q:** מה מוסיף האיבר של \(n = 2\) לקירוב הליניארי?
+   **A:** הוא מביא בחשבון את השינוי של \(f'\) ליד \(x_0\), בקצב \(f''(x_0)\)
+   **Why:** באופן דומה, האיבר של \(n = 3\) מביא בחשבון את השינוי של \(f''\).
 
-110. **Q:** Expanding around \(x_0 \ne 0\): a shortcut?
-   **A:** Write it in terms of \(y = x - x_0\) and use a known series in \(y\)
-   **Why:** Example: \(\sin x = \cos(x - \frac\pi2) = \cos y\), then the \(\cos\) series.
+110. **Q:** פיתוח סביב \(x_0 \ne 0\): קיצור דרך?
+   **A:** כותבים במונחי \(y = x - x_0\) ומשתמשים בטור ידוע במשתנה \(y\)
+   **Why:** דוגמה: \(\sin x = \cos(x - \frac\pi2) = \cos y\), ואז הטור של \(\cos\).
 
-111. **Q:** Taylor series around \(x_0\): powers of what?
-   **A:** Of \((x - x_0)\), not of \(x\)
-   **Why:** The small quantity is the distance from the expansion point.
+111. **Q:** טור טיילור סביב \(x_0\): חזקות של מה?
+   **A:** של \((x - x_0)\), לא של \(x\)
+   **Why:** הגודל הקטן הוא המרחק מנקודת הפיתוח.
 
-112. **Q:** Commonly forgotten factor in the Taylor coefficients?
-   **A:** The \(\dfrac{1}{n!}\)
-   **Why:** It comes from differentiating \(x^n\) \(n\) times, which gives \(n!\).
+112. **Q:** גורם שנוטים לשכוח במקדמי טיילור?
+   **A:** ה-\(\dfrac{1}{n!}\)
+   **Why:** הוא נובע מגזירה של \(x^n\) מספר \(n\) פעמים, שנותנת \(n!\).
 
-113. **Q:** Faster way to expand a product like \(\dfrac{\sin x\,\sqrt{1+2x^2}}{x}\)?
-   **A:** Multiply the known series of each factor, keeping terms up to the order you need
-   **Why:** No need to differentiate the whole product.
+113. **Q:** דרך מהירה יותר לפתח מכפלה כמו \(\dfrac{\sin x\,\sqrt{1+2x^2}}{x}\)?
+   **A:** כופלים את הטורים הידועים של כל גורם, ושומרים איברים עד הסדר הדרוש
+   **Why:** אין צורך לגזור את המכפלה כולה.
 
-114. **Q:** Taylor remainder after the \((\Delta x)^n\) term (Lagrange form)?
-   **A:** \(R_n = \dfrac{f^{(n+1)}(\bar x)}{(n+1)!}(\Delta x)^{n+1}\), \(\bar x\) between \(x_0\) and \(x\)
-   **Why:** The theorem doesn't say where exactly \(\bar x\) is.
+114. **Q:** השארית של טיילור אחרי האיבר של \((\Delta x)^n\) (צורת לגרנז׳)?
+   **A:** \(R_n = \dfrac{f^{(n+1)}(\bar x)}{(n+1)!}(\Delta x)^{n+1}\), כאשר \(\bar x\) בין \(x_0\) ל-\(x\)
+   **Why:** המשפט לא אומר איפה בדיוק נמצא \(\bar x\).
 
-115. **Q:** Bounding the error of a truncated \(\sin\) or \(\cos\) series around 0?
+115. **Q:** חסם לשגיאה של טור \(\sin\) או \(\cos\) קטוע סביב 0?
    **A:** \(|R_n| \le \dfrac{|x|^{n+1}}{(n+1)!}\)
-   **Why:** Every derivative of \(\sin\) or \(\cos\) is at most 1 in size, so \(|f^{(n+1)}(\bar x)| \le 1\).
+   **Why:** כל נגזרת של \(\sin\) או של \(\cos\) היא בערך מוחלט לכל היותר 1, ולכן \(|f^{(n+1)}(\bar x)| \le 1\).
 
-116. **Q:** In physics, what kind of quantity should the small parameter of a Taylor expansion be?
-   **A:** A dimensionless ratio, like \(x/L \ll 1\)
-   **Why:** "Small" means nothing for a quantity with units: small compared to what?
+116. **Q:** בפיזיקה, איזה סוג גודל צריך להיות הפרמטר הקטן בפיתוח טיילור?
+   **A:** יחס חסר ממדים, כמו \(x/L \ll 1\)
+   **Why:** "קטן" לא אומר כלום עבור גודל עם יחידות: קטן ביחס למה?
 
-117. **Q:** Euler's formula?
+117. **Q:** נוסחת אוילר?
    **A:** \(e^{ix} = \cos x + i\sin x\)
-   **Why:** Put \(ix\) into the series of \(e^x\): the even powers give the series of \(\cos x\), the odd ones \(i\sin x\). At \(x = \pi\): \(e^{i\pi} + 1 = 0\).
+   **Why:** מציבים \(ix\) בטור של \(e^x\): החזקות הזוגיות נותנות את הטור של \(\cos x\), והאי-זוגיות את \(i\sin x\). ב-\(x = \pi\): \(e^{i\pi} + 1 = 0\).
 
-118. **Q:** \(\cos x\) and \(\sin x\) written with exponentials?
+118. **Q:** \(\cos x\) ו-\(\sin x\) בעזרת אקספוננטים?
    **A:** \(\cos x = \dfrac{e^{ix} + e^{-ix}}{2}\), \(\sin x = \dfrac{e^{ix} - e^{-ix}}{2i}\)
-   **Why:** Add and subtract Euler's formula for \(x\) and for \(-x\). Compare \(\cosh\) and \(\sinh\), which have no \(i\).
+   **Why:** מחברים ומחסרים את נוסחת אוילר עבור \(x\) ועבור \(-x\). השווה ל-\(\cosh\) ול-\(\sinh\), שאין בהם \(i\).
 
-119. **Q:** Complex number \(z = x + iy\) in polar (exponential) form, and its conjugate \(z^*\)?
-   **A:** \(z = |z|e^{i\varphi}\), \(z^* = |z|e^{-i\varphi}\), with \(|z|^2 = zz^*\)
-   **Why:** \(|z| = \sqrt{x^2 + y^2}\) and \(\varphi\) is the angle in the complex plane. Physics writes the conjugate \(z^*\); math courses write \(\bar z\).
+119. **Q:** מספר מרוכב \(z = x + iy\) בצורה קוטבית (אקספוננציאלית), והצמוד שלו \(z^*\)?
+   **A:** \(z = |z|e^{i\varphi}\), \(z^* = |z|e^{-i\varphi}\), כאשר \(|z|^2 = zz^*\)
+   **Why:** \(|z| = \sqrt{x^2 + y^2}\), ו-\(\varphi\) היא הזווית במישור המרוכב. בפיזיקה כותבים את הצמוד \(z^*\); בקורסי מתמטיקה כותבים \(\bar z\).
 
-120. **Q:** How do you decide how many Taylor terms give a required accuracy?
-   **A:** Bound the remainder \(|R_n|\) and take the smallest \(n\) that makes the bound smaller than the allowed error
-   **Why:** \(R_n = \frac{f^{(n+1)}(c)}{(n+1)!}(x - x_0)^{n+1}\) with \(c\) unknown, so use the largest \(|f^{(n+1)}|\) on the interval. Example: \(e\) to within 0.01 needs \(n = 5\).
+120. **Q:** איך מחליטים כמה איברים של טיילור נותנים את הדיוק הנדרש?
+   **A:** חוסמים את השארית \(|R_n|\) ולוקחים את ה-\(n\) הקטן ביותר שעבורו החסם קטן מהשגיאה המותרת
+   **Why:** \(R_n = \frac{f^{(n+1)}(c)}{(n+1)!}(x - x_0)^{n+1}\) כאשר \(c\) לא ידוע, ולכן משתמשים בערך הגדול ביותר של \(|f^{(n+1)}|\) בקטע. דוגמה: \(e\) בדיוק של \(0.01\) דורש \(n = 5\).
 
-121. **Q:** Expanding a composition \(f(g(x))\) where \(g(x) \to 0\), e.g. \(\sqrt{1 + 2\sin x}\)?
-   **A:** Put the series of \(g\) into the known series of \(f\), and keep only terms up to the order you need
-   **Why:** Example: \(\sqrt{1 + u} \approx 1 + \frac u2 - \frac{u^2}{8}\) with \(u = 2\sin x \approx 2x\) gives \(1 + x - \frac{x^2}{2}\).
+121. **Q:** פיתוח של הרכבה \(f(g(x))\) כאשר \(g(x) \to 0\), למשל \(\sqrt{1 + 2\sin x}\)?
+   **A:** מציבים את הטור של \(g\) בטור הידוע של \(f\), ושומרים רק איברים עד הסדר הדרוש
+   **Why:** דוגמה: \(\sqrt{1 + u} \approx 1 + \frac u2 - \frac{u^2}{8}\) עם \(u = 2\sin x \approx 2x\) נותן \(1 + x - \frac{x^2}{2}\).
 
 ## L04 Integrals
 
-122. **Q:** Definite integral (definition)?
+122. **Q:** אינטגרל מסוים (definite integral) (הגדרה)?
    **A:** \(\displaystyle\int_a^b f(x)\,dx = \lim_{\Delta x\to0}\sum f(x_i)\,\Delta x\)
-   **Why:** Split \([a,b]\) into small pieces, add value × width.
+   **Why:** מחלקים את \([a,b]\) לחתיכות קטנות, ומחברים ערך כפול רוחב.
 
-123. **Q:** Geometric meaning of \(\int_a^b f\,dx\)?
-   **A:** The area between the graph and the \(x\)-axis
-   **Why:** Parts where \(f \lt  0\) count as negative area.
+123. **Q:** המשמעות הגאומטרית של \(\int_a^b f\,dx\)?
+   **A:** השטח בין הגרף לציר ה-\(x\)
+   **Why:** קטעים שבהם \(f \lt  0\) נספרים כשטח שלילי.
 
 124. **Q:** \(\displaystyle\int_a^b dx = \;?\)
    **A:** \(b - a\)
-   **Why:** The lengths of the pieces add up to the length of the interval.
+   **Why:** אורכי החתיכות מסתכמים לאורך הקטע.
 
-125. **Q:** Upper and lower Riemann sums (סכום רימן)?
-   **A:** Use the largest / smallest value of \(f\) in each piece
-   **Why:** The integral is between them; both tend to it as the pieces shrink.
+125. **Q:** סכומי רימן (Riemann sum) עליון ותחתון?
+   **A:** עליון: הערך הגדול ביותר של \(f\) בכל חתיכה. תחתון: הערך הקטן ביותר
+   **Why:** האינטגרל נמצא ביניהם; שניהם שואפים אליו כשהחתיכות הולכות וקטנות.
 
-126. **Q:** Antiderivative (פונקציה קדומה)?
-   **A:** \(F\) with \(F'(x) = f(x)\); defined up to an added constant
-   **Why:** Differentiation erases the constant, so integration can't recover it.
+126. **Q:** פונקציה קדומה (antiderivative)?
+   **A:** \(F\) כך ש-\(F'(x) = f(x)\); מוגדרת עד כדי הוספת קבוע
+   **Why:** הגזירה מוחקת את הקבוע, ולכן האינטגרציה לא יכולה לשחזר אותו.
 
 127. **Q:** \(\displaystyle\int\frac{dx}{x} = \;?\)
    **A:** \(\ln|x| + C\)
-   **Why:** For \(x \lt  0\): \(\frac{d}{dx}\ln(-x) = \frac{1}{x}\) too.
+   **Why:** גם עבור \(x \lt  0\): \(\frac{d}{dx}\ln(-x) = \frac{1}{x}\).
 
-128. **Q:** Fundamental theorem of calculus (המשפט היסודי)?
+128. **Q:** המשפט היסודי (fundamental theorem of calculus)?
    **A:** \(\displaystyle\int_a^b f(x)\,dx = F(b) - F(a)\)
-   **Why:** \(F\) is any antiderivative of \(f\).
+   **Why:** \(F\) היא פונקציה קדומה כלשהי של \(f\).
 
-129. **Q:** Why is \(G(x) = \int_a^x f(t)\,dt\) an antiderivative of \(f\)?
-   **A:** Moving \(x\) to \(x + \Delta x\) adds a sliver of area ≈ \(f(x)\Delta x\)
-   **Why:** So \(\Delta G/\Delta x \to f(x)\).
+129. **Q:** למה \(G(x) = \int_a^x f(t)\,dt\) היא פונקציה קדומה של \(f\)?
+   **A:** הזזת \(x\) ל-\(x + \Delta x\) מוסיפה רצועת שטח דקה ששטחה בערך \(f(x)\Delta x\)
+   **Why:** לכן \(\Delta G/\Delta x \to f(x)\).
 
-130. **Q:** Integration by parts (אינטגרציה בחלקים)?
+130. **Q:** אינטגרציה בחלקים (integration by parts)?
    **A:** \(\displaystyle\int f g'\,dx = fg - \int f' g\,dx\)
-   **Why:** Integrate the product rule \((fg)' = f'g + fg'\) and rearrange.
+   **Why:** מבצעים אינטגרציה לכלל המכפלה \((fg)' = f'g + fg'\) ומסדרים מחדש.
 
-131. **Q:** Integration by parts: how to choose \(f\) and \(g'\)?
-   **A:** \(f\): the factor that gets simpler when differentiated (like \(x^n\)). \(g'\): one you can integrate.
-   **Why:** The goal: the new integral \(\int f'g\,dx\) should be easier than the original.
+131. **Q:** אינטגרציה בחלקים: איך בוחרים את \(f\) ואת \(g'\)?
+   **A:** \(f\): הגורם שנעשה פשוט יותר בגזירה, כמו \(x^n\). \(g'\): גורם שיודעים לבצע לו אינטגרציה.
+   **Why:** המטרה: שהאינטגרל החדש \(\int f'g\,dx\) יהיה קל יותר מהמקורי.
 
-132. **Q:** Integration by parts with limits?
+132. **Q:** אינטגרציה בחלקים עם גבולות?
    **A:** \(\displaystyle\int_a^b fg'\,dx = \Big[fg\Big]_a^b - \int_a^b f'g\,dx\)
-   **Why:** The same formula; the boundary term \(fg\) is taken at \(b\) minus at \(a\).
+   **Why:** אותה נוסחה; את איבר השפה \(fg\) לוקחים ב-\(b\) פחות ב-\(a\).
 
-133. **Q:** Substitution (הצבה): the rule?
+133. **Q:** הצבה (substitution): הכלל?
    **A:** \(\displaystyle\int_a^b f(g(x))\,g'(x)\,dx = \int_{g(a)}^{g(b)} f(u)\,du\)
-   **Why:** With \(u = g(x)\), \(du = g'(x)\,dx\).
+   **Why:** עם \(u = g(x)\), \(du = g'(x)\,dx\).
 
-134. **Q:** Substitution in a definite integral: what happens to the limits?
-   **A:** Change them to the new variable; then no need to go back to \(x\)
-   **Why:** When \(x\) goes from \(a\) to \(b\), \(u\) goes from \(g(a)\) to \(g(b)\).
+134. **Q:** הצבה באינטגרל מסוים: מה קורה לגבולות?
+   **A:** מחליפים אותם לגבולות של המשתנה החדש; ואז אין צורך לחזור ל-\(x\)
+   **Why:** כש-\(x\) עובר מ-\(a\) ל-\(b\), \(u\) עובר מ-\(g(a)\) ל-\(g(b)\).
 
-135. **Q:** Substitution: the commonly forgotten step?
-   **A:** Replacing \(dx\) using \(du = g'(x)\,dx\)
-   **Why:** Writing \(f(u)\,dx\) mixes two variables. The \(g'(x)\) factor is part of the change of variable.
+135. **Q:** הצבה: הצעד שנוטים לשכוח?
+   **A:** החלפת \(dx\) בעזרת \(du = g'(x)\,dx\)
+   **Why:** כתיבת \(f(u)\,dx\) מערבבת שני משתנים. הגורם \(g'(x)\) הוא חלק מהחלפת המשתנה.
 
-136. **Q:** Integrand with an odd power of \(\cos x\) (times any power of \(\sin x\)): which substitution?
-   **A:** \(u = \sin x\): keep one \(\cos x\) for \(du\), turn the rest into \(1 - u^2\)
-   **Why:** \(du = \cos x\,dx\) and \(\cos^2x = 1 - \sin^2x\).
+136. **Q:** אינטגרנד עם חזקה אי-זוגית של \(\cos x\), כפול חזקה כלשהי של \(\sin x\): איזו הצבה?
+   **A:** \(u = \sin x\): שומרים \(\cos x\) אחד בשביל \(du\), ואת השאר הופכים ל-\(1 - u^2\)
+   **Why:** \(du = \cos x\,dx\) ו-\(\cos^2x = 1 - \sin^2x\).
 
-137. **Q:** \(\displaystyle\int\sqrt{1-x^2}\,dx\): which substitution?
+137. **Q:** \(\displaystyle\int\sqrt{1-x^2}\,dx\): איזו הצבה?
    **A:** \(x = \sin\theta\), \(dx = \cos\theta\,d\theta\)
-   **Why:** Then \(\sqrt{1 - \sin^2\theta} = \cos\theta\) (taking \(-\frac\pi2 \le \theta \le \frac\pi2\)).
+   **Why:** ואז \(\sqrt{1 - \sin^2\theta} = \cos\theta\), כשלוקחים \(-\frac\pi2 \le \theta \le \frac\pi2\).
 
-138. **Q:** Universal trig substitution: when to use it?
-   **A:** For rational functions of \(\sin x\) and \(\cos x\)
-   **Why:** It turns the integrand into a rational function of \(t\).
+138. **Q:** ההצבה הטריגונומטרית האוניברסלית: מתי משתמשים בה?
+   **A:** בפונקציות רציונליות של \(\sin x\) ו-\(\cos x\)
+   **Why:** היא הופכת את האינטגרנד לפונקציה רציונלית של \(t\).
 
-139. **Q:** Universal substitution \(t = \tan\frac x2\): \(\sin x = \;?\)
+139. **Q:** הצבה אוניברסלית \(t = \tan\frac x2\): \(\sin x = \;?\)
    **A:** \(\dfrac{2t}{1+t^2}\)
-   **Why:** \(\sin x = 2\sin\frac x2\cos\frac x2\). Divide by \(\cos^2\frac x2 + \sin^2\frac x2 = 1\), then top and bottom by \(\cos^2\frac x2\).
+   **Why:** \(\sin x = 2\sin\frac x2\cos\frac x2\). מחלקים ב-\(\cos^2\frac x2 + \sin^2\frac x2 = 1\), ואז את המונה ואת המכנה ב-\(\cos^2\frac x2\).
 
-140. **Q:** Universal substitution \(t = \tan\frac x2\): \(\cos x = \;?\)
+140. **Q:** הצבה אוניברסלית \(t = \tan\frac x2\): \(\cos x = \;?\)
    **A:** \(\dfrac{1-t^2}{1+t^2}\)
-   **Why:** \(\cos x = \cos^2\frac x2 - \sin^2\frac x2\). Divide by \(\cos^2\frac x2 + \sin^2\frac x2 = 1\), then top and bottom by \(\cos^2\frac x2\).
+   **Why:** \(\cos x = \cos^2\frac x2 - \sin^2\frac x2\). מחלקים ב-\(\cos^2\frac x2 + \sin^2\frac x2 = 1\), ואז את המונה ואת המכנה ב-\(\cos^2\frac x2\).
 
-141. **Q:** Universal substitution \(t = \tan\frac x2\): \(dx = \;?\)
+141. **Q:** הצבה אוניברסלית \(t = \tan\frac x2\): \(dx = \;?\)
    **A:** \(\dfrac{2\,dt}{1+t^2}\)
-   **Why:** Differentiate \(x = 2\arctan t\).
+   **Why:** גוזרים את \(x = 2\arctan t\).
 
-142. **Q:** Partial fractions (פירוק לשברים חלקיים): the idea?
-   **A:** Split a rational function into a sum of simple fractions you can integrate
-   **Why:** Example: \(\frac{1}{x(x+1)} = \frac1x - \frac{1}{x+1}\), and each piece integrates to a logarithm.
+142. **Q:** פירוק לשברים חלקיים (partial fractions): הרעיון?
+   **A:** מפרקים פונקציה רציונלית לסכום של שברים פשוטים שאפשר לבצע להם אינטגרציה
+   **Why:** דוגמה: \(\frac{1}{x(x+1)} = \frac1x - \frac{1}{x+1}\), וכל חלק נותן באינטגרציה לוגריתם.
 
 143. **Q:** \(\displaystyle\int\frac{dx}{x^2 - a^2} = \;?\)
    **A:** \(\dfrac{1}{2a}\ln\left|\dfrac{x-a}{x+a}\right| + C\)
    **Why:** \(\frac{1}{x^2-a^2} = \frac{1}{2a}\left(\frac{1}{x-a} - \frac{1}{x+a}\right)\).
 
-144. **Q:** Rational function where the top's degree ≥ the bottom's: first step?
-   **A:** Polynomial division
-   **Why:** Partial fractions only work when the top's degree is lower than the bottom's.
+144. **Q:** פונקציה רציונלית שבה מעלת המונה גדולה ממעלת המכנה או שווה לה: הצעד הראשון?
+   **A:** חילוק פולינומים
+   **Why:** פירוק לשברים חלקיים עובד רק כשמעלת המונה קטנה ממעלת המכנה.
 
-145. **Q:** Completing the square: \(x^2 + bx = \;?\)
+145. **Q:** השלמה לריבוע: \(x^2 + bx = \;?\)
    **A:** \(\left(x + \frac b2\right)^2 - \frac{b^2}{4}\)
-   **Why:** Useful before integrals like \(\int\frac{dx}{x^2 + bx + c}\).
+   **Why:** שימושי לפני אינטגרלים כמו \(\int\frac{dx}{x^2 + bx + c}\).
 
-146. **Q:** Integral up to \(\infty\): how is it computed?
-   **A:** Integrate up to \(b\), then take \(b \to \infty\)
-   **Why:** If the limit exists, the integral converges. Example: \(\int_1^\infty\frac{dx}{x^2} = 1\).
+146. **Q:** אינטגרל עד \(\infty\): איך מחשבים אותו?
+   **A:** מבצעים אינטגרציה עד \(b\), ואז לוקחים \(b \to \infty\)
+   **Why:** אם הגבול קיים, האינטגרל מתכנס. דוגמה: \(\int_1^\infty\frac{dx}{x^2} = 1\).
 
-147. **Q:** \(\displaystyle\int_b^a f\,dx\) in terms of \(\int_a^b f\,dx\)?
+147. **Q:** \(\displaystyle\int_b^a f\,dx\) במונחי \(\int_a^b f\,dx\)?
    **A:** \(-\displaystyle\int_a^b f\,dx\)
-   **Why:** From \(F(a) - F(b) = -\big(F(b) - F(a)\big)\).
+   **Why:** מ-\(F(a) - F(b) = -\big(F(b) - F(a)\big)\).
 
-148. **Q:** Indefinite integral: the classic thing to forget?
-   **A:** The \(+C\)
-   **Why:** Every \(F + C\) has the same derivative, so all of them are antiderivatives.
+148. **Q:** אינטגרל לא מסוים: מה שוכחים בדרך כלל?
+   **A:** את ה-\(+C\)
+   **Why:** לכל \(F + C\) יש אותה נגזרת, ולכן כולן פונקציות קדומות.
 
-149. **Q:** \(\displaystyle\int_{-a}^{a} f(x)\,dx\) for an odd \(f\)? For an even \(f\)?
-   **A:** Odd: \(0\). Even: \(2\displaystyle\int_0^a f(x)\,dx\)
-   **Why:** The areas on the two sides of zero cancel (odd) or are equal (even).
+149. **Q:** \(\displaystyle\int_{-a}^{a} f(x)\,dx\) עבור \(f\) אי-זוגית? ועבור \(f\) זוגית?
+   **A:** אי-זוגית: \(0\). זוגית: \(2\displaystyle\int_0^a f(x)\,dx\)
+   **Why:** השטחים משני הצדדים של האפס מבטלים זה את זה (אי-זוגית) או שווים (זוגית).
 
-150. **Q:** Average value of \(f\) on \([a, b]\)?
+150. **Q:** הערך הממוצע של \(f\) על \([a, b]\)?
    **A:** \(\dfrac{1}{b - a}\displaystyle\int_a^b f(x)\,dx\)
-   **Why:** The height of the rectangle on \([a, b]\) that has the same area.
+   **Why:** הגובה של המלבן מעל \([a, b]\) שיש לו אותו שטח.
 
-151. **Q:** Linearity of the integral?
+151. **Q:** ליניאריות של האינטגרל?
    **A:** \(\displaystyle\int(af + bg)\,dx\) / \(= a\displaystyle\int f\,dx + b\displaystyle\int g\,dx\)
-   **Why:** Sums and constants pass through. There is no such rule for a product \(fg\).
+   **Why:** האינטגרל של סכום הוא סכום האינטגרלים, וקבועים יוצאים מחוץ לאינטגרל. אין כלל כזה למכפלה \(fg\).
 
-152. **Q:** Units of \(\displaystyle\int f\,dx\)?
-   **A:** The units of \(f\) times the units of \(x\)
-   **Why:** It is a sum of products \(f\,\Delta x\). Example: \(\int v\,dt\) is a length.
+152. **Q:** היחידות של \(\displaystyle\int f\,dx\)?
+   **A:** היחידות של \(f\) כפול היחידות של \(x\)
+   **Why:** זה סכום של מכפלות \(f\,\Delta x\). דוגמה: \(\int v\,dt\) הוא אורך.
 
-153. **Q:** Partial fractions: what does a repeated factor \((x - a)^2\) in the denominator contribute?
-   **A:** Two terms: \(\dfrac{A}{x - a} + \dfrac{B}{(x - a)^2}\)
-   **Why:** A factor of power \(l\) gives \(l\) terms, one for each power up to \(l\). With only \(\frac{A}{x-a}\) the coefficients can't be matched.
+153. **Q:** שברים חלקיים: מה תורם גורם חוזר \((x - a)^2\) במכנה?
+   **A:** שני איברים: \(\dfrac{A}{x - a} + \dfrac{B}{(x - a)^2}\)
+   **Why:** גורם בחזקה \(l\) נותן \(l\) איברים, אחד לכל חזקה עד \(l\). עם \(\frac{A}{x-a}\) בלבד אי אפשר להתאים את המקדמים.
 
-154. **Q:** Partial fractions: what goes over a quadratic factor with no real roots, like \(x^2 + 5\)?
-   **A:** A linear numerator: \(\dfrac{Bx + C}{x^2 + 5}\)
-   **Why:** The numerator is one degree lower than its denominator. It splits into a \(\ln(x^2 + 5)\) part and an \(\arctan\) part.
+154. **Q:** שברים חלקיים: מה שמים מעל גורם ריבועי בלי שורשים ממשיים, כמו \(x^2 + 5\)?
+   **A:** מונה ליניארי: \(\dfrac{Bx + C}{x^2 + 5}\)
+   **Why:** המונה נמוך במעלה אחת מהמכנה שלו. הוא מתפצל לחלק של \(\ln(x^2 + 5)\) ולחלק של \(\arctan\).
 
 155. **Q:** \(\displaystyle\int\frac{x\,dx}{x^2 + a^2} = \;?\)
    **A:** \(\tfrac12\ln(x^2 + a^2) + C\)
-   **Why:** The top is half the derivative of the bottom: substitute \(u = x^2 + a^2\), \(du = 2x\,dx\).
+   **Why:** המונה הוא חצי מהנגזרת של המכנה: מציבים \(u = x^2 + a^2\), \(du = 2x\,dx\).
 
-156. **Q:** \(\displaystyle\int\frac{dx}{\sqrt{a^2 + x^2}}\): which substitution?
-   **A:** \(x = a\sinh u\): the integral becomes \(\int du = \sinh^{-1}\frac{x}{a} + C\)
-   **Why:** \(\sqrt{a^2 + a^2\sinh^2u} = a\cosh u\) cancels \(dx = a\cosh u\,du\). Same idea as \(x = a\sin u\) for \(\sqrt{a^2 - x^2}\).
+156. **Q:** \(\displaystyle\int\frac{dx}{\sqrt{a^2 + x^2}}\): איזו הצבה?
+   **A:** \(x = a\sinh u\): האינטגרל הופך ל-\(\int du = \sinh^{-1}\frac{x}{a} + C\)
+   **Why:** \(\sqrt{a^2 + a^2\sinh^2u} = a\cosh u\) מתבטל מול \(dx = a\cosh u\,du\). אותו רעיון כמו \(x = a\sin u\) עבור \(\sqrt{a^2 - x^2}\).
 
-157. **Q:** \(\displaystyle\int\ln x\,dx\): the trick?
-   **A:** Write it as \(\int 1\cdot\ln x\,dx\) and integrate by parts: \(x\ln x - x + C\)
-   **Why:** Differentiate \(\ln x\) (it becomes \(\frac1x\)) and integrate the 1 (it becomes \(x\)). Then \(\int x\cdot\frac1x\,dx = x\).
+157. **Q:** \(\displaystyle\int\ln x\,dx\): הטריק?
+   **A:** כותבים כ-\(\int 1\cdot\ln x\,dx\) ומבצעים אינטגרציה בחלקים: \(x\ln x - x + C\)
+   **Why:** גוזרים את \(\ln x\) ומקבלים \(\frac1x\), ומבצעים אינטגרציה ל-1 ומקבלים \(x\). ואז \(\int x\cdot\frac1x\,dx = x\).
 
 ## L05 Curves and curvilinear coordinates
 
-158. **Q:** Path (מסילה) describing a curve?
-   **A:** \(\vec r(t) = (x(t), y(t), z(t))\), \(t_i \le t \le t_f\)
-   **Why:** \(t\) increases monotonically along the curve.
+158. **Q:** מסילה (path) שמתארת עקומה?
+   **A:** \(\vec r(t) = (x(t), y(t), z(t))\), עבור \(t_i \le t \le t_f\)
+   **Why:** \(t\) עולה באופן מונוטוני לאורך העקומה.
 
-159. **Q:** Is the parametrization of a curve unique?
-   **A:** No: any monotonic function \(T(t)\) can replace \(t\)
-   **Why:** Paths describing the same curve are called equivalent paths (מסילות שקולות).
+159. **Q:** האם הפרמטריזציה של עקומה יחידה?
+   **A:** לא: כל פונקציה מונוטונית \(T(t)\) יכולה להחליף את \(t\)
+   **Why:** מסילות שמתארות את אותה עקומה נקראות מסילות שקולות (equivalent paths).
 
-160. **Q:** Is the path parameter \(t\) a time?
-   **A:** Not necessarily; it's just a label for the points
-   **Why:** "Velocity" along the path is only an analogy.
+160. **Q:** האם פרמטר המסילה \(t\) הוא זמן?
+   **A:** לא בהכרח; הוא רק תווית לנקודות
+   **Why:** "מהירות" לאורך המסילה היא רק אנלוגיה.
 
-161. **Q:** "Velocity" along a path?
-   **A:** \(\vec v(t) = \dot{\vec r}(t) = (\dot x, \dot y, \dot z)\); speed \(v = |\vec v|\)
+161. **Q:** "מהירות" לאורך מסילה?
+   **A:** \(\vec v(t) = \dot{\vec r}(t) = (\dot x, \dot y, \dot z)\); גודל המהירות \(v = |\vec v|\)
 
-162. **Q:** Right-handed helix (radius \(a\), pitch parameter \(h\))?
+162. **Q:** סליל ימני ברדיוס \(a\) ועם פרמטר פסיעה \(h\)?
    **A:** \(\vec r(t) = (a\cos t,\ a\sin t,\ ht)\)
-   **Why:** The left-handed one has \(-a\sin t\) in \(y\).
+   **Why:** בסליל השמאלי יש \(-a\sin t\) ברכיב \(y\).
 
-163. **Q:** Arc length between \(A\) and \(B\) (general form)?
+163. **Q:** אורך קשת בין \(A\) ל-\(B\) (צורה כללית)?
    **A:** \(s_{AB} = \displaystyle\int_A^B |d\vec r|\) / \(= \displaystyle\int_A^B\sqrt{dx^2 + dy^2 + dz^2}\)
-   **Why:** Add up the lengths \(|d\vec r|\) of tiny straight pieces (Pythagoras on each one).
+   **Why:** מחברים את האורכים \(|d\vec r|\) של חתיכות ישרות זעירות (פיתגורס על כל אחת).
 
-164. **Q:** Is \(\int\sqrt{dx^2+dy^2+dz^2}\) a triple integral?
-   **A:** No, it's one-dimensional
-   **Why:** \(dx, dy, dz\) aren't independent: the curve ties them together.
+164. **Q:** האם \(\int\sqrt{dx^2+dy^2+dz^2}\) הוא אינטגרל משולש?
+   **A:** לא, הוא חד-ממדי
+   **Why:** \(dx, dy, dz\) אינם בלתי תלויים: העקומה קושרת ביניהם.
 
-165. **Q:** Arc length when the curve is given as \(y(x), z(x)\)?
+165. **Q:** אורך קשת כשהעקומה נתונה כ-\(y(x), z(x)\)?
    **A:** \(s = \displaystyle\int\sqrt{1 + y'(x)^2 + z'(x)^2}\,dx\)
-   **Why:** Factor \(dx\) out of the square root.
+   **Why:** מוציאים את \(dx\) מחוץ לשורש.
 
-166. **Q:** Arc length with a parameter \(t\)?
+166. **Q:** אורך קשת עם פרמטר \(t\)?
    **A:** \(s = \displaystyle\int_{t_A}^{t_B}\left|\frac{d\vec r}{dt}\right|dt = \int v(t)\,dt\)
-   **Why:** The "time" is fictional; the result is a real length.
+   **Why:** ה"זמן" אינו זמן אמיתי; התוצאה היא אורך אמיתי.
 
-167. **Q:** Does the arc length depend on the parametrization?
-   **A:** No
-   **Why:** Example: \((t, t^2, 0)\) on \([1,4]\) and \((t^2, t^4, 0)\) on \([1,2]\) give the same length.
+167. **Q:** האם אורך הקשת תלוי בפרמטריזציה?
+   **A:** לא
+   **Why:** דוגמה: \((t, t^2, 0)\) על \([1,4]\) ו-\((t^2, t^4, 0)\) על \([1,2]\) נותנים אותו אורך.
 
-168. **Q:** Natural (arc-length) parameter \(s\)?
-   **A:** \(s(t) = \displaystyle\int_{t_i}^t v(t')\,dt'\), the distance along the curve
-   **Why:** With \(s\) as the parameter, \(|d\vec r/ds| = 1\).
+168. **Q:** הפרמטר הטבעי (אורך הקשת) \(s\)?
+   **A:** \(s(t) = \displaystyle\int_{t_i}^t v(t')\,dt'\), המרחק לאורך העקום
+   **Why:** כש-\(s\) הוא הפרמטר, \(|d\vec r/ds| = 1\).
 
-169. **Q:** Circle of radius \(R\) with the arc-length parameter?
+169. **Q:** מעגל ברדיוס \(R\) עם פרמטר אורך הקשת?
    **A:** \(\vec r(s) = R\left(\cos\frac sR,\ \sin\frac sR,\ 0\right)\)
-   **Why:** The angle is arc length ÷ radius.
+   **Why:** הזווית היא אורך הקשת חלקי הרדיוס.
 
-170. **Q:** Orthogonal curvilinear coordinates (קואורדינטות עקומות אורתוגונליות)?
-   **A:** Three families of coordinate lines that meet at right angles
+170. **Q:** קואורדינטות עקומות אורתוגונליות (orthogonal curvilinear coordinates)?
+   **A:** שלוש משפחות של קווי קואורדינטה שנפגשים בזוויות ישרות
 
-171. **Q:** Curvilinear unit vectors \(\hat e_i\): how do they differ from \(\hat x, \hat y, \hat z\)?
-   **A:** Their directions depend on the position
-   **Why:** Example: \(\hat r\) points away from the origin, which is a different direction at each point.
+171. **Q:** וקטורי היחידה של קואורדינטות עקומות \(\hat e_i\): במה הם שונים מ-\(\hat x, \hat y, \hat z\)?
+   **A:** הכיוונים שלהם תלויים במיקום
+   **Why:** דוגמה: \(\hat r\) מצביע החוצה מהראשית, וזה כיוון שונה בכל נקודה.
 
-172. **Q:** Scale factor (מקדם קנה מידה) \(h_i\)?
-   **A:** \(dl_i = h_i\,dx_i\): converts a coordinate change into a length
-   **Why:** Example: changing \(\varphi\) by \(d\varphi\) at radius \(r_\perp\) moves you \(r_\perp\,d\varphi\).
+172. **Q:** מקדם קנה מידה (scale factor) \(h_i\)?
+   **A:** \(dl_i = h_i\,dx_i\): ממיר שינוי בקואורדינטה לאורך
+   **Why:** דוגמה: שינוי של \(\varphi\) ב-\(d\varphi\) ברדיוס \(r_\perp\) מזיז אותך מרחק \(r_\perp\,d\varphi\).
 
-173. **Q:** \(d\vec r\) in orthogonal curvilinear coordinates?
+173. **Q:** \(d\vec r\) בקואורדינטות עקומות אורתוגונליות?
    **A:** \(d\vec r = \sum_i h_i\,dx_i\,\hat e_i\)
 
-174. **Q:** Volume element in orthogonal curvilinear coordinates?
+174. **Q:** אלמנט הנפח בקואורדינטות עקומות אורתוגונליות?
    **A:** \(dV = h_1h_2h_3\,dx_1\,dx_2\,dx_3\)
-   **Why:** A small box with sides \(h_i\,dx_i\).
+   **Why:** תיבה קטנה עם צלעות \(h_i\,dx_i\).
 
-175. **Q:** Surface element \(d\vec S_{ij}\) in curvilinear coordinates?
-   **A:** \(h_i\,dx_i\,h_j\,dx_j\,\hat e_k\) (\(i,j,k\) cyclic)
-   **Why:** Area of the face times its normal.
+175. **Q:** אלמנט המשטח \(d\vec S_{ij}\) בקואורדינטות עקומות?
+   **A:** \(h_i\,dx_i\,h_j\,dx_j\,\hat e_k\), כאשר \(i,j,k\) בסדר מעגלי
+   **Why:** שטח הפאה כפול הנורמל שלה.
 
-176. **Q:** Cylindrical scale factors \((r_\perp, \varphi, z)\)?
+176. **Q:** מקדמי קנה המידה בקואורדינטות גליליות \((r_\perp, \varphi, z)\)?
    **A:** \(h_{r_\perp} = 1,\ h_\varphi = r_\perp,\ h_z = 1\)
-   **Why:** Only \(\varphi\) is an angle: a change \(d\varphi\) at distance \(r_\perp\) from the axis covers a length \(r_\perp\,d\varphi\).
+   **Why:** רק \(\varphi\) היא זווית: שינוי \(d\varphi\) במרחק \(r_\perp\) מהציר מזיז אותך מרחק \(r_\perp\,d\varphi\).
 
-177. **Q:** Cylindrical \(d\vec r\)?
+177. **Q:** \(d\vec r\) בקואורדינטות גליליות?
    **A:** \(d\vec r = dr_\perp\,\hat r_\perp + r_\perp\,d\varphi\,\hat\varphi + dz\,\hat z\)
 
-178. **Q:** Spherical scale factors \((r, \theta, \varphi)\)?
+178. **Q:** מקדמי קנה המידה בקואורדינטות כדוריות \((r, \theta, \varphi)\)?
    **A:** \(h_r = 1,\ h_\theta = r,\ h_\varphi = r\sin\theta\)
-   **Why:** \(r\) is a length. \(d\theta\) moves on a circle of radius \(r\); \(d\varphi\) on a circle of radius \(r\sin\theta\).
+   **Why:** \(r\) הוא אורך. שינוי \(d\theta\) מזיז על מעגל ברדיוס \(r\); שינוי \(d\varphi\) מזיז על מעגל ברדיוס \(r\sin\theta\).
 
-179. **Q:** Why is \(h_\varphi = r\sin\theta\) in spherical coordinates?
-   **A:** Changing \(\varphi\) moves on a circle of radius \(r\sin\theta\) (the distance from the \(z\)-axis)
+179. **Q:** למה \(h_\varphi = r\sin\theta\) בקואורדינטות כדוריות?
+   **A:** שינוי של \(\varphi\) מזיז על מעגל ברדיוס \(r\sin\theta\), שהוא המרחק מציר ה-\(z\)
 
-180. **Q:** Spherical \(d\vec r\)?
+180. **Q:** \(d\vec r\) בקואורדינטות כדוריות?
    **A:** \(d\vec r = dr\,\hat r + r\,d\theta\,\hat\theta + r\sin\theta\,d\varphi\,\hat\varphi\)
 
-181. **Q:** Spherical: area element on a sphere of radius \(r\)?
+181. **Q:** קואורדינטות כדוריות: אלמנט השטח על פני כדור ברדיוס \(r\)?
    **A:** \(d\vec S_{\theta\varphi} = r^2\sin\theta\,d\theta\,d\varphi\,\hat r\)
-   **Why:** \(h_\theta h_\varphi = r\cdot r\sin\theta\), pointing along \(\hat r\).
+   **Why:** \(h_\theta h_\varphi = r\cdot r\sin\theta\), בכיוון \(\hat r\).
 
-182. **Q:** Cylindrical \(r_\perp\) vs spherical \(r\)?
-   **A:** \(r_\perp = \sqrt{x^2+y^2}\) (distance from the \(z\)-axis), \(r = \sqrt{x^2+y^2+z^2}\) (from the origin)
-   **Why:** The notes for lecture 9 write cylindrical \(r\) without the \(\perp\); same meaning.
+182. **Q:** \(r_\perp\) הגלילי לעומת \(r\) הכדורי?
+   **A:** \(r_\perp = \sqrt{x^2+y^2}\) הוא המרחק מציר ה-\(z\); \(r = \sqrt{x^2+y^2+z^2}\) הוא המרחק מהראשית
+   **Why:** בסיכומי הרצאה 9 כותבים את \(r\) הגלילי בלי ה-\(\perp\); המשמעות זהה.
 
-183. **Q:** Surface element on the side of a cylinder of radius \(r_\perp\)?
+183. **Q:** אלמנט משטח על הדופן של גליל ברדיוס \(r_\perp\)?
    **A:** \(d\vec S = r_\perp\,d\varphi\,dz\,\hat r_\perp\)
-   **Why:** \(h_\varphi h_z = r_\perp\cdot 1\), and the face points along \(\hat r_\perp\). The full side has area \(2\pi r_\perp L\).
+   **Why:** \(h_\varphi h_z = r_\perp\cdot 1\), ואלמנט המשטח פונה בכיוון \(\hat r_\perp\). לדופן כולה יש שטח \(2\pi r_\perp L\).
 
-184. **Q:** How do you find the scale factors \(h_i\) and unit vectors \(\hat e_i\) of a coordinate system?
-   **A:** \(h_i = \left|\dfrac{\partial\vec r}{\partial q_i}\right|\) and \(\hat e_i = \dfrac{1}{h_i}\dfrac{\partial\vec r}{\partial q_i}\)
-   **Why:** \(\frac{\partial\vec r}{\partial q_i}\) is how fast you move when only \(q_i\) changes. Example: spherical \(\frac{\partial\vec r}{\partial\theta}\) has length \(r\), so \(h_\theta = r\).
+184. **Q:** איך מוצאים את מקדמי קנה המידה \(h_i\) ואת וקטורי היחידה \(\hat e_i\) של מערכת קואורדינטות?
+   **A:** \(h_i = \left|\dfrac{\partial\vec r}{\partial q_i}\right|\) ו-\(\hat e_i = \dfrac{1}{h_i}\dfrac{\partial\vec r}{\partial q_i}\)
+   **Why:** \(\frac{\partial\vec r}{\partial q_i}\) הוא קצב התנועה כשרק \(q_i\) משתנה. דוגמה: בקואורדינטות כדוריות, ל-\(\frac{\partial\vec r}{\partial\theta}\) יש אורך \(r\), ולכן \(h_\theta = r\).
 
 ## L06 First-order ODEs
 
-185. **Q:** Differential equation (משוואה דיפרנציאלית): what is the unknown?
-   **A:** A function (like \(x(t)\))
-   **Why:** An ordinary equation is solved by a number; this one is solved by a whole function.
+185. **Q:** משוואה דיפרנציאלית (differential equation): מהו הנעלם?
+   **A:** פונקציה, למשל \(x(t)\)
+   **Why:** משוואה אלגברית רגילה נפתרת על ידי מספר; המשוואה הזאת נפתרת על ידי פונקציה שלמה.
 
-186. **Q:** Order of a differential equation?
-   **A:** The highest derivative that appears
+186. **Q:** הסדר של משוואה דיפרנציאלית?
+   **A:** סדר הנגזרת הגבוהה ביותר שמופיעה במשוואה
 
-187. **Q:** General first-order equation?
+187. **Q:** משוואה כללית מסדר ראשון?
    **A:** \(\dfrac{dx}{dt} = p(t, x)\)
 
-188. **Q:** Separable equation (הפרדת משתנים): its form?
+188. **Q:** משוואה עם הפרדת משתנים (separable equation): מה הצורה שלה?
    **A:** \(\dfrac{dx}{dt} = \dfrac{m(t)}{n(x)}\)
-   **Why:** The right side splits into a part with only \(t\) and a part with only \(x\).
+   **Why:** האגף הימני מתפרק לחלק שתלוי רק ב-\(t\) ולחלק שתלוי רק ב-\(x\).
 
-189. **Q:** Separable equation, step 1?
-   **A:** Move everything with \(x\) to the \(dx\) side and everything with \(t\) to the \(dt\) side: \(n(x)\,dx = m(t)\,dt\)
+189. **Q:** הפרדת משתנים, שלב 1?
+   **A:** מעבירים כל מה שעם \(x\) לצד של \(dx\) וכל מה שעם \(t\) לצד של \(dt\): \(n(x)\,dx = m(t)\,dt\)
 
-190. **Q:** Separable equation, step 2?
-   **A:** Integrate both sides: \(\int n(x)\,dx = \int m(t)\,dt + C\)
+190. **Q:** הפרדת משתנים, שלב 2?
+   **A:** מבצעים אינטגרציה של שני האגפים: \(\int n(x)\,dx = \int m(t)\,dt + C\)
 
-191. **Q:** Separable equation, step 3?
-   **A:** Solve for \(x(t)\), then fix \(C\) from the initial condition
+191. **Q:** הפרדת משתנים, שלב 3?
+   **A:** מחלצים את \(x(t)\), ואז קובעים את \(C\) מתנאי ההתחלה
 
-192. **Q:** Why is "moving \(dx\) and \(dt\) around" legitimate?
-   **A:** It's really a substitution: \(\int n(x(t))\,\dot x\,dt = \int n(x)\,dx\)
+192. **Q:** למה זה לגיטימי "להעביר את \(dx\) ואת \(dt\) מצד לצד"?
+   **A:** זו בעצם הצבה: \(\int n(x(t))\,\dot x\,dt = \int n(x)\,dx\)
 
-193. **Q:** What does the initial condition (תנאי התחלה) do?
-   **A:** Fixes the integration constant \(C\)
-   **Why:** Without it there's a whole family of solutions.
+193. **Q:** מה עושה תנאי ההתחלה (initial condition)?
+   **A:** קובע את קבוע האינטגרציה \(C\)
+   **Why:** בלעדיו יש משפחה שלמה של פתרונות.
 
-194. **Q:** Using the initial condition without a \(C\)?
-   **A:** Definite integrals: \(\displaystyle\int_{x_0}^{X}n(x)\,dx = \int_{t_0}^{T}m(t)\,dt\)
-   **Why:** The lower limits are the initial values.
+194. **Q:** שימוש בתנאי ההתחלה בלי \(C\)?
+   **A:** אינטגרלים מסוימים: \(\displaystyle\int_{x_0}^{X}n(x)\,dx = \int_{t_0}^{T}m(t)\,dt\)
+   **Why:** הגבולות התחתונים הם ערכי ההתחלה.
 
-195. **Q:** How many constants are in the general solution of a first-order equation?
-   **A:** One
-   **Why:** One integration, one constant. An equation of order \(n\) has \(n\) of them.
+195. **Q:** כמה קבועים יש בפתרון הכללי של משוואה מסדר ראשון?
+   **A:** אחד
+   **Why:** אינטגרציה אחת, קבוע אחד. למשוואה מסדר \(n\) יש \(n\) קבועים.
 
-196. **Q:** Linear first-order equation (משוואה ליניארית)?
+196. **Q:** משוואה ליניארית (linear equation) מסדר ראשון?
    **A:** \(\dot x = f(t)\,x + g(t)\)
-   **Why:** Only the first powers of \(x\) and \(\dot x\) appear.
+   **Why:** מופיעות רק החזקות הראשונות של \(x\) ושל \(\dot x\).
 
-197. **Q:** Homogeneous (הומוגנית) linear equation?
+197. **Q:** משוואה ליניארית הומוגנית (homogeneous)?
    **A:** \(g(t) = 0\): \(\dot x = f(t)\,x\)
-   **Why:** Then \(x = 0\) is a solution, and any multiple of a solution is again a solution.
+   **Why:** אז \(x = 0\) הוא פתרון, וכל כפולה של פתרון היא שוב פתרון.
 
-198. **Q:** Solution of \(\dot x = f(t)\,x\)?
-   **A:** \(x = C\,e^{F(t)}\), with \(F(t) = \int f(t)\,dt\)
-   **Why:** Separable: \(\frac{dx}{x} = f\,dt\), so \(\ln x = F + \text{const}\).
+198. **Q:** הפתרון של \(\dot x = f(t)\,x\)?
+   **A:** \(x = C\,e^{F(t)}\), עם \(F(t) = \int f(t)\,dt\)
+   **Why:** הפרדת משתנים: \(\frac{dx}{x} = f\,dt\), ולכן \(\ln x = F + \text{const}\).
 
-199. **Q:** Linear non-homogeneous equation: the ansatz (variation of constants)?
+199. **Q:** משוואה ליניארית לא הומוגנית, שיטת וריאציית הקבועים (variation of constants): מה הניחוש?
    **A:** \(x(t) = c(t)\,e^{F(t)}\)
-   **Why:** Like the homogeneous solution, but the constant becomes a function.
+   **Why:** כמו הפתרון של ההומוגנית, אבל הקבוע הופך לפונקציה.
 
-200. **Q:** Variation of constants: what equation does \(c(t)\) satisfy?
+200. **Q:** וריאציית הקבועים: איזו משוואה הפונקציה \(c(t)\) מקיימת?
    **A:** \(\dot c = g(t)\,e^{-F(t)}\)
-   **Why:** Substituting the ansatz, the \(f\,c\,e^F\) terms cancel.
+   **Why:** כשמציבים את הניחוש, האיברים \(f\,c\,e^F\) מתבטלים.
 
-201. **Q:** Variation of constants: then \(c(t) = \;?\)
-   **A:** \(c(t) = \displaystyle\int g(t)\,e^{-F(t)}\,dt\) (+ constant)
-   **Why:** This constant stays in the final answer.
+201. **Q:** וריאציית הקבועים: אז \(c(t) = \;?\)
+   **A:** \(c(t) = \displaystyle\int g(t)\,e^{-F(t)}\,dt\) ועוד קבוע
+   **Why:** הקבוע הזה נשאר בתשובה הסופית.
 
-202. **Q:** Why don't you need a constant when computing \(F = \int f\,dt\)?
-   **A:** It cancels: it appears as \(e^{C}\) in \(x\) and \(e^{-C}\) in \(c(t)\)
+202. **Q:** למה לא צריך קבוע כשמחשבים את \(F = \int f\,dt\)?
+   **A:** הוא מתבטל: מופיע כ-\(e^{C}\) ב-\(x\) וכ-\(e^{-C}\) ב-\(c(t)\)
 
-203. **Q:** After solving a differential equation, how do you check the answer?
-   **A:** Substitute it back into the equation, and check the initial condition
-   **Why:** Quick, and it catches algebra and sign errors.
+203. **Q:** אחרי שפותרים משוואה דיפרנציאלית, איך בודקים את התשובה?
+   **A:** מציבים אותה בחזרה במשוואה, ובודקים את תנאי ההתחלה
+   **Why:** זה מהיר, ותופס טעויות אלגברה וטעויות סימן.
 
-204. **Q:** Solving \(\ln x = F(t) + C\): the common slip?
-   **A:** Forgetting that \(e^{F+C} = A\,e^{F}\): the constant multiplies, not adds
+204. **Q:** פותרים את \(\ln x = F(t) + C\): הטעות הנפוצה?
+   **A:** שוכחים ש-\(e^{F+C} = A\,e^{F}\): הקבוע כופל, לא מתווסף
 
-205. **Q:** An equation contains \(\displaystyle\int_0^t f(t')\,dt'\) with the unknown function inside. How do you solve it?
-   **A:** Differentiate both sides with respect to \(t\) to get a differential equation
-   **Why:** \(\frac{d}{dt}\int_0^t f(t')\,dt' = f(t)\), so the integral disappears. Put \(t = 0\) in the original equation to get the initial condition.
+205. **Q:** משוואה מכילה את \(\displaystyle\int_0^t f(t')\,dt'\) כשהפונקציה הלא ידועה בתוך האינטגרל. איך פותרים אותה?
+   **A:** גוזרים את שני האגפים לפי \(t\) ומקבלים משוואה דיפרנציאלית
+   **Why:** \(\frac{d}{dt}\int_0^t f(t')\,dt' = f(t)\), ולכן האינטגרל נעלם. מציבים \(t = 0\) במשוואה המקורית כדי לקבל את תנאי ההתחלה.
 
 ## L07 Second-order ODEs
 
-206. **Q:** Linear second-order equation?
+206. **Q:** משוואה ליניארית מסדר שני?
    **A:** \(\ddot x + p(t)\,\dot x + q(t)\,x = g(t)\)
-   **Why:** Nonlinear if terms like \(x^2\), \(\dot x^2\) or \(x\dot x\) appear.
+   **Why:** היא לא ליניארית אם מופיעים איברים כמו \(x^2\), \(\dot x^2\) או \(x\dot x\).
 
-207. **Q:** Initial value problem for a second-order equation: which data?
-   **A:** \(x(t_0)\) and \(\dot x(t_0)\)
-   **Why:** Two integration constants need two conditions.
+207. **Q:** בעיית התחלה למשוואה מסדר שני: אילו נתונים צריך?
+   **A:** \(x(t_0)\) ו-\(\dot x(t_0)\)
+   **Why:** שני קבועי אינטגרציה דורשים שני תנאים.
 
-208. **Q:** Existence and uniqueness (משפט הקיום והיחידות) for linear 2nd order?
-   **A:** If \(p, q, g\) are continuous on an open interval, the IVP has exactly one solution there
+208. **Q:** משפט הקיום והיחידות (existence and uniqueness) למשוואה ליניארית מסדר שני?
+   **A:** אם \(p, q, g\) רציפות בקטע פתוח, לבעיית ההתחלה יש שם פתרון אחד בדיוק
 
-209. **Q:** Why does knowing \(x(t_0)\) and \(\dot x(t_0)\) determine the solution?
-   **A:** The equation gives \(\ddot x(t_0)\), so you can step forward to \(t_0 + \Delta t\) and repeat
+209. **Q:** למה ידיעת \(x(t_0)\) ו-\(\dot x(t_0)\) קובעת את הפתרון?
+   **A:** המשוואה נותנת את \(\ddot x(t_0)\), אז אפשר להתקדם ל-\(t_0 + \Delta t\) ולחזור על זה
 
-210. **Q:** Superposition principle (עקרון הסופרפוזיציה)?
-   **A:** For a linear homogeneous equation, \(a_1x_1 + a_2x_2\) is a solution if \(x_1, x_2\) are
-   **Why:** Substituting, the equation splits into one for \(x_1\) and one for \(x_2\), each zero.
+210. **Q:** עקרון הסופרפוזיציה (superposition principle)?
+   **A:** במשוואה ליניארית הומוגנית, \(a_1x_1 + a_2x_2\) הוא פתרון אם \(x_1, x_2\) הם פתרונות
+   **Why:** כשמציבים, המשוואה מתפצלת למשוואה עבור \(x_1\) ומשוואה עבור \(x_2\), וכל אחת מהן שווה לאפס.
 
-211. **Q:** \(\ddot x + p\dot x + qx = 0\) (constant \(p, q\)): the guess?
+211. **Q:** \(\ddot x + p\dot x + qx = 0\) עם \(p, q\) קבועים: מה הניחוש?
    **A:** \(x = e^{rt}\)
-   **Why:** Differentiating \(e^{rt}\) only multiplies it by \(r\), so every term keeps the same factor \(e^{rt}\).
+   **Why:** גזירה של \(e^{rt}\) רק כופלת אותה ב-\(r\), ולכן בכל איבר נשאר אותו גורם \(e^{rt}\).
 
-212. **Q:** Characteristic equation (המשוואה האופיינית)?
+212. **Q:** המשוואה האופיינית (characteristic equation)?
    **A:** \(r^2 + pr + q = 0\)
-   **Why:** Substituting \(e^{rt}\) gives \(e^{rt}(r^2 + pr + q) = 0\).
+   **Why:** הצבת \(e^{rt}\) נותנת \(e^{rt}(r^2 + pr + q) = 0\).
 
-213. **Q:** Which number decides the type of solution?
-   **A:** The discriminant \(D = p^2 - 4q\)
-   **Why:** It is the discriminant of the characteristic equation: it tells whether the roots are real, equal or complex.
+213. **Q:** איזה מספר קובע את סוג הפתרון?
+   **A:** הדיסקרימיננטה \(D = p^2 - 4q\)
+   **Why:** זו הדיסקרימיננטה של המשוואה האופיינית: היא קובעת אם השורשים ממשיים, שווים או מרוכבים.
 
-214. **Q:** \(D \gt  0\): general solution?
+214. **Q:** \(D \gt  0\): הפתרון הכללי?
    **A:** \(x = a_1e^{r_1t} + a_2e^{r_2t}\)
-   **Why:** Two different real roots.
+   **Why:** שני שורשים ממשיים שונים.
 
-215. **Q:** \(D = 0\): general solution?
-   **A:** \(x = (a_1 + a_2t)\,e^{rt}\), with \(r = -\frac p2\)
-   **Why:** One root only, so the second solution is \(te^{rt}\).
+215. **Q:** \(D = 0\): הפתרון הכללי?
+   **A:** \(x = (a_1 + a_2t)\,e^{rt}\), עם \(r = -\frac p2\)
+   **Why:** יש רק שורש אחד, ולכן הפתרון השני הוא \(te^{rt}\).
 
-216. **Q:** \(D = 0\) and you write only \(x = ae^{rt}\): what's wrong?
-   **A:** Only one constant, so you can't match both \(x(t_0)\) and \(\dot x(t_0)\)
-   **Why:** The missing solution is \(te^{rt}\).
+216. **Q:** \(D = 0\) וכותבים רק \(x = ae^{rt}\): מה לא בסדר?
+   **A:** יש רק קבוע אחד, ולכן אי אפשר להתאים גם את \(x(t_0)\) וגם את \(\dot x(t_0)\)
+   **Why:** הפתרון החסר הוא \(te^{rt}\).
 
-217. **Q:** \(D \lt  0\), roots \(r = -\lambda \pm i\mu\): general real solution?
+217. **Q:** \(D \lt  0\), השורשים \(r = -\lambda \pm i\mu\): הפתרון הממשי הכללי?
    **A:** \(x = e^{-\lambda t}(a_1\cos\mu t + a_2\sin\mu t)\)
-   **Why:** By Euler's formula, \(e^{(-\lambda \pm i\mu)t} = e^{-\lambda t}(\cos\mu t \pm i\sin\mu t)\).
+   **Why:** לפי נוסחת אוילר, \(e^{(-\lambda \pm i\mu)t} = e^{-\lambda t}(\cos\mu t \pm i\sin\mu t)\).
 
-218. **Q:** Complex roots but \(x\) is a real position: why are complex solutions still useful?
-   **A:** Their combinations \(\frac12(x_+ + x_-)\) and \(\frac{1}{2i}(x_+ - x_-)\) are real solutions
-   **Why:** Superposition allows any linear combination.
+218. **Q:** שורשים מרוכבים, אבל \(x\) הוא מיקום ממשי: למה הפתרונות המרוכבים בכל זאת שימושיים?
+   **A:** הצירופים שלהם \(\frac12(x_+ + x_-)\) ו-\(\frac{1}{2i}(x_+ - x_-)\) הם פתרונות ממשיים
+   **Why:** סופרפוזיציה מאפשרת כל צירוף ליניארי.
 
-219. **Q:** Difference of two solutions of the NON-homogeneous equation?
-   **A:** A solution of the homogeneous equation
-   **Why:** The \(g(t)\) cancels in the difference.
+219. **Q:** ההפרש בין שני פתרונות של המשוואה הלא-הומוגנית?
+   **A:** פתרון של המשוואה ההומוגנית
+   **Why:** ה-\(g(t)\) מתבטל בהפרש.
 
-220. **Q:** General solution of the non-homogeneous equation?
-   **A:** Homogeneous solution (2 constants) + one particular solution \(\tilde X\)
-   **Why:** Any two solutions differ by a homogeneous solution, so one particular solution is enough.
+220. **Q:** הפתרון הכללי של המשוואה הלא-הומוגנית?
+   **A:** פתרון ההומוגנית (עם 2 קבועים) ועוד פתרון פרטי אחד \(\tilde X\)
+   **Why:** כל שני פתרונות נבדלים בפתרון של ההומוגנית, ולכן מספיק פתרון פרטי אחד.
 
-221. **Q:** Particular solution guess for \(g = g_0e^{\lambda t}\)?
-   **A:** \(\tilde X = c\,e^{\lambda t}\), \(c = \dfrac{g_0}{\lambda^2 + p\lambda + q}\)
-   **Why:** Substituting gives \(c\,(\lambda^2 + p\lambda + q) = g_0\). It fails if \(\lambda\) is a root of the characteristic equation.
+221. **Q:** ניחוש לפתרון פרטי עבור \(g = g_0e^{\lambda t}\)?
+   **A:** \(\tilde X = c\,e^{\lambda t}\), עם \(c = \dfrac{g_0}{\lambda^2 + p\lambda + q}\)
+   **Why:** הצבה נותנת \(c\,(\lambda^2 + p\lambda + q) = g_0\). הניחוש נכשל אם \(\lambda\) הוא שורש של המשוואה האופיינית.
 
-222. **Q:** Particular solution guess for \(g = g_0\cos\omega t\) (or \(\sin\))?
+222. **Q:** ניחוש לפתרון פרטי עבור \(g = g_0\cos\omega t\), או אותו דבר עם \(\sin\)?
    **A:** \(\tilde X = A\cos\omega t + B\sin\omega t\)
-   **Why:** Both terms are needed: the \(\dot x\) term turns cos into sin.
+   **Why:** צריך את שני האיברים: האיבר עם \(\dot x\) הופך קוסינוס לסינוס.
 
-223. **Q:** Guess for \(g = g_0\cos\omega t\) with only \(A\cos\omega t\)?
-   **A:** Fails when \(p \ne 0\): you need \(+B\sin\omega t\) too
+223. **Q:** ניחוש עבור \(g = g_0\cos\omega t\) עם \(A\cos\omega t\) בלבד?
+   **A:** נכשל כאשר \(p \ne 0\): צריך גם את \(+B\sin\omega t\)
 
-224. **Q:** Particular solution guess for a polynomial \(g\) of degree \(N\)?
-   **A:** A polynomial of degree \(N\)
-   **Why:** Derivatives of a polynomial are polynomials of lower degree, so the left side is again a polynomial of degree \(N\) (when \(q \ne 0\)).
+224. **Q:** ניחוש לפתרון פרטי כש-\(g\) הוא פולינום ממעלה \(N\)?
+   **A:** פולינום ממעלה \(N\)
+   **Why:** נגזרות של פולינום הן פולינומים ממעלה נמוכה יותר, ולכן כאשר \(q \ne 0\) האגף השמאלי הוא שוב פולינום ממעלה \(N\).
 
-225. **Q:** Standard guess coincides with a homogeneous solution: fix?
-   **A:** Multiply the guess by \(t\) (by \(t^2\) if it's a double root)
-   **Why:** Example: \(\ddot x - 2\dot x + x = e^t\) has particular solution \(\frac12t^2e^t\).
+225. **Q:** הניחוש הרגיל מתלכד עם פתרון של ההומוגנית: מה התיקון?
+   **A:** כופלים את הניחוש ב-\(t\), וב-\(t^2\) אם זה שורש כפול
+   **Why:** דוגמה: ל-\(\ddot x - 2\dot x + x = e^t\) יש הפתרון הפרטי \(\frac12t^2e^t\).
 
-226. **Q:** \(g\) is a sum or product of functions from the guess table?
-   **A:** Use the sum or product of the matching guesses
+226. **Q:** \(g\) הוא סכום או מכפלה של פונקציות מטבלת הניחושים?
+   **A:** משתמשים בסכום או במכפלה של הניחושים המתאימים
 
-227. **Q:** \(\ddot x + p\dot x + qx = g_0\cos\omega t\): amplitude \(G\) of the forced oscillation?
+227. **Q:** \(\ddot x + p\dot x + qx = g_0\cos\omega t\): המשרעת \(G\) של התנודה המאולצת?
    **A:** \(G = \dfrac{g_0}{\sqrt{(q - \omega^2)^2 + p^2\omega^2}}\)
 
-228. **Q:** Same equation: phase lag \(\delta\) in \(G\cos(\omega t - \delta)\)?
+228. **Q:** אותה משוואה: פיגור המופע \(\delta\) בביטוי \(G\cos(\omega t - \delta)\)?
    **A:** \(\tan\delta = \dfrac{p\,\omega}{q - \omega^2}\)
-   **Why:** Exactly: \(\sin\delta = p\omega/\sqrt{\cdots}\), \(\cos\delta = (q - \omega^2)/\sqrt{\cdots}\), which fixes the quadrant.
+   **Why:** במדויק: \(\sin\delta = p\omega/\sqrt{\cdots}\) ו-\(\cos\delta = (q - \omega^2)/\sqrt{\cdots}\), וזה קובע את הרביע.
 
-229. **Q:** \(A\cos\omega t + B\sin\omega t\) as one cosine?
+229. **Q:** \(A\cos\omega t + B\sin\omega t\) כקוסינוס אחד?
    **A:** \(G\cos(\omega t - \delta)\), \(G = \sqrt{A^2 + B^2}\), \(\cos\delta = \frac AG,\ \sin\delta = \frac BG\)
-   **Why:** Expand \(G\cos(\omega t - \delta)\) / \(= G\cos\delta\cos\omega t + G\sin\delta\sin\omega t\) / and compare the coefficients.
+   **Why:** פותחים את \(G\cos(\omega t - \delta)\) / \(= G\cos\delta\cos\omega t + G\sin\delta\sin\omega t\) / ומשווים מקדמים.
 
-230. **Q:** Spring + linear drag \(m\ddot x = -kx - b\dot x\): \(p\) and \(q\)?
+230. **Q:** קפיץ ועוד גרר ליניארי \(m\ddot x = -kx - b\dot x\): מה \(p\) ו-\(q\)?
    **A:** \(p = b/m,\ q = k/m\)
-   **Why:** Divide the equation by \(m\): \(\ddot x + \frac bm\dot x + \frac km x = 0\).
+   **Why:** מחלקים את המשוואה ב-\(m\): \(\ddot x + \frac bm\dot x + \frac km x = 0\).
 
-231. **Q:** Natural frequency of the spring?
+231. **Q:** התדירות העצמית (natural frequency) של הקפיץ?
    **A:** \(\omega_0 = \sqrt{k/m}\)
 
-232. **Q:** Small drag (\(D \lt  0\)): oscillation frequency \(\mu\)?
+232. **Q:** גרר קטן, כלומר \(D \lt  0\): תדירות התנודה \(\mu\)?
    **A:** \(\mu = \sqrt{\omega_0^2 - \dfrac{b^2}{4m^2}} \lt \omega_0\)
-   **Why:** Drag slows the oscillation a little.
+   **Why:** הגרר מאט מעט את התנודה.
 
-233. **Q:** Small drag: decay time of the free oscillation?
+233. **Q:** גרר קטן: זמן הדעיכה של התנודה החופשית?
    **A:** \(1/\lambda = 2m/b\)
-   **Why:** \(\lambda = p/2 = b/(2m)\) is minus the real part of the roots.
+   **Why:** \(\lambda = p/2 = b/(2m)\) הוא מינוס החלק הממשי של השורשים.
 
-234. **Q:** Driven damped spring after a long time: what's left?
-   **A:** Only the forced oscillation at the driving frequency \(\omega\)
-   **Why:** The homogeneous part decays; the forced part doesn't depend on the initial conditions.
+234. **Q:** קפיץ מרוסן ומאולץ אחרי זמן רב: מה נשאר?
+   **A:** רק התנודה המאולצת, בתדירות הכפייה \(\omega\)
+   **Why:** החלק ההומוגני דועך; החלק המאולץ לא תלוי בתנאי ההתחלה.
 
-235. **Q:** Resonance (תהודה)?
-   **A:** The forced amplitude is largest when \(\omega \approx \omega_0\), especially with small drag
-   **Why:** In \(G\), the term \((q - \omega^2)^2\) vanishes at \(\omega^2 = q = \omega_0^2\), leaving only the small drag term.
+235. **Q:** תהודה (resonance)?
+   **A:** המשרעת המאולצת הכי גדולה כאשר \(\omega \approx \omega_0\), במיוחד כשהגרר קטן
+   **Why:** ב-\(G\), האיבר \((q - \omega^2)^2\) מתאפס כאשר \(\omega^2 = q = \omega_0^2\), ונשאר רק איבר הגרר הקטן.
 
-236. **Q:** Large drag (\(D \gt  0\)): sign of the roots?
-   **A:** Both real and negative
-   **Why:** \(\sqrt{p^2 - 4q} \lt p\) because \(q \gt 0\).
+236. **Q:** גרר גדול, כלומר \(D \gt  0\): הסימן של השורשים?
+   **A:** שניהם ממשיים ושליליים
+   **Why:** \(\sqrt{p^2 - 4q} \lt p\) כי \(q \gt 0\).
 
-237. **Q:** When can the \(2\times2\) system for \(A, B\) have no solution?
-   **A:** Only if \(p = 0\) and \(q = \omega^2\)
-   **Why:** No drag and driving exactly at the natural frequency.
+237. **Q:** מתי למערכת \(2\times2\) עבור \(A, B\) עלול לא להיות פתרון?
+   **A:** רק אם \(p = 0\) ו-\(q = \omega^2\)
+   **Why:** בלי גרר, וכפייה בדיוק בתדירות העצמית.
 
-238. **Q:** \(y'' = f(y)\), with no \(x\) and no \(y'\) in it: the trick?
-   **A:** Multiply by \(y'\): \(\tfrac12 y'^2 - \displaystyle\int f(y)\,dy = C\), a first-order equation
-   **Why:** \(y'y'' = \frac{d}{dx}\left(\frac12 y'^2\right)\) and \(f(y)\,y' = \frac{d}{dx}\int f\,dy\). It's energy conservation; then separate variables.
+238. **Q:** \(y'' = f(y)\), בלי \(x\) ובלי \(y'\) במשוואה: הטריק?
+   **A:** כופלים ב-\(y'\): \(\tfrac12 y'^2 - \displaystyle\int f(y)\,dy = C\), משוואה מסדר ראשון
+   **Why:** \(y'y'' = \frac{d}{dx}\left(\frac12 y'^2\right)\) ו-\(f(y)\,y' = \frac{d}{dx}\int f\,dy\). זה שימור אנרגיה; אחר כך מפרידים משתנים.
 
-239. **Q:** Wronskian (ורונסקיאן) of two solutions \(y_1, y_2\)?
+239. **Q:** ורונסקיאן (Wronskian) של שני פתרונות \(y_1, y_2\)?
    **A:** \(W = y_1y_2' - y_1'y_2\)
-   **Why:** \(W \neq 0\) means the two solutions are independent, so \(C_1y_1 + C_2y_2\) is the general solution. Some notes define it with the opposite sign.
+   **Why:** \(W \neq 0\) פירושו ששני הפתרונות בלתי תלויים, ולכן \(C_1y_1 + C_2y_2\) הוא הפתרון הכללי. בחלק מהסיכומים מגדירים אותו עם הסימן ההפוך.
 
-240. **Q:** \(y'' + p(x)y' + q(x)y = 0\): what equation does the Wronskian satisfy?
-   **A:** \(W' = -p(x)\,W\), so \(W = Ce^{-\int p\,dx}\)
-   **Why:** Differentiate \(W = y_1y_2' - y_1'y_2\) and use the equation for \(y_1''\), \(y_2''\): the \(q\) terms cancel. So \(W\) is known without knowing \(y_2\).
+240. **Q:** \(y'' + p(x)y' + q(x)y = 0\): איזו משוואה מקיים הוורונסקיאן?
+   **A:** \(W' = -p(x)\,W\), ולכן \(W = Ce^{-\int p\,dx}\)
+   **Why:** גוזרים את \(W = y_1y_2' - y_1'y_2\) ומבטאים את \(y_1''\) ואת \(y_2''\) בעזרת המשוואה: האיברים עם \(q\) מתבטלים. כך \(W\) ידוע בלי לדעת את \(y_2\).
 
-241. **Q:** One solution \(y_1\) of \(y'' + py' + qy = 0\) is known: how do you get a second one?
-   **A:** Solve \(\left(\dfrac{y_2}{y_1}\right)' = \dfrac{W}{y_1^2}\), with \(W = Ce^{-\int p\,dx}\)
-   **Why:** \(\left(\frac{y_2}{y_1}\right)' = \frac{y_1y_2' - y_1'y_2}{y_1^2}\). Review problem: \(y_1 = \frac{\sin x}{x}\), \(p = \frac2x\) gives \(y_2 = \frac{\cos x}{x}\) (up to a constant).
+241. **Q:** פתרון אחד \(y_1\) של \(y'' + py' + qy = 0\) ידוע: איך מקבלים פתרון שני?
+   **A:** פותרים את \(\left(\dfrac{y_2}{y_1}\right)' = \dfrac{W}{y_1^2}\), עם \(W = Ce^{-\int p\,dx}\)
+   **Why:** \(\left(\frac{y_2}{y_1}\right)' = \frac{y_1y_2' - y_1'y_2}{y_1^2}\). בשאלת החזרה: \(y_1 = \frac{\sin x}{x}\) ו-\(p = \frac2x\) נותנים \(y_2 = \frac{\cos x}{x}\) (עד כדי קבוע).
 
 ## L08 Multivariable functions
 
-242. **Q:** Partial derivative (נגזרת חלקית) \(\partial f/\partial x\)?
-   **A:** The derivative with respect to \(x\), holding the other variables constant
-   **Why:** Example: \(f = x^2y\) gives \(\partial f/\partial x = 2xy\) and \(\partial f/\partial y = x^2\).
+242. **Q:** נגזרת חלקית (partial derivative) \(\partial f/\partial x\)?
+   **A:** הנגזרת לפי \(x\), כשהמשתנים האחרים מוחזקים קבועים
+   **Why:** דוגמה: \(f = x^2y\) נותן \(\partial f/\partial x = 2xy\) ו-\(\partial f/\partial y = x^2\).
 
-243. **Q:** Mixed partials: is \(f_{xy} = f_{yx}\)?
-   **A:** Yes, when \(f\) and these derivatives are continuous
-   **Why:** The notes call this Euler's theorem; it's also known as Schwarz's or Clairaut's theorem.
+243. **Q:** נגזרות חלקיות מעורבות: האם \(f_{xy} = f_{yx}\)?
+   **A:** כן, כאשר \(f\) ונגזרות אלה רציפות
+   **Why:** בסיכומים זה נקרא משפט אוילר; הוא ידוע גם כמשפט שוורץ או משפט קלרו.
 
-244. **Q:** Short notations for \(\dfrac{\partial^2 f}{\partial x\,\partial y}\)?
+244. **Q:** כתיבים מקוצרים ל-\(\dfrac{\partial^2 f}{\partial x\,\partial y}\)?
    **A:** \(\partial_x\partial_y f = f_{xy}\)
 
-245. **Q:** Total differential (הדיפרנציאל) of \(f(x,y)\)?
+245. **Q:** הדיפרנציאל (total differential) של \(f(x,y)\)?
    **A:** \(df = \dfrac{\partial f}{\partial x}dx + \dfrac{\partial f}{\partial y}dy\)
-   **Why:** The change of \(f\) in a small step: the change caused by \(dx\) plus the change caused by \(dy\).
+   **Why:** השינוי של \(f\) בצעד קטן: השינוי שנגרם מ-\(dx\) ועוד השינוי שנגרם מ-\(dy\).
 
 246. **Q:** \(\dfrac{d}{dt}f(x(t), y(t)) = \;?\)
    **A:** \(\dfrac{\partial f}{\partial x}\dfrac{dx}{dt} + \dfrac{\partial f}{\partial y}\dfrac{dy}{dt}\)
-   **Why:** Example: \(f = x^2 + y^2\), \(x = t^2\), \(y = t\) gives \(4t^3 + 2t\).
+   **Why:** דוגמה: \(f = x^2 + y^2\), \(x = t^2\), \(y = t\) נותנים \(4t^3 + 2t\).
 
 247. **Q:** \(\dfrac{d}{dt}f(t, x(t)) = \;?\)
    **A:** \(\dfrac{\partial f}{\partial t} + \dfrac{\partial f}{\partial x}\dfrac{dx}{dt}\)
-   **Why:** \(t\) appears both directly and through \(x\).
+   **Why:** \(t\) מופיע גם ישירות וגם דרך \(x\).
 
-248. **Q:** \(f(x,y)\) with \(x(u,v), y(u,v)\): \(\dfrac{\partial f}{\partial u} = \;?\)
+248. **Q:** \(f(x,y)\) עם \(x(u,v), y(u,v)\): \(\dfrac{\partial f}{\partial u} = \;?\)
    **A:** \(\dfrac{\partial f}{\partial x}\dfrac{\partial x}{\partial u} + \dfrac{\partial f}{\partial y}\dfrac{\partial y}{\partial u}\)
 
-249. **Q:** Nabla operator (נבלה)?
+249. **Q:** אופרטור נבלה (nabla)?
    **A:** \(\vec\nabla = (\partial_x, \partial_y, \partial_z)\)
-   **Why:** A vector of derivative operators.
+   **Why:** וקטור של אופרטורי גזירה.
 
-250. **Q:** Gradient (גרדיאנט)?
+250. **Q:** גרדיאנט (gradient)?
    **A:** \(\vec\nabla f = \left(\dfrac{\partial f}{\partial x}, \dfrac{\partial f}{\partial y}, \dfrac{\partial f}{\partial z}\right)\)
 
-251. **Q:** \(df\) using the gradient?
+251. **Q:** \(df\) בעזרת הגרדיאנט?
    **A:** \(df = \vec\nabla f\cdot d\vec r\)
-   **Why:** The total differential written as a dot product, with \(d\vec r = (dx, dy, dz)\).
+   **Why:** הדיפרנציאל כתוב כמכפלה סקלרית, עם \(d\vec r = (dx, dy, dz)\).
 
-252. **Q:** Directional derivative (נגזרת כיוונית)?
-   **A:** \(D_{\hat a}f = \vec\nabla f\cdot\hat a\), with \(\hat a\) a unit vector
-   **Why:** Take \(d\vec r = \hat a\,ds\) in \(df = \vec\nabla f\cdot d\vec r\).
+252. **Q:** נגזרת כיוונית (directional derivative)?
+   **A:** \(D_{\hat a}f = \vec\nabla f\cdot\hat a\), כאשר \(\hat a\) וקטור יחידה
+   **Why:** מציבים \(d\vec r = \hat a\,ds\) ב-\(df = \vec\nabla f\cdot d\vec r\).
 
-253. **Q:** Directional derivative with a non-unit direction vector?
-   **A:** Normalize it first
-   **Why:** Otherwise the rate is multiplied by the vector's length.
+253. **Q:** נגזרת כיוונית עם וקטור כיוון שאינו וקטור יחידה?
+   **A:** קודם מנרמלים אותו
+   **Why:** אחרת הקצב מוכפל באורך הווקטור.
 
-254. **Q:** Direction of fastest increase of \(f\), and the rate?
-   **A:** Along \(\vec\nabla f\), at rate \(|\vec\nabla f|\)
-   **Why:** \(D_{\hat a}f = |\vec\nabla f|\cos\theta\) is largest at \(\theta = 0\).
+254. **Q:** הכיוון שבו \(f\) עולה הכי מהר, ובאיזה קצב?
+   **A:** בכיוון \(\vec\nabla f\), בקצב \(|\vec\nabla f|\)
+   **Why:** \(D_{\hat a}f = |\vec\nabla f|\cos\theta\) מקסימלי כאשר \(\theta = 0\).
 
-255. **Q:** Level curve (קו גובה)?
-   **A:** The set of points where \(f(x,y)\) has a constant value
-   **Why:** Like a height line on a map: walking along it, \(f\) doesn't change.
+255. **Q:** קו גובה (level curve)?
+   **A:** קבוצת הנקודות שבהן ל-\(f(x,y)\) יש ערך קבוע
+   **Why:** כמו קו גובה במפה: כשהולכים לאורכו, \(f\) לא משתנה.
 
-256. **Q:** Gradient vs the level curve through a point?
-   **A:** Perpendicular
-   **Why:** Along the level curve \(df = 0 = \vec\nabla f\cdot d\vec r\).
+256. **Q:** הגרדיאנט לעומת קו הגובה שעובר דרך הנקודה?
+   **A:** מאונכים זה לזה
+   **Why:** לאורך קו הגובה \(df = 0 = \vec\nabla f\cdot d\vec r\).
 
-257. **Q:** Level surface (משטח רמה) of \(f(x,y,z)\)?
-   **A:** \(f(x,y,z) = w_0\), a constant; \(\vec\nabla f\) is normal to it
+257. **Q:** משטח רמה (level surface) של \(f(x,y,z)\)?
+   **A:** \(f(x,y,z) = w_0\) (ערך קבוע); \(\vec\nabla f\) ניצב למשטח
 
-258. **Q:** Tangent plane to the graph \(z = f(x,y)\) at \((x_0,y_0)\)?
+258. **Q:** המישור המשיק לגרף \(z = f(x,y)\) בנקודה \((x_0,y_0)\)?
    **A:** \(z - z_0 = f_x(x - x_0) + f_y(y - y_0)\)
-   **Why:** The 2-variable linear approximation.
+   **Why:** הקירוב הליניארי בשני משתנים.
 
-259. **Q:** Tangent plane to a level surface at \(\vec r_0\)?
+259. **Q:** המישור המשיק למשטח רמה בנקודה \(\vec r_0\)?
    **A:** \(\vec\nabla f(\vec r_0)\cdot(\vec r - \vec r_0) = 0\)
-   **Why:** The plane perpendicular to the gradient.
+   **Why:** המישור המאונך לגרדיאנט.
 
-260. **Q:** Implicit surface \(f(x,y,z) = w_0\): \(\dfrac{\partial z}{\partial x} = \;?\)
+260. **Q:** משטח הנתון בצורה סתומה \(f(x,y,z) = w_0\): \(\dfrac{\partial z}{\partial x} = \;?\)
    **A:** \(-\dfrac{\partial f/\partial x}{\partial f/\partial z}\)
-   **Why:** On the surface \(df = 0\). With \(y\) held fixed: \(f_x\,dx + f_z\,dz = 0\).
+   **Why:** על המשטח \(df = 0\). כאשר \(y\) מוחזק קבוע: \(f_x\,dx + f_z\,dz = 0\).
 
-261. **Q:** 2-variable Taylor series to second order?
+261. **Q:** טור טיילור בשני משתנים עד סדר שני?
    **A:** \(f + f_x\Delta x + f_y\Delta y\) / \(+\,\tfrac12(f_{xx}\Delta x^2 + 2f_{xy}\Delta x\Delta y\) / \(+\,f_{yy}\Delta y^2)\)
-   **Why:** All derivatives at \((x_0, y_0)\). Note the factor 2 on the mixed term.
+   **Why:** כל הנגזרות בנקודה \((x_0, y_0)\). שימו לב למקדם 2 באיבר המעורב.
 
-262. **Q:** 2-variable Taylor series, compact form?
+262. **Q:** טור טיילור בשני משתנים, צורה מקוצרת?
    **A:** \(f(\vec r_0 + \Delta\vec r) =\) / \(\displaystyle\sum_n \frac{1}{n!}(\Delta\vec r\cdot\vec\nabla)^n f(\vec r_0)\)
 
-263. **Q:** Taylor series of a function of a combination like \(xy\): shortcut?
-   **A:** Substitute \(t = xy\) into the known one-variable series
-   **Why:** Example: \(e^{xy} = 1 + xy + \frac{(xy)^2}{2} + \dots\), no partial derivatives needed.
+263. **Q:** טור טיילור של פונקציה של צירוף כמו \(xy\): קיצור דרך?
+   **A:** מציבים \(t = xy\) בטור הידוע של משתנה אחד
+   **Why:** דוגמה: \(e^{xy} = 1 + xy + \frac{(xy)^2}{2} + \dots\), בלי נגזרות חלקיות.
 
-264. **Q:** Critical (suspicious) point of \(f(x,y)\)?
+264. **Q:** נקודה קריטית (חשודה) של \(f(x,y)\)?
    **A:** \(\vec\nabla f = 0\): \(f_x = f_y = 0\)
-   **Why:** Then the derivative in every direction is 0.
+   **Why:** אז הנגזרת בכל כיוון היא 0.
 
-265. **Q:** Second-derivative test: the quantity \(D\)?
+265. **Q:** מבחן הנגזרת השנייה: הגודל \(D\)?
    **A:** \(D = f_{xx}f_{yy} - f_{xy}^2\)
-   **Why:** The determinant of the matrix of second derivatives.
+   **Why:** הדטרמיננטה של מטריצת הנגזרות השניות.
 
-266. **Q:** \(D \gt 0\) at a critical point?
-   **A:** Minimum if \(f_{xx} \gt 0\), maximum if \(f_{xx} \lt 0\)
-   **Why:** \(f_{xx}\) and \(f_{yy}\) then have the same sign, so either one works.
+266. **Q:** \(D \gt 0\) בנקודה קריטית?
+   **A:** מינימום אם \(f_{xx} \gt 0\); מקסימום אם \(f_{xx} \lt 0\)
+   **Why:** במקרה הזה ל-\(f_{xx}\) ול-\(f_{yy}\) יש אותו סימן, ולכן אפשר לבדוק כל אחד מהם.
 
-267. **Q:** \(D \lt 0\) at a critical point?
-   **A:** Saddle point (נקודת אוכף): min in one direction, max in another
-   **Why:** Example: \(x^2 - y^2\) rises along \(x\) and falls along \(y\).
+267. **Q:** \(D \lt 0\) בנקודה קריטית?
+   **A:** נקודת אוכף (saddle point): מינימום בכיוון אחד, מקסימום בכיוון אחר
+   **Why:** דוגמה: \(x^2 - y^2\) עולה בכיוון \(x\) ויורדת בכיוון \(y\).
 
-268. **Q:** \(D = 0\) at a critical point?
-   **A:** The test can't decide; you need higher-order terms
-   **Why:** Example: \(x^4 + y^4\) (minimum) and \(x^4 - y^4\) (saddle) both have \(D = 0\) at the origin.
+268. **Q:** \(D = 0\) בנקודה קריטית?
+   **A:** המבחן לא מכריע; צריך איברים מסדר גבוה יותר
+   **Why:** דוגמה: גם ל-\(x^4 + y^4\) (מינימום) וגם ל-\(x^4 - y^4\) (אוכף) יש \(D = 0\) בראשית.
 
-269. **Q:** \(f = \tfrac12(x^2 - y^2)\) at the origin?
-   **A:** Saddle point
-   **Why:** \(f_{xx} = 1\), \(f_{yy} = -1\), so \(D = -1\).
+269. **Q:** \(f = \tfrac12(x^2 - y^2)\) בראשית?
+   **A:** נקודת אוכף
+   **Why:** \(f_{xx} = 1\), \(f_{yy} = -1\), ולכן \(D = -1\).
 
-270. **Q:** After finding all critical points, what else must you check?
-   **A:** The boundary of the domain
-   **Why:** The largest or smallest value may be on the edge.
+270. **Q:** אחרי שמוצאים את כל הנקודות הקריטיות, מה עוד חייבים לבדוק?
+   **A:** את השפה של התחום
+   **Why:** הערך הגדול ביותר או הקטן ביותר יכול להיות על השפה.
 
-271. **Q:** What does the subscript in \(\left(\dfrac{\partial z}{\partial x}\right)_y\) mean?
-   **A:** The variable held constant while \(x\) changes (here \(y\))
-   **Why:** It matters when \(z\) can be written with different sets of variables. \(\left(\frac{\partial z}{\partial x}\right)_y\) and \(\left(\frac{\partial z}{\partial x}\right)_t\) are usually different.
+271. **Q:** מה מציין האינדקס התחתון ב-\(\left(\dfrac{\partial z}{\partial x}\right)_y\)?
+   **A:** את המשתנה שמוחזק קבוע בזמן ש-\(x\) משתנה; כאן זה \(y\)
+   **Why:** זה משנה כשאפשר לכתוב את \(z\) בעזרת קבוצות שונות של משתנים. \(\left(\frac{\partial z}{\partial x}\right)_y\) ו-\(\left(\frac{\partial z}{\partial x}\right)_t\) בדרך כלל שונים.
 
-272. **Q:** \(z(x, y)\) with \(y = y(x, t)\): \(\left(\dfrac{\partial z}{\partial x}\right)_t = \;?\)
+272. **Q:** \(z(x, y)\) עם \(y = y(x, t)\): \(\left(\dfrac{\partial z}{\partial x}\right)_t = \;?\)
    **A:** \(\left(\dfrac{\partial z}{\partial x}\right)_y + \left(\dfrac{\partial z}{\partial y}\right)_x\left(\dfrac{\partial y}{\partial x}\right)_t\)
-   **Why:** With \(t\) fixed, changing \(x\) also changes \(y\). The second term is the change that comes through \(y\).
+   **Why:** כש-\(t\) קבוע, שינוי של \(x\) משנה גם את \(y\). האיבר השני הוא השינוי שעובר דרך \(y\).
 
-273. **Q:** \(z_i(x_1, x_2)\) and \(x_i(y_1, y_2)\): matrix of the derivatives \(\dfrac{\partial z_i}{\partial y_j}\)?
-   **A:** The product: \(M(z; y) = M(z; x)\,M(x; y)\)
-   **Why:** \(M(z; x)\) has the entries \(\frac{\partial z_i}{\partial x_j}\). This is the chain rule \(\frac{\partial z_i}{\partial y_j} = \sum_k\frac{\partial z_i}{\partial x_k}\frac{\partial x_k}{\partial y_j}\) written as matrices.
+273. **Q:** \(z_i(x_1, x_2)\) ו-\(x_i(y_1, y_2)\): מטריצת הנגזרות \(\dfrac{\partial z_i}{\partial y_j}\)?
+   **A:** המכפלה: \(M(z; y) = M(z; x)\,M(x; y)\)
+   **Why:** האיברים של \(M(z; x)\) הם \(\frac{\partial z_i}{\partial x_j}\). זה כלל השרשרת \(\frac{\partial z_i}{\partial y_j} = \sum_k\frac{\partial z_i}{\partial x_k}\frac{\partial x_k}{\partial y_j}\) בכתיב מטריצות.
 
-274. **Q:** \(x = f(u, v)\), \(y = g(u, v)\): how do you get \(\dfrac{\partial u}{\partial x}, \dfrac{\partial u}{\partial y}, \dfrac{\partial v}{\partial x}, \dfrac{\partial v}{\partial y}\)?
-   **A:** Invert the matrix: \(M(u, v; x, y) = M(x, y; u, v)^{-1}\)
-   **Why:** Going there and back is the identity, so the two derivative matrices multiply to the unit matrix. Same as writing \(dx, dy\) in terms of \(du, dv\) and solving.
+274. **Q:** \(x = f(u, v)\), \(y = g(u, v)\): איך מקבלים את \(\dfrac{\partial u}{\partial x}, \dfrac{\partial u}{\partial y}, \dfrac{\partial v}{\partial x}, \dfrac{\partial v}{\partial y}\)?
+   **A:** הופכים את המטריצה: \(M(u, v; x, y) = M(x, y; u, v)^{-1}\)
+   **Why:** מעבר הלוך וחזור הוא הזהות, ולכן המכפלה של שתי מטריצות הנגזרות היא מטריצת היחידה. זה כמו לכתוב את \(dx, dy\) בעזרת \(du, dv\) ולפתור.
 
-275. **Q:** \(z(x_1, x_2)\), with a constraint that keeps \(y(x_1, x_2)\) constant: \(\left(\dfrac{\partial z}{\partial x_1}\right)_y = \;?\)
+275. **Q:** \(z(x_1, x_2)\), עם אילוץ שמשאיר את \(y(x_1, x_2)\) קבוע: \(\left(\dfrac{\partial z}{\partial x_1}\right)_y = \;?\)
    **A:** \(\dfrac{\partial z}{\partial x_1} - \dfrac{\partial z}{\partial x_2}\,\dfrac{\partial y/\partial x_1}{\partial y/\partial x_2}\)
-   **Why:** Keeping \(y\) fixed forces \(dx_2 = -\frac{\partial y/\partial x_1}{\partial y/\partial x_2}\,dx_1\). Put that into \(dz\).
+   **Why:** שמירת \(y\) קבוע מחייבת \(dx_2 = -\frac{\partial y/\partial x_1}{\partial y/\partial x_2}\,dx_1\). מציבים את זה ב-\(dz\).
 
-276. **Q:** \(z = f(x + ay)\): how are \(\dfrac{\partial z}{\partial y}\) and \(\dfrac{\partial z}{\partial x}\) related?
+276. **Q:** \(z = f(x + ay)\): מה הקשר בין \(\dfrac{\partial z}{\partial y}\) ל-\(\dfrac{\partial z}{\partial x}\)?
    **A:** \(\dfrac{\partial z}{\partial y} = a\,\dfrac{\partial z}{\partial x}\)
-   **Why:** With \(s = x + ay\): \(\frac{\partial z}{\partial x} = f'(s)\cdot 1\) and \(\frac{\partial z}{\partial y} = f'(s)\cdot a\).
+   **Why:** עם \(s = x + ay\): \(\frac{\partial z}{\partial x} = f'(s)\cdot 1\) ו-\(\frac{\partial z}{\partial y} = f'(s)\cdot a\).
 
 ## L09 Multiple integrals
 
-277. **Q:** \(\iint_S dS\) (integrand 1)?
-   **A:** The area of the region \(S\)
-   **Why:** Each small piece contributes its own area.
+277. **Q:** \(\iint_S dS\), כלומר האינטגרנד הוא 1?
+   **A:** השטח של התחום \(S\)
+   **Why:** כל חתיכה קטנה תורמת את השטח שלה.
 
-278. **Q:** \(\iint_S f\,dS\) when \(f\) is a mass per unit area?
-   **A:** The total mass
-   **Why:** Geometrically: the volume under the graph of \(f\).
+278. **Q:** \(\iint_S f\,dS\) כאשר \(f\) היא מסה ליחידת שטח?
+   **A:** המסה הכוללת
+   **Why:** גאומטרית: הנפח מתחת לגרף של \(f\).
 
-279. **Q:** Iterated integral: may the inner limits depend on the outer variable?
-   **A:** Yes, e.g. \(\int dx\int_{y_1(x)}^{y_2(x)}dy\,f\)
-   **Why:** The outermost limits must be constants; only inner limits may depend on outer variables.
+279. **Q:** אינטגרל נשנה: האם הגבולות הפנימיים יכולים להיות תלויים במשתנה החיצוני?
+   **A:** כן, למשל \(\int dx\int_{y_1(x)}^{y_2(x)}dy\,f\)
+   **Why:** הגבולות של האינטגרל החיצוני ביותר חייבים להיות קבועים; רק גבולות פנימיים יכולים להיות תלויים במשתנים חיצוניים.
 
-280. **Q:** Rectangle and \(f(x)g(y)\): the double integral?
+280. **Q:** מלבן ו-\(f(x)g(y)\): האינטגרל הכפול?
    **A:** \(\left(\int f\,dx\right)\left(\int g\,dy\right)\)
-   **Why:** Only when the limits of each variable don't depend on the other.
+   **Why:** רק כשהגבולות של כל משתנה לא תלויים במשתנה האחר.
 
-281. **Q:** Changing the order of integration over a non-rectangular region?
-   **A:** Re-describe the limits for the new order
-   **Why:** The region stays the same; its description changes.
+281. **Q:** שינוי סדר האינטגרציה בתחום שאינו מלבן?
+   **A:** מתארים מחדש את הגבולות לפי הסדר החדש
+   **Why:** התחום נשאר אותו תחום; רק התיאור שלו משתנה.
 
-282. **Q:** Polar coordinates: area element?
+282. **Q:** קואורדינטות קוטביות: אלמנט השטח?
    **A:** \(dS = r\,dr\,d\varphi\)
-   **Why:** A small piece has sides \(dr\) and \(r\,d\varphi\).
+   **Why:** לחתיכה קטנה יש צלעות \(dr\) ו-\(r\,d\varphi\).
 
-283. **Q:** Circle area with \(\int_0^{2\pi}\!d\varphi\int_0^R dr\) (no \(r\))?
-   **A:** Gives \(2\pi R\), wrong: the area element needs the factor \(r\)
-   **Why:** The right one: \(\int_0^{2\pi}d\varphi\int_0^R r\,dr = \pi R^2\).
+283. **Q:** שטח עיגול בעזרת \(\int_0^{2\pi}\!d\varphi\int_0^R dr\), בלי \(r\)?
+   **A:** נותן \(2\pi R\), וזה שגוי: אלמנט השטח צריך את הגורם \(r\)
+   **Why:** הנכון: \(\int_0^{2\pi}d\varphi\int_0^R r\,dr = \pi R^2\).
 
-284. **Q:** Jacobian (יעקוביאן) for \(x, y \to u, v\)?
+284. **Q:** יעקוביאן (Jacobian) למעבר \(x, y \to u, v\)?
    **A:** \(dx\,dy = \left|\det\dfrac{\partial(x,y)}{\partial(u,v)}\right|du\,dv\)
-   **Why:** The absolute value keeps the area positive.
+   **Why:** הערך המוחלט דואג שהשטח יהיה חיובי.
 
-285. **Q:** Why does the Jacobian determinant appear?
-   **A:** A small \(du\,dv\) becomes a parallelogram whose area is a cross product
-   **Why:** Its sides are \(\frac{\partial\vec r}{\partial u}du\) and \(\frac{\partial\vec r}{\partial v}dv\).
+285. **Q:** למה מופיעה דטרמיננטת היעקוביאן?
+   **A:** תא קטן \(du\,dv\) הופך למקבילית, ששטחה הוא מכפלה וקטורית
+   **Why:** הצלעות שלה הן \(\frac{\partial\vec r}{\partial u}du\) ו-\(\frac{\partial\vec r}{\partial v}dv\).
 
-286. **Q:** Jacobian for polar coordinates?
+286. **Q:** היעקוביאן של קואורדינטות קוטביות?
    **A:** \(r\)
    **Why:** \(\det\begin{pmatrix}\cos\varphi & -r\sin\varphi\\ \sin\varphi & r\cos\varphi\end{pmatrix} = r\).
 
-287. **Q:** 3D Jacobian?
+287. **Q:** יעקוביאן בתלת-ממד?
    **A:** \(dV = \left|\det\dfrac{\partial(x,y,z)}{\partial(u,v,w)}\right|du\,dv\,dw\)
-   **Why:** From the triple product (volume of a parallelepiped).
+   **Why:** מהמכפלה המשולשת (נפח של מקבילון).
 
-288. **Q:** Spherical coordinates: \(x, y, z\)?
+288. **Q:** קואורדינטות כדוריות: \(x, y, z\)?
    **A:** \(x = r\sin\theta\cos\varphi\) / \(y = r\sin\theta\sin\varphi\) / \(z = r\cos\theta\)
-   **Why:** \(\theta\) is measured from the \(z\)-axis.
+   **Why:** \(\theta\) נמדדת מציר ה-\(z\).
 
-289. **Q:** Spherical coordinates: ranges?
+289. **Q:** קואורדינטות כדוריות: תחומי הערכים?
    **A:** \(r \ge 0,\ 0 \le \theta \le \pi,\ 0 \le \varphi \lt 2\pi\)
-   **Why:** \(\theta\) only goes to \(\pi\), not \(2\pi\).
+   **Why:** \(\theta\) מגיעה רק עד \(\pi\), לא עד \(2\pi\).
 
-290. **Q:** Spherical volume element?
+290. **Q:** אלמנט הנפח בקואורדינטות כדוריות?
    **A:** \(dV = r^2\sin\theta\,dr\,d\theta\,d\varphi\)
-   **Why:** A small box with sides \(dr\), \(r\,d\theta\) and \(r\sin\theta\,d\varphi\).
+   **Why:** תיבה קטנה עם צלעות \(dr\), \(r\,d\theta\) ו-\(r\sin\theta\,d\varphi\).
 
-291. **Q:** Volume of a ball of radius \(R\)?
+291. **Q:** נפח של כדור ברדיוס \(R\)?
    **A:** \(\frac43\pi R^3\)
    **Why:** \(\int_0^R r^2dr\int_0^\pi\sin\theta\,d\theta\int_0^{2\pi}d\varphi = \frac{R^3}{3}\cdot2\cdot2\pi\).
 
-292. **Q:** Cylindrical volume element?
+292. **Q:** אלמנט הנפח בקואורדינטות גליליות?
    **A:** \(dV = r\,dr\,d\varphi\,dz\)
-   **Why:** The polar area element \(r\,dr\,d\varphi\) times the height \(dz\).
+   **Why:** אלמנט השטח הקוטבי \(r\,dr\,d\varphi\) כפול הגובה \(dz\).
 
-293. **Q:** Solid angle element (זווית מרחבית) \(d\Omega\)?
+293. **Q:** אלמנט זווית מרחבית (solid angle) \(d\Omega\)?
    **A:** \(d\Omega = \sin\theta\,d\theta\,d\varphi\)
-   **Why:** On a sphere of radius \(r\): \(dS = r^2d\Omega\).
+   **Why:** על פני כדור ברדיוס \(r\): \(dS = r^2d\Omega\).
 
-294. **Q:** Total solid angle around a point?
+294. **Q:** הזווית המרחבית הכוללת סביב נקודה?
    **A:** \(4\pi\)
-   **Why:** \(\int_0^\pi\sin\theta\,d\theta\int_0^{2\pi}d\varphi = 2\cdot2\pi\). So a sphere's area is \(4\pi R^2\).
+   **Why:** \(\int_0^\pi\sin\theta\,d\theta\int_0^{2\pi}d\varphi = 2\cdot2\pi\). לכן שטח הפנים של כדור הוא \(4\pi R^2\).
 
-295. **Q:** Area of a piece of a sphere of radius \(R\) seen at solid angle \(\Omega\)?
+295. **Q:** שטח של חלק מפני כדור ברדיוס \(R\) שנראה בזווית מרחבית \(\Omega\)?
    **A:** \(S = R^2\Omega\)
-   **Why:** Like arc length \(\ell = R\theta\) in 2D.
+   **Why:** כמו אורך הקשת \(\ell = R\theta\) בדו-ממד.
 
-296. **Q:** Gaussian integral \(\displaystyle\int_{-\infty}^{\infty}e^{-x^2}dx\)?
+296. **Q:** האינטגרל הגאוסי (Gaussian integral) \(\displaystyle\int_{-\infty}^{\infty}e^{-x^2}dx\)?
    **A:** \(\sqrt\pi\)
-   **Why:** Square it, write as a double integral, switch to polar coordinates.
+   **Why:** מעלים בריבוע, כותבים כאינטגרל כפול, ועוברים לקואורדינטות קוטביות.
 
-297. **Q:** Center of mass of a continuous body?
-   **A:** \(\vec R_{cm} = \dfrac{1}{M}\displaystyle\int\vec r\,dm\), with \(dm = \rho\,dV\)
-   **Why:** It is the sum \(\frac1M\sum m_i\vec r_i\) with the pieces made infinitely small.
+297. **Q:** מרכז המסה של גוף רציף?
+   **A:** \(\vec R_{cm} = \dfrac{1}{M}\displaystyle\int\vec r\,dm\), כאשר \(dm = \rho\,dV\)
+   **Why:** זה הסכום \(\frac1M\sum m_i\vec r_i\) כשהחלקים נעשים קטנים לאין שיעור.
 
 ## L10 Vector fields
 
-298. **Q:** Scalar field vs vector field (שדה סקלרי / שדה וקטורי)?
-   **A:** A function of position returning a number / a vector
-   **Why:** Examples: temperature is a scalar field; wind velocity is a vector field.
+298. **Q:** שדה סקלרי (scalar field) לעומת שדה וקטורי (vector field)?
+   **A:** פונקציה של המיקום: סקלרי מחזיר מספר, וקטורי מחזיר וקטור
+   **Why:** דוגמאות: טמפרטורה היא שדה סקלרי; מהירות הרוח היא שדה וקטורי.
 
-299. **Q:** Gradient: what kind of field does it give?
-   **A:** A vector field (from a scalar field)
-   **Why:** Not every vector field is a gradient.
+299. **Q:** גרדיאנט: איזה סוג של שדה הוא נותן?
+   **A:** שדה וקטורי (משדה סקלרי)
+   **Why:** לא כל שדה וקטורי הוא גרדיאנט.
 
-300. **Q:** Divergence (דיברגנץ)?
+300. **Q:** דיברגנץ (divergence)?
    **A:** \(\vec\nabla\cdot\vec F = \partial_xF_x + \partial_yF_y + \partial_zF_z\) / \(= \partial_iF_i\)
-   **Why:** Vector field in, scalar field out.
+   **Why:** נכנס שדה וקטורי, יוצא שדה סקלרי.
 
-301. **Q:** Curl (רוטור) in components?
-   **A:** \(x\): \(\partial_yF_z - \partial_zF_y\) / \(y\): \(\partial_zF_x - \partial_xF_z\) / \(z\): \(\partial_xF_y - \partial_yF_x\)
-   **Why:** The same cyclic pattern as the cross product, with \(\partial\) in place of the first vector.
+301. **Q:** רוטור (curl) ברכיבים?
+   **A:** רכיב \(x\): \(\partial_yF_z - \partial_zF_y\) / רכיב \(y\): \(\partial_zF_x - \partial_xF_z\) / רכיב \(z\): \(\partial_xF_y - \partial_yF_x\)
+   **Why:** אותה תבנית מעגלית כמו במכפלה הווקטורית, עם \(\partial\) במקום הווקטור הראשון.
 
-302. **Q:** Curl in index notation?
+302. **Q:** רוטור בכתיב אינדקסים?
    **A:** \(\vec\nabla\times\vec F = \epsilon_{ijk}\,\partial_jF_k\,\hat e_i\)
-   **Why:** The cross-product formula \(\epsilon_{ijk}A_jB_k\) with \(A_j\) replaced by \(\partial_j\).
+   **Why:** נוסחת המכפלה הווקטורית \(\epsilon_{ijk}A_jB_k\) כש-\(A_j\) מוחלף ב-\(\partial_j\).
 
-303. **Q:** Divergence: intuitive meaning?
-   **A:** Net outflow per unit volume: a source (\(\gt 0\)) or a sink (\(\lt 0\))
+303. **Q:** דיברגנץ: משמעות אינטואיטיבית?
+   **A:** זרימה נטו החוצה ליחידת נפח: מקור אם הדיברגנץ \(\gt 0\), בור אם הוא \(\lt 0\)
 
-304. **Q:** Curl: intuitive meaning?
-   **A:** Swirl: a small paddle wheel would spin, with its axis along the curl (right-hand rule)
+304. **Q:** רוטור: משמעות אינטואיטיבית?
+   **A:** מערבולת: גלגל משוטים קטן היה מסתובב, וצירו בכיוון הרוטור (כלל יד ימין)
 
-305. **Q:** Source-free (חסר-מקורות) field?
-   **A:** \(\vec\nabla\cdot\vec F = 0\) everywhere
+305. **Q:** שדה חסר-מקורות (source-free)?
+   **A:** \(\vec\nabla\cdot\vec F = 0\) בכל מקום
 
-306. **Q:** Irrotational (לא-סיבובי) field?
-   **A:** \(\vec\nabla\times\vec F = \vec 0\) everywhere
+306. **Q:** שדה לא-סיבובי (irrotational)?
+   **A:** \(\vec\nabla\times\vec F = \vec 0\) בכל מקום
 
-307. **Q:** A field pointing straight away from the origin, like \(\vec r\): divergence or curl?
-   **A:** Divergence, no curl
-   **Why:** It spreads out from a source but doesn't swirl: \(\vec\nabla\cdot\vec r = 3\), \(\vec\nabla\times\vec r = \vec 0\).
+307. **Q:** שדה שמצביע ישר החוצה מהראשית, כמו \(\vec r\): דיברגנץ או רוטור?
+   **A:** דיברגנץ, בלי רוטור
+   **Why:** הוא מתפשט החוצה ממקור אבל לא מסתחרר: \(\vec\nabla\cdot\vec r = 3\), \(\vec\nabla\times\vec r = \vec 0\).
 
-308. **Q:** A field circling the \(z\)-axis, like \((-y, x, 0)\): divergence or curl?
-   **A:** Curl, no divergence
-   **Why:** It swirls but nothing spreads out: curl \(= 2\hat z\), divergence 0.
+308. **Q:** שדה שמקיף את ציר ה-\(z\), כמו \((-y, x, 0)\): דיברגנץ או רוטור?
+   **A:** רוטור, בלי דיברגנץ
+   **Why:** הוא מסתחרר אבל שום דבר לא מתפשט החוצה: הרוטור \(= 2\hat z\), הדיברגנץ 0.
 
-309. **Q:** Conservative field (שדה משמר), the notes' sign convention?
+309. **Q:** שדה משמר (conservative field): מוסכמת הסימן של ההרצאות?
    **A:** \(\vec F = -\vec\nabla\phi\)
-   **Why:** \(\phi\) is the scalar potential (פוטנציאל סקלרי). Note the minus.
+   **Why:** \(\phi\) הוא הפוטנציאל הסקלרי (scalar potential). שים לב למינוס.
 
-310. **Q:** Is every conservative field irrotational?
-   **A:** Yes: \(\vec\nabla\times\vec\nabla\phi = 0\)
-   **Why:** \(\partial_j\partial_k\phi\) is symmetric in \(j,k\) and \(\epsilon_{ijk}\) is antisymmetric, so the sum is 0.
+310. **Q:** האם כל שדה משמר הוא לא-סיבובי?
+   **A:** כן: \(\vec\nabla\times\vec\nabla\phi = 0\)
+   **Why:** \(\partial_j\partial_k\phi\) סימטרי ב-\(j,k\), ו-\(\epsilon_{ijk}\) אנטי-סימטרי, ולכן הסכום הוא 0.
 
-311. **Q:** Vector potential (פוטנציאל וקטורי)?
-   **A:** A field \(\vec A\) with \(\vec F = \vec\nabla\times\vec A\)
+311. **Q:** פוטנציאל וקטורי (vector potential)?
+   **A:** שדה \(\vec A\) שמקיים \(\vec F = \vec\nabla\times\vec A\)
 
-312. **Q:** If \(\vec F = \vec\nabla\times\vec A\), then?
-   **A:** \(\vec F\) is source-free: \(\vec\nabla\cdot(\vec\nabla\times\vec A) = 0\)
-   **Why:** Same symmetric × antisymmetric argument.
+312. **Q:** אם \(\vec F = \vec\nabla\times\vec A\), אז?
+   **A:** \(\vec F\) חסר-מקורות: \(\vec\nabla\cdot(\vec\nabla\times\vec A) = 0\)
+   **Why:** אותו טיעון של סימטרי כפול אנטי-סימטרי.
 
-313. **Q:** Line integral (אינטגרל מסלולי) of \(\vec F\) along \(C\)?
+313. **Q:** אינטגרל מסלולי (line integral) של \(\vec F\) לאורך \(C\)?
    **A:** \(\displaystyle\int_C\vec F\cdot d\vec r\)
-   **Why:** For a force: the work done along the path.
+   **Why:** עבור כוח: העבודה שנעשית לאורך המסלול.
 
-314. **Q:** Computing a line integral with a parameter \(t\)?
+314. **Q:** חישוב אינטגרל מסלולי בעזרת פרמטר \(t\)?
    **A:** \(\displaystyle\int_{t_i}^{t_f}\vec F(\vec r(t))\cdot\frac{d\vec r}{dt}\,dt\)
-   **Why:** Substitute \(d\vec r = \frac{d\vec r}{dt}\,dt\): it becomes an ordinary integral over \(t\).
+   **Why:** מציבים \(d\vec r = \frac{d\vec r}{dt}\,dt\): מקבלים אינטגרל רגיל לפי \(t\).
 
-315. **Q:** Does the line integral depend on the parametrization?
-   **A:** No (as long as the direction along the curve is the same)
+315. **Q:** האם האינטגרל המסלולי תלוי בפרמטריזציה?
+   **A:** לא (כל עוד הכיוון לאורך העקום זהה)
    **Why:** \(\frac{d\vec r}{dT}dT = \frac{d\vec r}{dt}dt\).
 
-316. **Q:** Line integral of a conservative field \(\vec F = -\vec\nabla\phi\) from \(\vec r_i\) to \(\vec r_f\)?
+316. **Q:** אינטגרל מסלולי של שדה משמר \(\vec F = -\vec\nabla\phi\) מ-\(\vec r_i\) ל-\(\vec r_f\)?
    **A:** \(-\left(\phi(\vec r_f) - \phi(\vec r_i)\right)\)
-   **Why:** Depends only on the end points, not the path.
+   **Why:** תלוי רק בנקודות הקצה, לא במסלול.
 
-317. **Q:** Closed-loop integral of a conservative field?
+317. **Q:** אינטגרל של שדה משמר לאורך מסלול סגור?
    **A:** 0
-   **Why:** The start and end points are the same, so \(\phi(\vec r_f) - \phi(\vec r_i) = 0\).
+   **Why:** נקודת ההתחלה ונקודת הסוף זהות, ולכן \(\phi(\vec r_f) - \phi(\vec r_i) = 0\).
 
-318. **Q:** Finding \(\phi\) from \(\vec\nabla\phi\), step 1?
-   **A:** Integrate \(\partial_x\phi\) over \(x\); the "constant" is a function \(C(y,z)\)
+318. **Q:** מציאת \(\phi\) מתוך \(\vec\nabla\phi\), שלב 1?
+   **A:** מבצעים אינטגרציה של \(\partial_x\phi\) לפי \(x\); ה"קבוע" הוא פונקציה \(C(y,z)\)
 
-319. **Q:** Finding \(\phi\) from \(\vec\nabla\phi\), step 2?
-   **A:** Differentiate with respect to \(y\), match \(\partial_y\phi\), and solve for \(C(y,z)\) up to \(C(z)\)
+319. **Q:** מציאת \(\phi\) מתוך \(\vec\nabla\phi\), שלב 2?
+   **A:** גוזרים לפי \(y\), משווים ל-\(\partial_y\phi\), ופותרים עבור \(C(y,z)\) עד כדי \(C(z)\)
 
-320. **Q:** Finding \(\phi\) from \(\vec\nabla\phi\), step 3?
-   **A:** Match \(\partial_z\phi\) to find \(C(z)\), then check by taking the gradient
+320. **Q:** מציאת \(\phi\) מתוך \(\vec\nabla\phi\), שלב 3?
+   **A:** משווים ל-\(\partial_z\phi\) כדי למצוא את \(C(z)\), ואז בודקים על ידי חישוב הגרדיאנט
 
-321. **Q:** Area element on a surface \(z = f(x,y)\)?
+321. **Q:** אלמנט שטח על משטח \(z = f(x,y)\)?
    **A:** \(dS = \sqrt{1 + f_x^2 + f_y^2}\;dx\,dy\)
-   **Why:** \(dx\,dy\) is the projection: \(dS\cos\alpha\), with \(\cos\alpha = \hat n\cdot\hat z\).
+   **Why:** \(dx\,dy\) הוא ההיטל: \(dS\cos\alpha\), עם \(\cos\alpha = \hat n\cdot\hat z\).
 
-322. **Q:** Unit normal to the surface \(z = f(x,y)\) (pointing up)?
+322. **Q:** וקטור יחידה נורמלי למשטח \(z = f(x,y)\) (כלפי מעלה)?
    **A:** \(\hat n = \dfrac{(-f_x,\ -f_y,\ 1)}{\sqrt{1 + f_x^2 + f_y^2}}\)
-   **Why:** It is the gradient of \(z - f(x,y)\), which is perpendicular to the level surface \(z - f = 0\), divided by its length.
+   **Why:** זה הגרדיאנט של \(z - f(x,y)\), שניצב למשטח הרמה \(z - f = 0\), מחולק באורכו.
 
-323. **Q:** Flux (שטף) of \(\vec F\) through \(S\)?
+323. **Q:** שטף (flux) של \(\vec F\) דרך \(S\)?
    **A:** \(\displaystyle\iint_S\vec F\cdot\hat n\,dS\)
-   **Why:** You must choose which way \(\hat n\) points (for a closed surface: usually outward).
+   **Why:** צריך לבחור לאיזה כיוון \(\hat n\) מצביע (עבור משטח סגור: בדרך כלל החוצה).
 
-324. **Q:** Flux through a sphere of radius \(R\) when \(\vec F\cdot\hat n\) is the same everywhere on it?
+324. **Q:** שטף דרך ספרה ברדיוס \(R\) כאשר \(\vec F\cdot\hat n\) זהה בכל נקודה עליה?
    **A:** \((\vec F\cdot\hat n)\times4\pi R^2\)
-   **Why:** A constant integrand: multiply by the area.
+   **Why:** האינטגרנד קבוע: כופלים בשטח.
 
-325. **Q:** Circulation (סירקולציה) of \(\vec F\) around a closed curve \(C\)?
+325. **Q:** סירקולציה (circulation) של \(\vec F\) סביב עקום סגור \(C\)?
    **A:** \(\Gamma_C = \displaystyle\oint_C\vec F\cdot d\vec r\)
 
-326. **Q:** Curl as a limit?
+326. **Q:** רוטור כגבול?
    **A:** \((\vec\nabla\times\vec F)\cdot\hat n = \displaystyle\lim_{A\to0}\frac{\Gamma_C}{A}\)
-   **Why:** Circulation per unit area of a tiny loop perpendicular to \(\hat n\).
+   **Why:** הסירקולציה ליחידת שטח של לולאה זעירה שניצבת ל-\(\hat n\).
 
-327. **Q:** Stokes' theorem (משפט סטוקס)?
+327. **Q:** משפט סטוקס (Stokes' theorem)?
    **A:** \(\displaystyle\oint_C\vec F\cdot d\vec r = \iint_S(\vec\nabla\times\vec F)\cdot\hat n\,dS\)
-   **Why:** \(S\) is any surface whose boundary is \(C\).
+   **Why:** \(S\) הוא משטח כלשהו שהשפה שלו היא \(C\).
 
-328. **Q:** Stokes: how are the direction of \(C\) and \(\hat n\) related?
-   **A:** By the right-hand rule
-   **Why:** Fingers along \(C\), thumb along \(\hat n\).
+328. **Q:** סטוקס: איך קשורים הכיוון של \(C\) והכיוון של \(\hat n\)?
+   **A:** לפי כלל יד ימין
+   **Why:** האצבעות לאורך \(C\), האגודל לאורך \(\hat n\).
 
-329. **Q:** Stokes: does it matter which surface you pick?
-   **A:** No, any surface bounded by \(C\) gives the same flux of the curl
-   **Why:** Example in the notes: a disk and a dome both give \(-2\pi a^2\) for \(\vec F = (y, -x, z)\).
+329. **Q:** סטוקס: האם משנה איזה משטח בוחרים?
+   **A:** לא, כל משטח שהשפה שלו היא \(C\) נותן אותו שטף של הרוטור
+   **Why:** דוגמה מההרצאות: דיסקה וכיפה נותנות שתיהן \(-2\pi a^2\) עבור \(\vec F = (y, -x, z)\).
 
-330. **Q:** Green's theorem (משפט גרין)?
-   **A:** \(\displaystyle\oint_C\vec F\cdot d\vec r = \iint_S\left(\partial_xF_y - \partial_yF_x\right)dS\), \(C\) counterclockwise
-   **Why:** Stokes' theorem in the plane.
+330. **Q:** משפט גרין (Green's theorem)?
+   **A:** \(\displaystyle\oint_C\vec F\cdot d\vec r = \iint_S\left(\partial_xF_y - \partial_yF_x\right)dS\), כאשר \(C\) מכוון נגד כיוון השעון
+   **Why:** משפט סטוקס במישור.
 
-331. **Q:** For a smooth field, \(\vec F = -\vec\nabla\phi\) is equivalent to which condition on the curl?
+331. **Q:** עבור שדה חלק, \(\vec F = -\vec\nabla\phi\) שקול לאיזה תנאי על הרוטור?
    **A:** \(\vec\nabla\times\vec F = \vec 0\)
-   **Why:** Curl-free implies conservative via Stokes' theorem.
+   **Why:** רוטור אפס גורר שהשדה משמר, לפי משפט סטוקס.
 
-332. **Q:** For a smooth field, \(\vec F = -\vec\nabla\phi\) is equivalent to which condition on closed loops?
-   **A:** \(\oint_C\vec F\cdot d\vec r = 0\) for every closed loop \(C\)
+332. **Q:** עבור שדה חלק, \(\vec F = -\vec\nabla\phi\) שקול לאיזה תנאי על מסלולים סגורים?
+   **A:** \(\oint_C\vec F\cdot d\vec r = 0\) לכל מסלול סגור \(C\)
 
-333. **Q:** For a smooth field, \(\vec F = -\vec\nabla\phi\) is equivalent to which condition on paths?
-   **A:** \(\int\vec F\cdot d\vec r\) depends only on the end points, not the path
-   **Why:** Two paths with the same ends form a closed loop, whose integral is 0.
+333. **Q:** עבור שדה חלק, \(\vec F = -\vec\nabla\phi\) שקול לאיזה תנאי על מסלולים?
+   **A:** \(\int\vec F\cdot d\vec r\) תלוי רק בנקודות הקצה, לא במסלול
+   **Why:** שני מסלולים עם אותן נקודות קצה יוצרים יחד מסלול סגור, שהאינטגרל עליו הוא 0.
 
-334. **Q:** When can "curl = 0" fail to make the field conservative?
-   **A:** When \(\vec F\) isn't smooth somewhere inside the region a loop surrounds
-   **Why:** Stokes needs continuous derivatives on the whole surface.
+334. **Q:** מתי רוטור אפס עלול לא לגרור שהשדה משמר?
+   **A:** כאשר \(\vec F\) אינו חלק באיזושהי נקודה בתוך האזור שהלולאה מקיפה
+   **Why:** משפט סטוקס דורש נגזרות רציפות על כל המשטח.
 
-335. **Q:** \(\vec F = \dfrac{(-y, x, 0)}{x^2+y^2}\): curl, and \(\oint\) around the \(z\)-axis?
-   **A:** Curl 0 (off the axis), but \(\oint = 2\pi\)
-   **Why:** The field blows up on the \(z\)-axis, so Stokes doesn't apply there.
+335. **Q:** \(\vec F = \dfrac{(-y, x, 0)}{x^2+y^2}\): הרוטור, ו-\(\oint\) סביב ציר ה-\(z\)?
+   **A:** הרוטור 0 (מחוץ לציר), אבל \(\oint = 2\pi\)
+   **Why:** השדה מתבדר על ציר ה-\(z\), ולכן משפט סטוקס לא חל שם.
 
-336. **Q:** Gauss's (divergence) theorem (משפט גאוס)?
+336. **Q:** משפט גאוס, או משפט הדיברגנץ (divergence theorem)?
    **A:** \(\displaystyle\oint_S\vec F\cdot\hat n\,dS = \iiint_V\vec\nabla\cdot\vec F\,dV\)
-   **Why:** \(S\) is the closed surface of \(V\); \(\hat n\) points outward.
+   **Why:** \(S\) הוא המשטח הסגור שתוחם את \(V\); \(\hat n\) מצביע החוצה.
 
-337. **Q:** Gauss's theorem: intuitive meaning?
-   **A:** Sources inside a volume produce the flux that leaves it
+337. **Q:** משפט גאוס: המשמעות האינטואיטיבית?
+   **A:** מקורות בתוך נפח יוצרים את השטף שיוצא ממנו
 
-338. **Q:** Gravity field and mass density: the divergence equation?
+338. **Q:** שדה הכבידה וצפיפות המסה: משוואת הדיברגנץ?
    **A:** \(\vec\nabla\cdot\vec g = -4\pi G\rho\)
-   **Why:** The minus: gravity points toward the mass, not away.
+   **Why:** המינוס: הכבידה מצביעה לכיוון המסה, לא הרחק ממנה.
 
-339. **Q:** Gauss's theorem for a point mass \(M\): \(\vec g = \;?\)
+339. **Q:** משפט גאוס למסה נקודתית \(M\): \(\vec g = \;?\)
    **A:** \(\vec g = -\dfrac{GM}{r^2}\hat r\)
-   **Why:** Sphere of radius \(r\): \(4\pi r^2g(r) = -4\pi GM\).
+   **Why:** ספרה ברדיוס \(r\): \(4\pi r^2g(r) = -4\pi GM\).
 
-340. **Q:** Maxwell: which equation says there are no magnetic charges?
+340. **Q:** מקסוול: איזו משוואה אומרת שאין מטענים מגנטיים?
    **A:** \(\vec\nabla\cdot\vec B = 0\)
-   **Why:** No sources of \(\vec B\).
+   **Why:** אין מקורות ל-\(\vec B\).
 
-341. **Q:** What does \(\displaystyle\int_C f\,dx + g\,dy + h\,dz\) mean?
-   **A:** The line integral \(\displaystyle\int_C\vec A\cdot d\vec r\) with \(\vec A = (f, g, h)\)
-   **Why:** \(d\vec r = (dx, dy, dz)\), so \(\vec A\cdot d\vec r = f\,dx + g\,dy + h\,dz\).
+341. **Q:** מה פירוש \(\displaystyle\int_C f\,dx + g\,dy + h\,dz\)?
+   **A:** האינטגרל המסלולי \(\displaystyle\int_C\vec A\cdot d\vec r\) עם \(\vec A = (f, g, h)\)
+   **Why:** \(d\vec r = (dx, dy, dz)\), ולכן \(\vec A\cdot d\vec r = f\,dx + g\,dy + h\,dz\).
 
-342. **Q:** What does \(\displaystyle\iint_S f\,dy\,dz + g\,dz\,dx + h\,dx\,dy\) mean?
-   **A:** The flux \(\displaystyle\iint_S\vec A\cdot\hat n\,dS\) with \(\vec A = (f, g, h)\)
-   **Why:** \(\hat n\,dS = (dy\,dz,\ dz\,dx,\ dx\,dy)\): each pair is the area of the surface piece projected on a coordinate plane.
+342. **Q:** מה פירוש \(\displaystyle\iint_S f\,dy\,dz + g\,dz\,dx + h\,dx\,dy\)?
+   **A:** השטף \(\displaystyle\iint_S\vec A\cdot\hat n\,dS\) עם \(\vec A = (f, g, h)\)
+   **Why:** \(\hat n\,dS = (dy\,dz,\ dz\,dx,\ dx\,dy)\): כל זוג הוא השטח של חתיכת המשטח בהיטל על אחד ממישורי הקואורדינטות.
 
-343. **Q:** Surface given by parameters, \(\vec r(u, v)\): \(\hat n\,dS = \;?\)
+343. **Q:** משטח שנתון בעזרת פרמטרים, \(\vec r(u, v)\): \(\hat n\,dS = \;?\)
    **A:** \(\dfrac{\partial\vec r}{\partial u}\times\dfrac{\partial\vec r}{\partial v}\,du\,dv\)
-   **Why:** The two partial derivatives are the sides of a tiny parallelogram on the surface. Their cross product is its area times its normal (swap \(u, v\) to flip the normal).
+   **Why:** שתי הנגזרות החלקיות הן הצלעות של מקבילית זעירה על המשטח. המכפלה הווקטורית שלהן היא השטח שלה כפול הנורמל שלה (החלפת הסדר של \(u, v\) הופכת את הנורמל).
 
-344. **Q:** Surface \(F(x, y, z) = 0\) (where \(\partial F/\partial z \neq 0\)): \(\hat n\,dS = \;?\)
+344. **Q:** משטח \(F(x, y, z) = 0\), כאשר \(\partial F/\partial z \neq 0\): \(\hat n\,dS = \;?\)
    **A:** \(\dfrac{\vec\nabla F}{\partial F/\partial z}\,dx\,dy\)
-   **Why:** \(\vec\nabla F\) is perpendicular to the surface, and dividing by \(\partial F/\partial z\) makes the \(z\)-part 1, so this normal points up. For \(F = z - f(x, y)\) it gives \((-f_x, -f_y, 1)\,dx\,dy\).
+   **Why:** \(\vec\nabla F\) ניצב למשטח, והחלוקה ב-\(\partial F/\partial z\) הופכת את רכיב ה-\(z\) ל-1, ולכן הנורמל הזה מצביע למעלה. עבור \(F = z - f(x, y)\) מקבלים \((-f_x, -f_y, 1)\,dx\,dy\).
 
 ## L11 Rotations and tensors
 
-345. **Q:** Matrix element \(M_{ij}\)?
-   **A:** Row \(i\), column \(j\)
+345. **Q:** איבר מטריצה \(M_{ij}\)?
+   **A:** שורה \(i\), עמודה \(j\)
 
-346. **Q:** Transpose (שיחלוף)?
+346. **Q:** שיחלוף (transpose)?
    **A:** \((M^T)_{ij} = M_{ji}\)
-   **Why:** Rows become columns.
+   **Why:** השורות הופכות לעמודות.
 
-347. **Q:** Matrix product in index notation?
+347. **Q:** כפל מטריצות בכתיב אינדקסים?
    **A:** \(C_{ik} = A_{ij}B_{jk}\)
-   **Why:** An \(m\times n\) times an \(n\times\ell\) gives \(m\times\ell\).
+   **Why:** מטריצה \(m\times n\) כפול מטריצה \(n\times\ell\) נותנת מטריצה \(m\times\ell\).
 
-348. **Q:** Is \(AB = BA\) for matrices?
-   **A:** Not in general
-   **Why:** Example: rotating about \(x\) and then about \(y\) is not the same as \(y\) and then \(x\).
+348. **Q:** האם \(AB = BA\) עבור מטריצות?
+   **A:** לא באופן כללי
+   **Why:** דוגמה: סיבוב סביב \(x\) ואחריו סביב \(y\) אינו זהה לסיבוב סביב \(y\) ואחריו סביב \(x\).
 
 349. **Q:** \((AB)^T = \;?\)
    **A:** \(B^TA^T\)
-   **Why:** The order reverses.
+   **Why:** הסדר מתהפך.
 
-350. **Q:** Identity matrix in index notation?
+350. **Q:** מטריצת היחידה בכתיב אינדקסים?
    **A:** \(\delta_{ij}\)
-   **Why:** \(\delta_{ij}v_j = v_i\): it leaves every vector unchanged.
+   **Why:** \(\delta_{ij}v_j = v_i\): היא משאירה כל וקטור ללא שינוי.
 
-351. **Q:** When does \(M^{-1}\) exist?
-   **A:** If and only if \(\det M \ne 0\)
-   **Why:** The formula for the inverse divides by \(\det M\).
+351. **Q:** מתי \(M^{-1}\) קיימת?
+   **A:** אם ורק אם \(\det M \ne 0\)
+   **Why:** הנוסחה להופכית מחלקת ב-\(\det M\).
 
-352. **Q:** \(2\times2\) determinant?
+352. **Q:** דטרמיננטה של מטריצה \(2\times2\)?
    **A:** \(M_{11}M_{22} - M_{12}M_{21}\)
-   **Why:** The product of the main diagonal minus the product of the other diagonal.
+   **Why:** מכפלת האלכסון הראשי פחות מכפלת האלכסון השני.
 
-353. **Q:** Inverse of a \(2\times2\) matrix?
+353. **Q:** ההופכית של מטריצה \(2\times2\)?
    **A:** \(\dfrac{1}{\det M}\begin{pmatrix}M_{22} & -M_{12}\\ -M_{21} & M_{11}\end{pmatrix}\)
-   **Why:** Swap the diagonal, negate the off-diagonal, divide by det.
+   **Why:** מחליפים בין שני איברי האלכסון הראשי, הופכים את הסימן של האיברים שמחוץ לאלכסון, ומחלקים בדטרמיננטה.
 
-354. **Q:** General inverse (cofactors)?
+354. **Q:** הופכית כללית (קופקטורים, כלומר מינורים עם סימן)?
    **A:** \((M^{-1})_{ij} = \dfrac{(-1)^{i+j}\det\tilde M_{ji}}{\det M}\)
-   **Why:** \(\tilde M_{ji}\): delete row \(j\) and column \(i\). Note the swapped indices.
+   **Why:** \(\tilde M_{ji}\): מוחקים את שורה \(j\) ואת עמודה \(i\). שים לב לאינדקסים המוחלפים.
 
-355. **Q:** Orthogonal matrix (אורתוגונלית)?
+355. **Q:** מטריצה אורתוגונלית (orthogonal matrix)?
    **A:** \(M^T = M^{-1}\)
-   **Why:** Equivalently \(M^TM = I\): its columns are orthonormal vectors.
+   **Why:** באופן שקול \(M^TM = I\): העמודות שלה הן וקטורים אורתונורמליים.
 
-356. **Q:** Dot product written with matrices?
+356. **Q:** מכפלה סקלרית בכתיב מטריצות?
    **A:** \(\vec u\cdot\vec v = \vec u^{\,T}\vec v\)
-   **Why:** A row vector times a column vector.
+   **Why:** וקטור שורה כפול וקטור עמודה.
 
-357. **Q:** Matrix times vector in index notation?
+357. **Q:** מטריצה כפול וקטור בכתיב אינדקסים?
    **A:** \(w_i = M_{ij}v_j\)
-   **Why:** The repeated \(j\) is summed; the free index \(i\) labels the component of the result.
+   **Why:** סוכמים על האינדקס החוזר \(j\); האינדקס החופשי \(i\) מציין את הרכיב של התוצאה.
 
-358. **Q:** Active vs passive rotation?
-   **A:** Active: rotate the contents of space. Passive: rotate the axes.
-   **Why:** A passive rotation by \(\theta\) changes the components like an active rotation by \(-\theta\).
+358. **Q:** סיבוב אקטיבי לעומת סיבוב פסיבי?
+   **A:** אקטיבי: מסובבים את מה שנמצא במרחב. פסיבי: מסובבים את הצירים.
+   **Why:** סיבוב פסיבי בזווית \(\theta\) משנה את הרכיבים כמו סיבוב אקטיבי בזווית \(-\theta\).
 
-359. **Q:** 2D rotation matrix \(R(\theta)\) (active, counterclockwise)?
+359. **Q:** מטריצת הסיבוב \(R(\theta)\) בדו-ממד (אקטיבי, נגד כיוון השעון)?
    **A:** \(\begin{pmatrix}\cos\theta & -\sin\theta\\ \sin\theta & \cos\theta\end{pmatrix}\)
-   **Why:** From \(v_x' = v\cos(\alpha + \theta)\), \(v_y' = v\sin(\alpha + \theta)\).
+   **Why:** נובעת מ-\(v_x' = v\cos(\alpha + \theta)\) ומ-\(v_y' = v\sin(\alpha + \theta)\).
 
-360. **Q:** Clockwise rotation by \(\theta\) in terms of \(R(\theta)\)?
+360. **Q:** סיבוב עם כיוון השעון בזווית \(\theta\), בעזרת \(R(\theta)\)?
    **A:** \(R(-\theta) = R^T(\theta)\)
-   **Why:** \(\cos\) is even and \(\sin\) is odd, so \(\theta \to -\theta\) just swaps the two off-diagonal entries.
+   **Why:** \(\cos\) זוגית ו-\(\sin\) אי-זוגית, ולכן \(\theta \to -\theta\) רק מחליף בין שני האיברים שמחוץ לאלכסון.
 
-361. **Q:** Rotation matrices: \(R^T = \;?\)
-   **A:** \(R^{-1}\) (they're orthogonal)
-   **Why:** Undoing a rotation by \(\theta\) is a rotation by \(-\theta\), and that is \(R^T\).
+361. **Q:** מטריצות סיבוב: \(R^T = \;?\)
+   **A:** \(R^{-1}\) (הן אורתוגונליות)
+   **Why:** ביטול של סיבוב בזווית \(\theta\) הוא סיבוב בזווית \(-\theta\), וזה \(R^T\).
 
-362. **Q:** Why don't rotations change dot products and lengths?
+362. **Q:** למה סיבובים לא משנים מכפלות סקלריות ואורכים?
    **A:** \(\vec u'\cdot\vec v' = \vec u^{\,T}R^TR\,\vec v = \vec u\cdot\vec v\)
-   **Why:** Because \(R^TR = I\).
+   **Why:** כי \(R^TR = I\).
 
-363. **Q:** Do 2D rotations commute?
-   **A:** Yes: \(R(\theta_1)R(\theta_2) = R(\theta_1 + \theta_2)\)
-   **Why:** Angles about the same axis simply add, in either order.
+363. **Q:** האם סיבובים בדו-ממד מתחלפים?
+   **A:** כן: \(R(\theta_1)R(\theta_2) = R(\theta_1 + \theta_2)\)
+   **Why:** זוויות סביב אותו ציר פשוט מתחברות, בכל סדר.
 
-364. **Q:** Passive rotation of the axes by \(\theta\): new components of a fixed vector?
+364. **Q:** סיבוב פסיבי של הצירים בזווית \(\theta\): מה הרכיבים החדשים של וקטור קבוע?
    **A:** \(\vec v' = R^T(\theta)\,\vec v\)
-   **Why:** Same as actively rotating the vector by \(-\theta\).
+   **Why:** כמו סיבוב אקטיבי של הווקטור בזווית \(-\theta\).
 
-365. **Q:** 3D rotation about \(\hat z\), \(R_z(\theta)\)?
+365. **Q:** סיבוב בתלת-ממד סביב \(\hat z\), \(R_z(\theta)\)?
    **A:** \(\begin{pmatrix}\cos\theta & -\sin\theta & 0\\ \sin\theta & \cos\theta & 0\\ 0 & 0 & 1\end{pmatrix}\)
-   **Why:** Positive \(\theta\): right-hand rule about the axis.
+   **Why:** \(\theta\) חיובית: כלל יד ימין סביב הציר.
 
-366. **Q:** 3D rotation about \(\hat x\), \(R_x(\theta)\)?
+366. **Q:** סיבוב בתלת-ממד סביב \(\hat x\), \(R_x(\theta)\)?
    **A:** \(\begin{pmatrix}1 & 0 & 0\\ 0 & \cos\theta & -\sin\theta\\ 0 & \sin\theta & \cos\theta\end{pmatrix}\)
-   **Why:** Cyclic: \(x\to y\to z\) becomes \(y\to z\to x\).
+   **Why:** מחזורי: \(x\to y\to z\) הופך ל-\(y\to z\to x\).
 
-367. **Q:** 3D rotation about \(\hat y\), \(R_y(\theta)\)?
+367. **Q:** סיבוב בתלת-ממד סביב \(\hat y\), \(R_y(\theta)\)?
    **A:** \(\begin{pmatrix}\cos\theta & 0 & \sin\theta\\ 0 & 1 & 0\\ -\sin\theta & 0 & \cos\theta\end{pmatrix}\)
-   **Why:** The minus is in the bottom-left: it rotates \(\hat z\) toward \(\hat x\).
+   **Why:** המינוס נמצא בפינה השמאלית התחתונה: הסיבוב מזיז את \(\hat z\) לכיוון \(\hat x\).
 
-368. **Q:** Do 3D rotations about different axes commute?
-   **A:** Not in general; they do to first order for small angles
-   **Why:** Try it with a book: \(90^\circ\) about \(x\) and then \(z\) ends differently from \(z\) and then \(x\).
+368. **Q:** האם סיבובים בתלת-ממד סביב צירים שונים מתחלפים?
+   **A:** לא באופן כללי; בזוויות קטנות הם מתחלפים בסדר ראשון
+   **Why:** נסה עם ספר: סיבוב ב-\(90^\circ\) סביב \(x\) ואחריו סביב \(z\) מביא למצב שונה מאשר סביב \(z\) ואחריו סביב \(x\).
 
-369. **Q:** Scalar, defined by rotations?
-   **A:** Unchanged under rotation of the axes: \(s' = s\)
-   **Why:** Examples: the length of a vector, a dot product.
+369. **Q:** סקלר, בהגדרה דרך סיבובים?
+   **A:** לא משתנה בסיבוב של הצירים: \(s' = s\)
+   **Why:** דוגמאות: האורך של וקטור, מכפלה סקלרית.
 
-370. **Q:** Vector, defined by rotations?
-   **A:** Components transform as \(v_i' = R^T_{ij}v_j\)
-   **Why:** \(R\) is the rotation of the axes (a passive rotation), as in the notes.
+370. **Q:** וקטור, בהגדרה דרך סיבובים?
+   **A:** הרכיבים שלו משתנים לפי \(v_i' = R^T_{ij}v_j\)
+   **Why:** \(R\) הוא הסיבוב של הצירים (סיבוב פסיבי), כמו בהרצאות.
 
-371. **Q:** Rank-2 tensor, defined by rotations?
-   **A:** \(T_{ij}' = R^T_{i\ell}R^T_{jm}T_{\ell m}\), i.e. \(T' = R^TTR\)
-   **Why:** Each index transforms like a vector index.
+371. **Q:** טנזור מדרגה 2, בהגדרה דרך סיבובים?
+   **A:** \(T_{ij}' = R^T_{i\ell}R^T_{jm}T_{\ell m}\), כלומר \(T' = R^TTR\)
+   **Why:** כל אינדקס משתנה כמו אינדקס של וקטור.
 
-372. **Q:** Tensor product (מכפלה טנזורית) \(\vec v\otimes\vec w\)?
-   **A:** The rank-2 tensor \(T_{ij} = v_iw_j\)
-   **Why:** As a matrix: \(\vec v\,\vec w^{\,T}\).
+372. **Q:** מכפלה טנזורית (tensor product) \(\vec v\otimes\vec w\)?
+   **A:** הטנזור מדרגה 2 \(T_{ij} = v_iw_j\)
+   **Why:** כמטריצה: \(\vec v\,\vec w^{\,T}\).
 
-373. **Q:** Rank of a product of tensors?
-   **A:** The number of free indices left over
-   **Why:** Example: \(I_{ij}\omega_j\) has one free index, so it's a vector.
+373. **Q:** מה הדרגה של מכפלת טנזורים?
+   **A:** מספר האינדקסים החופשיים שנשארים
+   **Why:** דוגמה: ל-\(I_{ij}\omega_j\) יש אינדקס חופשי אחד, ולכן הוא וקטור.
 
-374. **Q:** Inertia tensor (טנזור האינרציה)?
+374. **Q:** טנזור האינרציה (inertia tensor)?
    **A:** \(I_{ij} = \displaystyle\iiint\left(\delta_{ij}x_kx_k - x_ix_j\right)\rho\,dV\)
-   **Why:** Positions measured from the center of mass or the fixed point.
+   **Why:** המיקומים נמדדים ממרכז המסה או מהנקודה הקבועה.
 
-375. **Q:** Angular momentum and kinetic energy from the inertia tensor?
+375. **Q:** תנע זוויתי ואנרגיה קינטית מתוך טנזור האינרציה?
    **A:** \(L_i = I_{ij}\omega_j,\quad E_K = \tfrac12 I_{ij}\omega_i\omega_j\)
 
-376. **Q:** Are \(\vec L\) and \(\vec\omega\) always parallel?
-   **A:** No, only for rotation about a principal axis
-   **Why:** \(L_i = I_{ij}\omega_j\) is a matrix acting on \(\vec\omega\); the direction is kept only for an eigenvector.
+376. **Q:** האם \(\vec L\) ו-\(\vec\omega\) תמיד מקבילים?
+   **A:** לא, רק בסיבוב סביב ציר ראשי
+   **Why:** \(L_i = I_{ij}\omega_j\): מטריצה שפועלת על \(\vec\omega\); הכיוון נשמר רק עבור וקטור עצמי.
 
-377. **Q:** Principal axes of a rigid body?
-   **A:** The eigenvector directions of the symmetric matrix \(I_{ij}\); the eigenvalues are the principal moments
+377. **Q:** הצירים הראשיים של גוף קשיח?
+   **A:** כיווני הווקטורים העצמיים של המטריצה הסימטרית \(I_{ij}\); הערכים העצמיים הם המומנטים הראשיים
 
-378. **Q:** Invariant tensor (טנזור אינווריאנטי)?
-   **A:** Its components are the same in every rotated set of axes
+378. **Q:** טנזור אינווריאנטי (invariant tensor)?
+   **A:** הרכיבים שלו זהים בכל מערכת צירים מסובבת
 
-379. **Q:** Are there invariant (nonzero) vectors?
-   **A:** No
-   **Why:** Any nonzero vector's components change under some rotation. So physics laws have no "vector constants".
+379. **Q:** האם קיימים וקטורים אינווריאנטיים (שונים מאפס)?
+   **A:** לא
+   **Why:** הרכיבים של כל וקטור שונה מאפס משתנים בסיבוב כלשהו. לכן בחוקי הפיזיקה אין "קבועים וקטוריים".
 
-380. **Q:** Invariant rank-2 tensors in 2D?
+380. **Q:** טנזורים אינווריאנטיים מדרגה 2 בדו-ממד?
    **A:** \(a\,\delta_{ij} + b\,\epsilon_{ij}\)
-   **Why:** With \(\epsilon_{12} = 1\), \(\epsilon_{21} = -1\).
+   **Why:** עם \(\epsilon_{12} = 1\) ו-\(\epsilon_{21} = -1\).
 
-381. **Q:** Invariant tensors in 3D of rank 2 and rank 3?
-   **A:** \(\delta_{ij}\) and \(\epsilon_{ijk}\) (times constants)
-   **Why:** Higher ranks only as products of these.
+381. **Q:** טנזורים אינווריאנטיים בתלת-ממד מדרגה 2 ומדרגה 3?
+   **A:** \(\delta_{ij}\) ו-\(\epsilon_{ijk}\) (כפול קבועים)
+   **Why:** בדרגות גבוהות יותר: רק מכפלות שלהם.
 
-382. **Q:** Why is \(\vec A\times\vec B\) a vector?
-   **A:** \(\epsilon_{ijk}\) is an invariant rank-3 tensor, so \(\epsilon_{ijk}A_jB_k\) has one free index
+382. **Q:** למה \(\vec A\times\vec B\) הוא וקטור?
+   **A:** \(\epsilon_{ijk}\) הוא טנזור אינווריאנטי מדרגה 3, ולכן ל-\(\epsilon_{ijk}A_jB_k\) יש אינדקס חופשי אחד
