@@ -258,6 +258,8 @@ import calc_nov22; calc_nov22.add(hcard)
 import calc_nov22b; calc_nov22b.add(hcard)
 # ---- Nov 25: series lecture gaps: what diverges means, geometric series from n = 1, harmonic via Cauchy (see calc_nov25.py) ----
 import calc_nov25; calc_nov25.add(hcard)
+# ---- Nov 29: homework sheet 2 techniques: telescoping a_n, bounded differences, ratio-test pitfalls, recursive sequences, inf vs limit, 1^infinity (see calc_nov29.py) ----
+import calc_nov29; calc_nov29.add(hcard)
 
 # ---- Nov 20: not in the course. Neither Landesman's full-semester summary nor Uri Reuven's
 # typed EE summary covers convexity, inflection points or asymptotes (both end at the
