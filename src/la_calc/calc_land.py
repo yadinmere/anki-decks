@@ -27,7 +27,7 @@ def add(H):
         logs = [lambda n: n*math.log(2) - math.log(n), lambda n: math.lgamma(n + 1) - n*math.log(3), lambda n: n*math.log(1.5)]
         rat = [math.exp(L(201) - L(200)) for L in logs]
         return ok(all(r > 1.4 for r in rat) and all(L(400) > L(200) + 50 for L in logs))
-    H(S03, "Ratio test for sequences: ratio limit q > 1?", r'מבחן המנה לסדרות: מה אם \(\left|\frac{a_{n+1}}{a_n}\right| \to q \gt 1\)?',
+    H(S03, "Ratio test for sequences: ratio limit q > 1?", r'מבחן המנה לסדרה שכל איבריה שונים מאפס: מה אם \(\left|\frac{a_{n+1}}{a_n}\right| \to q \gt 1\)?',
       r'\(|a_n| \to \infty\): הסדרה מתבדרת',
       r'מנקודה מסוימת \(|a_{n+1}| \ge r|a_n|\) עבור קבוע \(r \gt 1\), ולכן \(|a_n|\) גדל לפחות כמו \(r^n\). זה נכון גם כאשר \(q = \infty\).',
       check=chk_ratio_big)
@@ -35,7 +35,7 @@ def add(H):
         n = n_
         cases = [(1/n, 0), (sp.Integer(1), 1), (n, sp.oo)]
         return ok(all(sp.limit(a.subs(n, n + 1)/a, n, sp.oo) == 1 and sp.limit(a, n, sp.oo) == L for a, L in cases))
-    H(S03, "Ratio test for sequences: ratio limit exactly 1?", r'מבחן המנה לסדרות: מה אם \(\left|\frac{a_{n+1}}{a_n}\right| \to 1\)?',
+    H(S03, "Ratio test for sequences: ratio limit exactly 1?", r'מבחן המנה לסדרה שכל איבריה שונים מאפס: מה אם \(\left|\frac{a_{n+1}}{a_n}\right| \to 1\)?',
       'המבחן לא מכריע: הסדרה יכולה לשאוף לאפס, למספר אחר או לאינסוף',
       r'דוגמאות שבכולן המנה שואפת ל-\(1\): \(\frac1n \to 0\), \(1 \to 1\), \(n \to \infty\).', check=chk_ratio_one, mistake=True)
     H(S03, "Limit of a quotient of polynomials in n: the method?", r'גבול של מנת פולינומים ב-\(n\): השיטה?',
@@ -68,10 +68,17 @@ def add(H):
       r'אם \(d_n \to \infty\) (לא בהכרח טבעיים): \(\left(1 + \frac{1}{d_n}\right)^{d_n} \to \;?\)', r'\(e\)',
       r'חוסמים אותה בין שתי סדרות עם \([d_n]\) ועם \([d_n] + 1\), ומשתמשים בכלל הסנדוויץ׳.', check=chk_dn)
     def chk_e():
-        return ok(all(2 <= (1 + 1/n)**n < 3 for n in range(1, 3000)) and 2 < math.e < 3
-                  and all(1/math.factorial(k) <= 1/2**(k - 1) for k in range(1, 30)))
+        from fractions import Fraction as Fr
+        a = [Fr(n + 1, n)**n for n in range(1, 400)]                       # a[n-1] = (1 + 1/n)^n
+        part = lambda n: sum(Fr(1, math.factorial(k)) for k in range(n + 1))
+        okk = a[1] == Fr(9, 4) and all(a[i] < a[i + 1] for i in range(len(a) - 1))   # increasing, a_2 = 9/4 > 2
+        okk &= all(a[n - 1] <= part(n) <= 3 - Fr(1, 12) for n in range(1, 60))        # binomial bound and the 3 - 1/12 cap
+        okk &= all(Fr(1, math.factorial(k)) <= Fr(1, 2**(k - 1)) for k in range(1, 30))
+        okk &= all(Fr(1, math.factorial(k)) < Fr(1, 2**(k - 1)) for k in range(3, 30))  # strict from k = 3
+        okk &= Fr(1, 2) + 1 + 1 + sum(Fr(1, 2**(k - 1)) for k in range(4, 200)) + Fr(1, 6) < 3 - Fr(1, 13)
+        return ok(okk and 2 < math.e < 3)
     H(S03, "Between which integers is e, and why?", r'בין אילו מספרים שלמים נמצא \(e\), ולמה?', r'\(2 \lt e \lt 3\)',
-      r'מהבינום \(\left(1 + \frac1n\right)^n \ge 2\), ובעזרת \(\frac{1}{k!} \le \frac{1}{2^{k-1}}\) הסדרה נשארת מתחת ל-\(3\).', check=chk_e)
+      r'הסדרה עולה והאיבר השני שלה הוא \(\frac94\), ולכן הגבול גדול מ-\(2\). מהבינום היא קטנה מ-\(\sum_{k=0}^{n}\frac{1}{k!}\), ומכיוון ש-\(\frac{1}{2^{k-1}} \ge \frac{1}{k!\,}\) עם אי-שוויון ממש מ-\(k = 3\), הסכום אינו עולה על \(3 - \frac{1}{12}\).', check=chk_e)
 
     # ================= 10 Cauchy sequences, limsup =================
     H(S10, "limsup of a sequence that is not bounded above?", r'\(\limsup a_n\) של סדרה שאינה חסומה מלעיל?', r'\(\infty\)',

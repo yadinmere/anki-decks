@@ -187,8 +187,8 @@ def add(H):
                        and all(sp.simplify(sp.diff(o, x).subs(x, -x) - sp.diff(o, x)) == 0 for o in (x**3 + sp.sin(x), x*sp.cos(x)))))
     H(S06, "Darboux's theorem?", 'משפט דרבו?', r"אם \(f\) גזירה ב-\([a,b]\), אז \(f'\) מקבלת כל ערך שבין \(f'(a)\) ל-\(f'(b)\)",
       'לנגזרת יש תכונת ערך הביניים גם כשהיא לא רציפה. לכן לנגזרת אין אי-רציפות מסוג קפיצה.')
-    H(S06, "f continuous at x0 and f'(x) has a limit L as x -> x0?", r"אם \(f\) רציפה ב-\(x_0\) ו-\(\displaystyle\lim_{x\to x_0} f'(x) = L\)?", r"\(f\) גזירה ב-\(x_0\) ו-\(f'(x_0) = L\)",
-      r"לפי לגרנז׳, מנת ההפרשים שווה ל-\(f'(c)\) עבור \(c\) שמתקרב ל-\(x_0\). שימושי לפונקציות מפוצלות.")
+    H(S06, "f continuous at x0 and f'(x) has a limit L as x -> x0?", r"אם \(f\) רציפה ב-\(x_0\), גזירה בכל נקודה אחרת בסביבה שלו, ו-\(\displaystyle\lim_{x\to x_0} f'(x) = L\) (מספר סופי)?", r"\(f\) גזירה ב-\(x_0\) ו-\(f'(x_0) = L\)",
+      r"לפי לגרנז׳ על הקטע שבין \(x_0\) ל-\(x\), מנת ההפרשים שווה ל-\(f'(c)\) עבור \(c\) שמתקרב ל-\(x_0\). זה שימושי לפונקציות מפוצלות.")
     H(S06, "If the limit of f' at x0 doesn't exist, is f not differentiable there?", r"אם \(\displaystyle\lim_{x\to x_0} f'(x)\) לא קיים, האם \(f\) לא גזירה ב-\(x_0\)?", 'לא בהכרח: צריך לבדוק לפי ההגדרה',
       r'דוגמה: \(x^2\sin\frac1x\) גזירה ב-\(0\), למרות שלנגזרת שלה אין שם גבול.', mistake=True)
 
@@ -205,7 +205,9 @@ def add(H):
     H(S08, "Arithmetic of little-o as x -> 0?", r'חשבון של \(o\) קטן כאשר \(x \to 0\)?', r'\(o(x^n) + o(x^n) = o(x^n)\) וגם \(x^m\cdot o(x^n) = o(x^{n+m})\)',
       r'זה סימון למשפחה של פונקציות ולא מספר: לכן \(o(x^n) - o(x^n)\) הוא \(o(x^n)\), ולא אפס.')
     H(S08, "When does the Taylor series of f converge to f(x)?", r'מתי טור טיילור של \(f\) מתכנס ל-\(f(x)\)?', r'בדיוק כאשר השארית \(R_n(x) \to 0\) כאשר \(n \to \infty\)',
-      r'מספיק שכל הנגזרות חסומות יחד בקטע: אז \(|R_n| \le \frac{M|x|^{n+1}}{(n+1)!} \to 0\).')
+      r'מספיק שיש \(M\) אחד שחוסם את כל הנגזרות בקטע: אז \(|R_n| \le \frac{M|x - x_0|^{n+1}}{(n+1)!} \to 0\).',
+      check=lambda: ok(all(abs(M * d**(m + 1) / math.factorial(m + 1)) < 1e-6 for M in (1, 5) for d in (0.5, 2.0) for m in (60,)) and
+                       all(M * d**(m + 1) / math.factorial(m + 1) > 1e3 for M in (5,) for d in (50.0,) for m in (3,))))
     H(S08, "Is an infinitely differentiable function always equal to its Taylor series?", 'האם פונקציה שגזירה אינסוף פעמים תמיד שווה לטור טיילור שלה?', 'לא',
       r'דוגמה: \(f(x) = e^{-1/x^2}\) עם \(f(0) = 0\). כל הנגזרות ב-\(0\) מתאפסות, ולכן הטור הוא אפס, אבל \(f\) אינה אפס.', mistake=True,
       check=lambda: ok(all(sp.limit(sp.diff(sp.exp(-1/x**2), x, k), x, 0) == 0 for k in range(4))))
