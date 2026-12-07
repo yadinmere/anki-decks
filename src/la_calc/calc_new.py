@@ -42,9 +42,9 @@ def add(H):
     H(S01, "Sum 1 + 2 + ... + n?", r'\(1 + 2 + \dots + n = \;?\)', r'\(\dfrac{n(n+1)}{2}\)',
       r'מחברים את הסכום לעצמו בסדר הפוך: מקבלים \(n\) זוגות שכל אחד מהם \(n + 1\).',
       check=lambda: ok(all(sum(range(1, n + 1)) == n*(n + 1)//2 for n in range(1, 60))))
-    H(S01, "Finite geometric sum?", r'\(1 + q + q^2 + \dots + q^{n-1} = \;?\) עבור \(q \ne 1\)', r'\(\dfrac{1 - q^n}{1 - q}\)',
-      r'כופלים את הסכום ב-\((1 - q)\): כל האיברים מצטמצמים חוץ מהראשון והאחרון.',
-      check=lambda: ok(all(sum(Fraction(q)**k for k in range(n)) == (1 - Fraction(q)**n)/(1 - Fraction(q)) for q in (Fraction(1, 3), Fraction(-5, 2), 4) for n in range(1, 9))))
+    H(S01, "Finite geometric sum?", r'סדרה הנדסית עם איבר ראשון \(a_1\) ומנה \(q \ne 1\): מהו סכום \(n\) האיברים הראשונים?', r'\(a_1\dfrac{1 - q^n}{1 - q}\)',
+      r'כופלים את הסכום ב-\((1 - q)\): כל האיברים מצטמצמים חוץ מ-\(a_1\) ומ-\(a_1q^n\). כש-\(a_1 = 1\) זה \(1 + q + \dots + q^{n-1}\).',
+      check=lambda: ok(all(sum(a1*Fraction(q)**k for k in range(n)) == a1*(1 - Fraction(q)**n)/(1 - Fraction(q)) for a1 in (1, Fraction(-3, 7), 5) for q in (Fraction(1, 3), Fraction(-5, 2), 4) for n in range(1, 9))))
     H(S01, "Binomial coefficient n choose k?", r'מקדם בינומי \(\binom{n}{k}\)?', r'\(\dfrac{n!}{k!\,(n-k)!}\)',
       r'מספר הדרכים לבחור \(k\) איברים מתוך \(n\), בלי חשיבות לסדר.',
       check=lambda: ok(all(math.comb(n, k) == math.factorial(n)//(math.factorial(k)*math.factorial(n - k)) for n in range(9) for k in range(n + 1))))
@@ -240,9 +240,9 @@ def add(H):
       r'כי \(a_n = S_n - S_{n-1}\), ושני המחוברים שואפים לאותו גבול.')
     H(S12, "a_n -> 0: does the series converge?", r'אם \(a_n \to 0\), האם \(\sum a_n\) מתכנס?', 'לא בהכרח',
       r'דוגמה: הטור ההרמוני \(\sum\frac1n\) מתבדר, למרות ש-\(\frac1n \to 0\).', mistake=True)
-    H(S12, "Geometric series: when does it converge, and to what?", r'טור הנדסי \(\displaystyle\sum_{n=0}^{\infty} q^n\): מתי מתכנס ולמה?', r'מתכנס בדיוק כאשר \(|q| \lt 1\), והסכום הוא \(\dfrac{1}{1-q}\)',
-      r'\(S_n = \frac{1 - q^n}{1 - q}\), ו-\(q^n \to 0\) רק כאשר \(|q| \lt 1\).',
-      check=lambda: ok(all(abs(sum(q**n for n in range(400)) - 1/(1 - q)) < 1e-9 for q in (0.5, -0.7, 0.9))))
+    H(S12, "Geometric series: when does it converge, and to what?", r'טור הנדסי \(\displaystyle\sum_{n=1}^{\infty} a_1q^{n-1}\) עם \(a_1 \ne 0\): מתי מתכנס ולמה?', r'מתכנס בדיוק כאשר \(|q| \lt 1\), והסכום הוא \(\dfrac{a_1}{1-q}\)',
+      r'\(S_n = a_1\frac{1 - q^n}{1 - q}\), ו-\(q^n \to 0\) רק כאשר \(|q| \lt 1\). הסכום הוא האיבר הראשון חלקי \(1 - q\).',
+      check=lambda: ok(all(abs(sum(a1*q**(n - 1) for n in range(1, 400)) - a1/(1 - q)) < 1e-9 for a1 in (1, -3, 0.5) for q in (0.5, -0.7, 0.9))))
     H(S12, "Harmonic series?", r'הטור ההרמוני \(\sum\frac1n\)?', r'מתבדר (ל-\(\infty\))',
       r'מקבצים: \(\frac{1}{n+1} + \dots + \frac{1}{2n} \ge \frac12\), ולכן הסכומים החלקיים אינם חסומים.',
       check=lambda: ok(all(sum(1/k for k in range(n + 1, 2*n + 1)) >= 0.5 for n in (1, 2, 7, 100, 3000))))

@@ -262,6 +262,8 @@ import calc_nov25; calc_nov25.add(hcard)
 import calc_nov29; calc_nov29.add(hcard)
 # ---- Dec 6: symbols nobody explained (quantifiers, implies, in, subset, number sets, |x|, max, <<, sign), the non-negative root, root of a sum of powers, partial limits by splitting, a p-free Cauchy bound, irrationality of e (see calc_dec6.py) ----
 import calc_dec6; calc_dec6.add(hcard)
+# ---- Dec 7: geometric formulas with the first term a_1 (see calc_dec7.py) ----
+import calc_dec7; calc_dec7.add(hcard)
 
 # ---- Nov 20: not in the course. Neither Landesman's full-semester summary nor Uri Reuven's
 # typed EE summary covers convexity, inflection points or asymptotes (both end at the

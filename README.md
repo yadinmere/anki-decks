@@ -4,7 +4,7 @@ Five Anki decks, built from Python source with genanki:
 
 | Deck | Cards | Language |
 |---|---|---|
-| Calculus 1 (חדו״א 1) | 366 | Hebrew |
+| Calculus 1 (חדו״א 1) | 369 | Hebrew |
 | Linear Algebra 1 | 214 | Hebrew |
 | Trig Identities | 121 | Hebrew |
 | Physics 1 (Mechanics) | 509 | Hebrew |
