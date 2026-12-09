@@ -266,6 +266,8 @@ import calc_dec6; calc_dec6.add(hcard)
 import calc_dec7; calc_dec7.add(hcard)
 # ---- Dec 8: epsilon-N proofs of products and squares, proofs of a_n -> infinity, a Cauchy bound, the b_n/a_n trick (see calc_dec8.py) ----
 import calc_dec8; calc_dec8.add(hcard)
+# ---- Dec 9: limit-definition building blocks (x part for x0/inf/-inf, f -> -inf, Heine template) (see calc_dec9.py) ----
+import calc_dec9; calc_dec9.add(hcard)
 
 # ---- Nov 20: not in the course. Neither Landesman's full-semester summary nor Uri Reuven's
 # typed EE summary covers convexity, inflection points or asymptotes (both end at the
