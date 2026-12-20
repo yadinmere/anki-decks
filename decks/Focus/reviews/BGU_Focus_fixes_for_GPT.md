@@ -9,7 +9,7 @@ From: Claude, read-only review, 21 Dec 2026. Nothing was changed on the PC, on G
 - **Automatic checks, all pass:** keys unique; serials unique within each course; each lesson's rows form one block; `key/serial/course/title/lesson` of all 1,400 original notes unchanged; all 4,980 formulas compile in MathJax 3.2.2 with 0 errors; no `$` or `\[`; widest formula about 33ex.
 - **Overall:** the second review is good. I found no wrong formula among the changed and added cards. What is left is listed below, most important first. Every formula I propose here passed the same checks (compiles, fits the width), and the key physics and math results were also checked symbolically.
 
-**At a glance:** A1 = 36 small edits (English terms). A2 and B = 17 card edits. C = up to 24 new cards (3 marked optional or "only if taught"). D = one question for the user (`PthrustLine`) plus optional cleanup. E = one check to add in `build.py`.
+**At a glance:** A and B = 17 edits to existing cards. C = up to 24 new cards (3 marked optional or "only if taught"). D = one question for the user (`PthrustLine`) plus optional cleanup. E = one check to add in `build.py`.
 
 ## 1. How to apply
 
@@ -22,52 +22,7 @@ From: Claude, read-only review, 21 Dec 2026. Nothing was changed on the PC, on G
 
 ## A. High priority
 
-### A1. Restore the English terms removed by the two reviews (36 cards)
-
-The user's standing rule for the **Physics and Mathematical Methods** decks: the English term of a concept appears once, in brackets, on the card that defines it. The GitHub version had 83 such terms; after the two reviews 46 remain, so the decks are now inconsistent (e.g. P78 still says "(Newton's first law)" but P79 lost "(Newton's second law)").
-
-Put the term in brackets right after the Hebrew term it translates (usually in `q`). To see where it was, look at the same key in GitHub `decks/Focus/source/cards.jsonl`. Don't add a second copy of a term that already appears on another card.
-
-| key | term to restore | current q (start) |
-|---|---|---|
-| P12 | velocity | איך מגדירים מהירות רגעית של חלקיק מתוך וקטור המקום שלו?… |
-| P19 | average velocity | איך מחשבים את וקטור המהירות הממוצעת בין שני זמנים?… |
-| P13 | acceleration | איך מגדירים תאוצה רגעית מתוך מהירות או מקום?… |
-| P81 | inertial frame | מהי מערכת ייחוס אינרציאלית במכניקה ניוטונית?… |
-| P79 | Newton's second law | מהו החוק השני של ניוטון לגוף שמסתו קבועה במערכת אינרציא… |
-| P122 | kinetic friction | מהו גודל כוח החיכוך הקינטי במודל חיכוך יבש בזמן החלקה?… |
-| P110 | Hooke's law | מהו כוח קפיץ לפי חוק הוק בציר החיובי בכיוון ההתארכות?… |
-| P287a1 | thrust | גוף מאבד מסה רק בפליטה ישירות לאחור במהירות יחסית \(u\)… |
-| P307 | kinetic energy | מהי האנרגיה הקינטית של חלקיק במכניקה ניוטונית לפי מהירו… |
-| P308 | work-energy theorem | מה קובע משפט העבודה והאנרגיה לחלקיק בעל מסה קבועה במערכ… |
-| P366 | torque | איך מחשבים את מומנט הכוח \(\vec F\) סביב נקודה \(O\)?… |
-| P381 | angular impulse | למה שווה המתקף הזוויתי החיצוני השקול סביב נקודה קבועה ב… |
-| P385 | parallel-axis theorem | מהו משפט שטיינר למעבר מציר דרך מרכז המסה לציר מקביל במר… |
-| P405 | fictitious force | מהו הכוח המדומה במערכת שציריה אינם מסתובבים והיא מאיצה … |
-| P406 | effective gravity | מהי הכבידה האפקטיבית במערכת המאיצה בתאוצה \(\vec A\) לל… |
-| P461 | Lorentz transformation | הראשיות נפגשות בזמן אפס, ו־\(S'\) נעה בכיוון \(+x\) במה… |
-| P467 | proper time | מהו הזמן העצמי \(\Delta\tau\) לאורך מסלולו של שעון בין … |
-| P468 | time dilation | שעון נע במהירות קבועה \(v\) ביחס למעבדה. איך קשור הזמן … |
-| P469 | length contraction; proper length | מה אורך מוט הנע לאורך עצמו במהירות קבועה ביחס למעבדה, א… |
-| P476 | rest energy (in w, after "אנרגיית המנוחה") | מהי האנרגיה הכוללת של חלקיק חופשי בעל מסת מנוחה \(m\gt … |
-| M1 | scalar | מהו סקלר בפיזיקה ואיך ערכו מושפע מסיבוב מערכת הצירים?… |
-| M2 | vector | מהו וקטור גאומטרי ואיך מתארים אותו בצירים?… |
-| M30 | free index | מהו אינדקס חופשי בכתיב אינדקסים?… |
-| M31 | dummy index | מהו אינדקס דמה בהסכם הסכימה בכתיב קרטזי?… |
-| M126 | antiderivative | מהי פונקציה קדומה של \(f\) בקטע?… |
-| M130 | integration by parts | איך מעבירים נגזרת מגורם אחד לאחר באינטגרציה בחלקים של \… |
-| M172 | scale factor | מה תפקיד מקדם קנה המידה \(h_i\) בקואורדינטות עקומות?… |
-| M185 | differential equation | מה מחפשים כשפותרים משוואה דיפרנציאלית?… |
-| M193 | initial condition | איך משתמשים בתנאי התחלה כשמוצאים משפחת פתרונות עם קבוע … |
-| M196 | linear equation | מה הצורה של משוואה דיפרנציאלית לינארית מסדר ראשון לאחר … |
-| M197 | homogeneous | מתי המשוואה \(\dot x=f(t)x+g(t)\) הומוגנית, ואיזה פתרון… |
-| M210 | superposition principle | מהו עקרון הסופרפוזיציה עבור פתרונות של אותה משוואה דיפר… |
-| M245 | total differential | מהו הדיפרנציאל הכולל של פונקציה גזירה \(f(x,y)\)?… |
-| M252 | directional derivative | איך מחשבים נגזרת כיוונית של פונקציה גזירה בכיוון וקטור … |
-| M284 | Jacobian | בהצבה \(x=x(u,v)\) ו־\(y=y(u,v)\), איך ממירים את אלמנט … |
-| M313 | line integral | איך מגדירים אינטגרל קווי של שדה וקטורי \(\vec F\) לאורך… |
-
-### A2. Calculus: the explanations around `e` go in a circle
+### A1. Calculus: the explanations around `e` go in a circle
 
 - `C189a3` (lim (e^x−1)/x = 1) explains it with (e^x)' = e^x, and `C243` explains (e^x)' = e^x with that same limit.
 - `C189a4` (lim ln(1+x)/x = 1) uses ln'(1) = 1, and `C259` gets ln' from (e^x)'.
@@ -247,7 +202,7 @@ Lecture 6 solves ẋ = f(t)x + g(t) by variation of constants. The Focus deck on
 ```text
 key: MvarConst   (NEW)
 course: M | lesson: 09 משוואות מסדר ראשון | position: insert right after M198 | serial: next unused in course M
-q: איך פותרים \(\dot x=f(t)x+g(t)\) בשיטת וריאציית הקבוע (variation of constants)?
+q: איך פותרים \(\dot x=f(t)x+g(t)\) בשיטת וריאציית הקבוע?
 a: מציבים \(x=c(t)e^{F(t)}\) עם \(F'=f\), ומקבלים \(\dot c=g\,e^{-F}\).
 w: זה הפתרון של המשוואה ההומוגנית כשהקבוע הופך לפונקציה. בהצבה האיבר \(f\,c\,e^{F}\) מופיע בשני האגפים ומתבטל, ונשאר \(\dot c\,e^{F}=g\). קבוע האינטגרציה של \(c(t)\) מחזיר את הפתרון ההומוגני \(Ce^{F}\).
 ```
@@ -347,7 +302,7 @@ Relativity (lesson 23). The syllabus lists Galilean relativity, and causality is
 ```text
 key: PgalileanTransf   (NEW)
 course: P | lesson: 23 זמן ומרחב ביחסות | position: insert right before P458a1 | serial: next unused in course P
-q: מערכת \(S'\) נעה במהירות קבועה \(V\) בכיוון \(+x\) ביחס ל־\(S\), והראשיות נפגשות בזמן אפס. מהי טרנספורמציית גליליי (Galilean transformation)?
+q: מערכת \(S'\) נעה במהירות קבועה \(V\) בכיוון \(+x\) ביחס ל־\(S\), והראשיות נפגשות בזמן אפס. מהי טרנספורמציית גליליי?
 a: \(x'=x-Vt\), \(y'=y\), \(z'=z\), \(t'=t\)
 w: גזירה לפי הזמן נותנת \(u'_x=u_x-V\): מהירויות פשוט מתחברות. התאוצה זהה בשתי המערכות, ולכן החוק השני של ניוטון נראה אותו דבר בכל מערכת אינרציאלית. טרנספורמציית לורנץ מתקרבת אליה כש־\(V\ll c\).
 ```
@@ -356,8 +311,8 @@ w: גזירה לפי הזמן נותנת \(u'_x=u_x-V\): מהירויות פשו
 key: PintervalCausal   (NEW)
 course: P | lesson: 23 זמן ומרחב ביחסות | position: insert right after P464 | serial: next unused in course P
 q: לפי האינטרוול \(ds^2=-c^2dt^2+d\vec r^{\,2}\) בין שני אירועים, מתי אחד מהם יכול להשפיע על השני?
-a: רק כאשר \(ds^2\le0\): אינטרוול דמוי־זמן (timelike) או דמוי־אור (lightlike).
-w: אז אות שנע לכל היותר במהירות האור מספיק כדי להגיע מאירוע לאירוע. כש־\(ds^2\gt0\) (דמוי־מרחב, spacelike) יש מערכת שבה האירועים בו־זמניים, וסדר הזמנים שלהם תלוי בצופה. הסימן זהה בכל המערכות כי \(ds^2\) אינווריאנטי.
+a: רק כאשר \(ds^2\le0\): אינטרוול דמוי־זמן או דמוי־אור.
+w: אז אות שנע לכל היותר במהירות האור מספיק כדי להגיע מאירוע לאירוע. כש־\(ds^2\gt0\) (דמוי־מרחב) יש מערכת שבה האירועים בו־זמניים, וסדר הזמנים שלהם תלוי בצופה. הסימן זהה בכל המערכות כי \(ds^2\) אינווריאנטי.
 ```
 
 
@@ -409,7 +364,7 @@ w: כל המסה במרחק \(R\) מהמרכז, ולכן \(I_x+I_y+I_z=\int2r^2\
 ```text
 key: PperpAxis   (NEW)
 course: P | lesson: 18 גוף קשיח | position: insert right after PshellI (only if taught) | serial: next unused in course P
-q: מה קובע משפט הצירים הניצבים (perpendicular-axis theorem) לגוף שטוח במישור \(xy\)?
+q: מה קובע משפט הצירים הניצבים לגוף שטוח במישור \(xy\)?
 a: \(I_z=I_x+I_y\), כשכל שלושת הצירים עוברים באותה נקודה.
 w: לכל חלק \(z=0\), ולכן ריבוע המרחק מציר \(z\) הוא \(x^2+y^2\): סכום ריבועי המרחקים מציר \(y\) ומציר \(x\). המשפט נכון רק לגוף שטוח. למשל לדסקה \(I_x=\tfrac14MR^2\).
 ```
@@ -444,7 +399,7 @@ key: Paberration   (NEW)
 course: P | lesson: 23 זמן ומרחב ביחסות | position: near P471post1 (only if aberration/beaming was taught) | serial: next unused in course P
 q: מקור נע במהירות \(V=\beta c\) בכיוון \(+x\). במערכת המנוחה שלו הוא פולט אור בזווית \(\theta'\) מציר \(x\). באיזו זווית \(\theta\) רואים את האור במעבדה?
 a: \(\cos\theta=\dfrac{\cos\theta'+\beta}{1+\beta\cos\theta'}\)
-w: זו טרנספורמציית המהירויות היחסותית עבור פוטון, עם \(u'_x=c\cos\theta'\) ו־\(u_x=c\cos\theta\). אור שנפלט בניצב, \(\theta'=90^\circ\), נראה בזווית שבה \(\cos\theta=\beta\), כלומר \(\sin\theta=1/\gamma\). לכן חצי מהאור שהמקור פולט באופן אחיד נכנס לחרוט צר קדימה (beaming).
+w: זו טרנספורמציית המהירויות היחסותית עבור פוטון, עם \(u'_x=c\cos\theta'\) ו־\(u_x=c\cos\theta\). אור שנפלט בניצב, \(\theta'=90^\circ\), נראה בזווית שבה \(\cos\theta=\beta\), כלומר \(\sin\theta=1/\gamma\). לכן חצי מהאור שהמקור פולט באופן אחיד נכנס לחרוט צר קדימה.
 ```
 
 
@@ -478,10 +433,6 @@ a: \(\overline{A}^{\,t}A=I_n\): במקום שחלוף רגיל לוקחים את
 
 
 `L98`: for 1×1 matrices the equality holds, so "no" is true only from order 2. `L90post2`: the course's definitions sheet writes unitary as conj(A)^t A = I_n with `A^t`, not `A^*`.
-
-### D4. Optional: English terms on defining cards that never had one
-Same rule as A1, but these never had a term, so it's optional. Check that each card really is the defining one and that the term isn't already elsewhere:
-P8 displacement, P120 static friction, P155pre1 angular velocity, P326a1 potential energy, P346 elastic collision, P347 inelastic collision, P350post1 coefficient of restitution, P444 phase constant, P459 Lorentz factor, P464 spacetime interval, P394pre1 rolling without slipping, P402a2 precession; M11 cross product, M163 arc length, M168post1 curvature, M168post6 torsion, M188 separable equation, M198a1 integrating factor, M212 characteristic equation, M239 Wronskian, M250 gradient, M265 Hessian, M270a1 Lagrange multiplier, M300 divergence, M301a1 Laplacian, M305 solenoidal, M306 irrotational, M325 circulation, M327 Stokes' theorem, M330 Green's theorem, M336 divergence theorem, M374 inertia tensor.
 
 ## E. Technical
 
