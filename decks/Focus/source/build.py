@@ -55,6 +55,17 @@ def build():
     for idx,(course,filename) in enumerate(NAMES.items()):
         rows=[n for n in notes if n['course']==course]
         if not rows: continue
+        # Anki writes one deck at a time. A split lesson would assign IDs
+        # to the wrong notes because the serial list follows source order.
+        seen=set()
+        previous=None
+        for row in rows:
+            lesson=row['lesson']
+            if lesson!=previous:
+                if lesson in seen:
+                    raise ValueError(f"{course}: lesson {lesson} is split into several blocks")
+                seen.add(lesson)
+                previous=lesson
         decks={}
         for due,n in enumerate(rows,1):
             topic=n['lesson'];num=int(topic.split()[0])
