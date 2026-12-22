@@ -1,5 +1,7 @@
 """Build the five self-contained Focus packages from the adjacent card source."""
 from pathlib import Path
+from figures import DRAWINGS
+
 import genanki, html, json, re, sqlite3, tempfile, time, zipfile
 
 ROOT = Path(__file__).resolve().parent
@@ -13,7 +15,9 @@ CSS = """
 #answer {border:0;height:1px;background:#cbd6d7;margin:15px auto 18px;width:70%;}
 .a {color:#00695e;font-size:1.08em;font-weight:600;}
 .why {font-size:.85em;line-height:1.54;color:#475d65;margin:14px auto 0;}
-.unit {font-size:13px;color:#667981;margin:22px auto 0;}
+.unit {font-size:13px;color:#50616c;margin:22px auto 0;}
+.bound {display:inline-block;white-space:nowrap;direction:rtl;unicode-bidi:isolate;vertical-align:baseline;}
+.focus-figure {display:block;max-width:340px;width:100%;margin:14px auto 0;direction:ltr;}
 .math,mjx-container {direction:ltr!important;unicode-bidi:isolate;position:relative;}
 .math {display:inline-block;vertical-align:middle;padding:.15em .08em;overflow:visible!important;white-space:nowrap;}
 .math mjx-container {margin:0!important;overflow:visible!important;}
@@ -28,6 +32,7 @@ mjx-assistive-mml {left:0!important;right:0!important;max-width:100%!important;}
 .nightMode .unit,.night_mode .unit {color:#9fb5bd;}
 .nightMode #answer,.night_mode #answer {background:#486068;}
 @media(max-width:420px){.card{font-size:19px}.focus{padding:11px}.why{font-size:17px}}
+@media(max-width:345px){.card{font-size:18px}.focus{padding:9px}.why{font-size:16px}}
 """
 Q = '<div class="q" dir="rtl">{{Question}}</div>'
 FRONT = '<main class="focus">'+Q+'</main>'
@@ -39,6 +44,8 @@ MODEL=genanki.Model(1864598712,"Focus • Hebrew recall v1",
     fields=[{"name":s} for s in ("Question","Answer","Reason","Lesson","Key")],
     templates=[{"name":"Recall","qfmt":FRONT,"afmt":BACK}],css=CSS)
 
+OPTIONAL_STEPS = {'P287a2', 'P287a3', 'P287a3post1', 'P287a4'}
+
 def render(s):
     parts=re.split(r'(\\\(.*?\\\))',s)
     for i,p in enumerate(parts):
@@ -47,11 +54,26 @@ def render(s):
             parts[i]='<span class="math" dir="ltr">'+t+'</span>'
         else:
             parts[i]=t.replace(' ~ ','<br>')
+    # Keep short Hebrew prefixes and trailing punctuation on the formula's line.
+    for i in range(1,len(parts),2):
+        prefix=re.search(r'(?<![א-ת])([א-ת]{1,3}[־-])$',parts[i-1])
+        suffix=re.match(r'[.,!?…:;״)\]]+',parts[i+1])
+        left=prefix[0] if prefix else ''
+        right=suffix[0] if suffix else ''
+        if left or right:
+            if left: parts[i-1]=parts[i-1][:-len(left)]
+            if right: parts[i+1]=parts[i+1][len(right):]
+            parts[i]='<span class="bound" dir="rtl">'+left+parts[i]+right+'</span>'
     return ''.join(parts)
+
+def card_fields(n):
+    q,a,w=(render(n[v]) for v in ('q','a','w'))
+    return [q,a,w+DRAWINGS.get(n['key'],''),n['lesson'],n['key']]
 
 def build():
     notes=[json.loads(s) for s in (ROOT/'cards.jsonl').read_text(encoding='utf-8').splitlines() if s]
     assert len({n['key'] for n in notes})==len(notes)
+    assert set(DRAWINGS) | OPTIONAL_STEPS <= {n['key'] for n in notes}
     for idx,(course,filename) in enumerate(NAMES.items()):
         rows=[n for n in notes if n['course']==course]
         if not rows: continue
@@ -72,10 +94,13 @@ def build():
             if topic not in decks:
                 decks[topic]=genanki.Deck(1864599000+100*idx+num,
                     'BGU Focus::'+n['title']+'::'+topic)
-            fields=[render(n[v]) for v in ('q','a','w')]+[topic,n['key']]
-            decks[topic].add_note(genanki.Note(model=MODEL,fields=fields,
+            note=genanki.Note(model=MODEL,fields=card_fields(n),
                 guid=genanki.guid_for('bgu-focus-v1',n['key']),due=due,
-                tags=['bgu_focus',f'focus::{filename}::{num:02d}']))
+                tags=['bgu_focus',f'focus::{filename}::{num:02d}'])
+            if n['key'] in OPTIONAL_STEPS:
+                note.tags.append('focus_rocket_steps')
+                note.cards[0].suspend = True
+            decks[topic].add_note(note)
         target=ROOT.parent/(filename+'_Focus.apkg')
         with tempfile.TemporaryDirectory() as tmp:
             db=Path(tmp)/'collection.anki2'
